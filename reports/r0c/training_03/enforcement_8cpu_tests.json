@@ -1,0 +1,124 @@
+{
+  "status": "PASS",
+  "fitting_executed": false,
+  "cases": [
+    {
+      "case": "aggregate_rss",
+      "expected_violation": "AGGREGATE_RSS_LIMIT",
+      "guard_report": {
+        "status": "FAIL",
+        "violation": "AGGREGATE_RSS_LIMIT",
+        "returncode": -9,
+        "command": [
+          "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+          "-c",
+          "import subprocess,sys,time; payload=bytearray(48*1024*1024); subprocess.Popen([sys.executable,\"-c\",'import time; payload=bytearray(48*1024*1024); time.sleep(30)']); time.sleep(30)"
+        ],
+        "elapsed_seconds": 0.45633704122155905,
+        "peak_aggregate_rss_bytes": 134217728,
+        "peak_scratch_bytes": 0,
+        "initial_scratch_bytes": 0,
+        "peak_process_count_including_monitor": 3,
+        "observed_cpu_seconds": 0.25,
+        "cpu_affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "affinity_events": [],
+        "rss_limit_bytes": 104857600,
+        "wall_limit_seconds": 8.0,
+        "scratch_limit_bytes": 42949672960,
+        "sample_seconds": 0.02,
+        "enforcement": "Inherited thread affinity; sampled aggregate RSS/scratch/wall; SIGKILL owned descendants; subreaper",
+        "sampling_limitation": "Not a kernel quota; transients between samples may be missed",
+        "child_maxrss_kib": 59392
+      },
+      "test_status": "PASS_EXPECTED_TERMINATION"
+    },
+    {
+      "case": "wall",
+      "expected_violation": "WALL_TIME_LIMIT",
+      "guard_report": {
+        "status": "FAIL",
+        "violation": "WALL_TIME_LIMIT",
+        "returncode": -9,
+        "command": [
+          "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+          "-c",
+          "import time; time.sleep(30)"
+        ],
+        "elapsed_seconds": 0.4079588367603719,
+        "peak_aggregate_rss_bytes": 23068672,
+        "peak_scratch_bytes": 0,
+        "initial_scratch_bytes": 0,
+        "peak_process_count_including_monitor": 2,
+        "observed_cpu_seconds": 0.24000000000000002,
+        "cpu_affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "affinity_events": [],
+        "rss_limit_bytes": 68719476736,
+        "wall_limit_seconds": 0.25,
+        "scratch_limit_bytes": 42949672960,
+        "sample_seconds": 0.02,
+        "enforcement": "Inherited thread affinity; sampled aggregate RSS/scratch/wall; SIGKILL owned descendants; subreaper",
+        "sampling_limitation": "Not a kernel quota; transients between samples may be missed",
+        "child_maxrss_kib": 14336
+      },
+      "test_status": "PASS_EXPECTED_TERMINATION"
+    },
+    {
+      "case": "scratch",
+      "expected_violation": "SCRATCH_LIMIT",
+      "guard_report": {
+        "status": "FAIL",
+        "violation": "SCRATCH_LIMIT",
+        "returncode": -9,
+        "command": [
+          "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+          "-c",
+          "import pathlib,time; pathlib.Path(\"payload\").write_bytes(b\"x\"*2**22); time.sleep(30)"
+        ],
+        "elapsed_seconds": 0.224156373180449,
+        "peak_aggregate_rss_bytes": 25800704,
+        "peak_scratch_bytes": 4194304,
+        "initial_scratch_bytes": 0,
+        "peak_process_count_including_monitor": 2,
+        "observed_cpu_seconds": 0.11,
+        "cpu_affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "affinity_events": [],
+        "rss_limit_bytes": 68719476736,
+        "wall_limit_seconds": 8.0,
+        "scratch_limit_bytes": 1048576,
+        "sample_seconds": 0.02,
+        "enforcement": "Inherited thread affinity; sampled aggregate RSS/scratch/wall; SIGKILL owned descendants; subreaper",
+        "sampling_limitation": "Not a kernel quota; transients between samples may be missed",
+        "child_maxrss_kib": 14336
+      },
+      "test_status": "PASS_EXPECTED_TERMINATION"
+    }
+  ],
+  "method": "Scaled RSS/time/scratch limits verify enforcement without consuming production-size budgets; affinity remains eight CPUs"
+}

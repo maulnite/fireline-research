@@ -1,0 +1,287 @@
+{
+  "experiment_id": "R0-C-20261110-03-TRAIN",
+  "status": "READY_TO_TRAIN",
+  "frozen_at_utc": "2026-11-10T13:31:00.082753+00:00",
+  "training_authorized": true,
+  "authorization": "Owner accepted PR5 and explicitly authorized this original historical training after every final readiness check passes",
+  "code_commit": "15a7c94ec5aef1f3ecb1b4c3a8aea670e936b2b7",
+  "integrated_main_commit": "fe6d3e2fa1695e784e5ebce6b75ff0ff00b415c9",
+  "workspace": ".local/r0c/runs/R0-C-20261110-03-TRAIN",
+  "preserved_attempts": [
+    "R0-C-20261110-01",
+    "R0-C-20261110-02-STAGING"
+  ],
+  "python_executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/bin/python",
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "required_guard_arguments": {
+    "--cpus": "8",
+    "--rss-bytes": "68719476736",
+    "--wall-seconds": "14400",
+    "--scratch-bytes": "42949672960",
+    "--sample-seconds": "0.5"
+  },
+  "environment_variables": {
+    "CUDA_VISIBLE_DEVICES": "",
+    "OMP_NUM_THREADS": "8",
+    "OPENBLAS_NUM_THREADS": "8",
+    "MKL_NUM_THREADS": "8",
+    "NUMEXPR_NUM_THREADS": "8",
+    "FIRELINE_OPTUNA_TRIALS": "12",
+    "PYTHONHASHSEED": "42",
+    "PYTHONFAULTHANDLER": "1",
+    "TMPDIR": "/home/nafisnaufal1426/or-fireline/.local/r0c/runs/R0-C-20261110-03-TRAIN/tmp",
+    "JOBLIB_TEMP_FOLDER": "/home/nafisnaufal1426/or-fireline/.local/r0c/runs/R0-C-20261110-03-TRAIN/tmp/joblib",
+    "NUMBA_CACHE_DIR": "/home/nafisnaufal1426/or-fireline/.local/r0c/runs/R0-C-20261110-03-TRAIN/tmp/numba",
+    "MPLCONFIGDIR": "/home/nafisnaufal1426/or-fireline/.local/r0c/runs/R0-C-20261110-03-TRAIN/tmp/matplotlib",
+    "XDG_CACHE_HOME": "/home/nafisnaufal1426/or-fireline/.local/r0c/runs/R0-C-20261110-03-TRAIN/tmp/xdg"
+  },
+  "immutable_inputs": [
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/scripts/train_optimized_challenger.py",
+      "verified_staging_source": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/scripts/train_optimized_challenger.py",
+      "sha256": "03fad240992dc81501566574780be22ecb2f57a22ba6a18289edebdd77ccd7a8",
+      "bytes": 21705,
+      "mode": "0444"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/reports_challenger/feature_manifest.json",
+      "verified_staging_source": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/reports_challenger/feature_manifest.json",
+      "sha256": "f01dc9c5dfcd455b5cef6353673a335a2e239aa2b189712019cf380deab7e3e7",
+      "bytes": 3703,
+      "mode": "0444"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/data/processed/predictions/validation_predictions.parquet",
+      "verified_staging_source": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/data/processed/predictions/validation_predictions.parquet",
+      "sha256": "548bba4619dc2b4b62d9945263c105ac8180415010721775e2b6f7d404c041bd",
+      "bytes": 7439154,
+      "mode": "0444"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/data/processed/predictions/test_predictions.parquet",
+      "verified_staging_source": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/data/processed/predictions/test_predictions.parquet",
+      "sha256": "163122c120d44f3d83e10a7e3df1355be1968f7e1e4ed2bb1017932521786c1f",
+      "bytes": 7480157,
+      "mode": "0444"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/temporal/scripts/posthoc_context_recalibration.py",
+      "verified_staging_source": ".local/r0c/runs/R0-C-20261110-02-STAGING/temporal/scripts/posthoc_context_recalibration.py",
+      "sha256": "9861439edfd581c95a6afe1d7d0117c89078fd87ae718e7fd9435160295da4d4",
+      "bytes": 8518,
+      "mode": "0444"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/temporal/scripts/analyze_new_vs_recurrent.py",
+      "verified_staging_source": ".local/r0c/runs/R0-C-20261110-02-STAGING/temporal/scripts/analyze_new_vs_recurrent.py",
+      "sha256": "8c4a47cf76e342374feab3ba748e469b4aad5dc736f2476b19ff6974d386ec74",
+      "bytes": 10779,
+      "mode": "0444"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/temporal/data/context/target_2023.parquet",
+      "verified_staging_source": ".local/r0c/runs/R0-C-20261110-02-STAGING/temporal/data/context/target_2023.parquet",
+      "sha256": "de43f446e8c96a6c9956a1cffffe48efa32a341ffa5f88df4fcb30c7a52eb1b0",
+      "bytes": 4838302,
+      "mode": "0444"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/temporal/data/raw/master_grid/kalimantan_grid_0p1deg.csv",
+      "verified_staging_source": ".local/r0c/runs/R0-C-20261110-02-STAGING/temporal/data/raw/master_grid/kalimantan_grid_0p1deg.csv",
+      "sha256": "5e2b159bfcfd13ef9366cec1bc0add3238af42d5014f117c289fd4ba4dd4f747",
+      "bytes": 470464,
+      "mode": "0444"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/reference/base/best_params.json",
+      "verified_staging_source": ".local/r0c/runs/R0-C-20261110-02-STAGING/reference/base/best_params.json",
+      "sha256": "0f64b51a7deec1ca36f6ca2852e188f7f384bbf13b05a3dbb381b24b886f9c81",
+      "bytes": 352,
+      "mode": "0444"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/reference/base/optuna_trials.csv",
+      "verified_staging_source": ".local/r0c/runs/R0-C-20261110-02-STAGING/reference/base/optuna_trials.csv",
+      "sha256": "3e284bf852a1e65cc9a29fe75823830b5f98e0883bb1733a2933b3138777f862",
+      "bytes": 2945,
+      "mode": "0444"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/reference/base/test_metrics.csv",
+      "verified_staging_source": ".local/r0c/runs/R0-C-20261110-02-STAGING/reference/base/test_metrics.csv",
+      "sha256": "6e5132205a70ccf995039065739de0318cba79c0edb30c004f4a0fafff22d9c3",
+      "bytes": 486,
+      "mode": "0444"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/reference/base/validation_candidate_comparison.csv",
+      "verified_staging_source": ".local/r0c/runs/R0-C-20261110-02-STAGING/reference/base/validation_candidate_comparison.csv",
+      "sha256": "f1946af777e4ac8e6d8f73726ce6ea46f275359ecebf4d28ecca480932ed008f",
+      "bytes": 4498,
+      "mode": "0444"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/reference/base/run_metadata.json",
+      "verified_staging_source": ".local/r0c/runs/R0-C-20261110-02-STAGING/reference/base/run_metadata.json",
+      "sha256": "1a7741a99be68fc99e9eaacf2e922ced86875566e7d5e4b32cdf8cdc07164e02",
+      "bytes": 2417,
+      "mode": "0444"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/reference/temporal/posthoc_context_recalibration_test.csv",
+      "verified_staging_source": ".local/r0c/runs/R0-C-20261110-02-STAGING/reference/temporal/posthoc_context_recalibration_test.csv",
+      "sha256": "b863269017776a27df776523a3473b6aa5db956cc6030f43a493b1e2ffd4883c",
+      "bytes": 588,
+      "mode": "0444"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/challenger_parquet/modeling_2021.parquet",
+      "verified_staging_source": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/challenger_parquet/modeling_2021.parquet",
+      "sha256": "3efb9ce112e30866ab8f2a3c47ffb7ceb52426d13b07ce620e3a5042dd6ce697",
+      "bytes": 169356431,
+      "mode": "0444"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/challenger_parquet/modeling_2022.parquet",
+      "verified_staging_source": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/challenger_parquet/modeling_2022.parquet",
+      "sha256": "5d178ea7082466842401013c3ce438597941a2ab3cea0b4a48f68de2b46a4c36",
+      "bytes": 181673275,
+      "mode": "0444"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/challenger_parquet/modeling_2023.parquet",
+      "verified_staging_source": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/challenger_parquet/modeling_2023.parquet",
+      "sha256": "3f53b4c1a4669fbc48385522a8e682d6647ef7ce9dfd42d8f8158893756a5d6d",
+      "bytes": 185452144,
+      "mode": "0444"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/challenger_parquet/modeling_2024.parquet",
+      "verified_staging_source": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/challenger_parquet/modeling_2024.parquet",
+      "sha256": "b8a6bffa4b40fd71f2d3b43d05ae6a740ed5bb598e4dc9e6d48daecba1201977",
+      "bytes": 184194088,
+      "mode": "0444"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/challenger_parquet/modeling_2025.parquet",
+      "verified_staging_source": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/challenger_parquet/modeling_2025.parquet",
+      "sha256": "8c712b0dde9f7529a938024d1eccd87547f7514542d66508a7960f500f14502a",
+      "bytes": 183243044,
+      "mode": "0444"
+    }
+  ],
+  "code_sha256": {
+    "scripts/r0c_resource_guard.py": "9ffb42c6a0efdb98e2900a96a7fb8c1daeaf0bd1e876b45d21c373be0fdffcf9",
+    "scripts/r0c_execute_training.py": "8f471a135da65310f33f31af0670b0a261fbc94a952d332265275eb8beb8e014",
+    "scripts/r0c_observe_entrypoint.py": "96ff0753446f6a51ae3552ebe1dce89661bf0d9a04dd8bd07fa99b84503b10e8",
+    "scripts/r0c_prepare_inputs.py": "69b797c0ae555edbb8b52e2940f9171ad47532f3faca376b3414ecd208f0c1a8",
+    "scripts/r0c_duckdb.py": "131ab510e4c94ac940fb9aa60b1386ec0db292946e8cca8bb284636919a376e1",
+    "scripts/r0c_training_readiness.py": "07519c1e4266a741f072011f718012e7194b0d93e24114920d8b7e5028572e8c",
+    "configs/r0c/requirements.proposed.lock": "c4a967eb07e20e8e52bc7e41c5eb1ff815f33c8256fff5d2d72935530449f4c6",
+    "configs/r0c/plan.json": "88315d9a6094a7682195c0e55016aa613574300f84f9991b9d9daff04baa7d15"
+  },
+  "readiness_evidence_sha256": {
+    "reports/r0c/training_03/readiness_checks.json": "e9d060ab50848b879d5f477f48da40e3e746667521418a8def0a2342d3a29617",
+    "reports/r0c/training_03/independent_input_manifest.json": "2a61cf41ab58030945505dc148c29a69b1d0854f4c54608725f8b8bf37ebac95",
+    "reports/r0c/training_03/native_8cpu_resources.json": "ac02b4711fbe24638bcacbdbae6527d47867adf5772b4f61d5a3daf07bab7cc2",
+    "reports/r0c/training_03/enforcement_8cpu_tests.json": "8d18911d3143a7f50963e3a280c120ae0d0a8c482ecb251c879983256843555a"
+  },
+  "observer_tests": "3 PASS; no ML fitting",
+  "limits": {
+    "maximum_cpu_cores": 8,
+    "maximum_aggregate_process_tree_rss_bytes": 68719476736,
+    "maximum_pipeline_wall_seconds": 14400,
+    "maximum_scratch_bytes": 42949672960,
+    "scratch_root": ".local/r0c",
+    "gpu_count": 0,
+    "per_process_virtual_address_cap_bytes": 68719476736
+  },
+  "original_recipe": {
+    "script_sha256": "03fad240992dc81501566574780be22ecb2f57a22ba6a18289edebdd77ccd7a8",
+    "temporal_script_sha256": "9861439edfd581c95a6afe1d7d0117c89078fd87ae718e7fd9435160295da4d4",
+    "seed": 42,
+    "features": 81,
+    "train_target_years": [
+      2021,
+      2022,
+      2023
+    ],
+    "validation_target_year": 2024,
+    "historical_development_benchmark_year": 2025,
+    "optuna_trials": 12,
+    "expected_outer_fits": {
+      "XGBClassifier": 29,
+      "LGBMClassifier": 1,
+      "XGBRanker": 1,
+      "IsotonicRegression": 2,
+      "LogisticRegression": 1
+    },
+    "methodology_modified": false
+  },
+  "comparison_contract": {
+    "score_atol": 1e-06,
+    "score_rtol": 0,
+    "allowed_alert_mismatches": 0,
+    "allowed_daily_capture_mismatches": 0,
+    "params_trials_blend_drift": "report unresolved numerical discrepancy, never force archived selection"
+  },
+  "limitations": [
+    "2025 repeatedly reused development benchmark, not independent test",
+    "2024 early stopping/selection/calibration/threshold reuse",
+    "pooled2021-2023 climatology not fold-local",
+    "random spatial holdout without buffer",
+    "missing-observation/history zero-fill and realized-weather issue-time limitations",
+    "approved sklearn1.8.0 runtime while archived base contains1.9.0 objects",
+    "sampled watchdog not kernel quota; sub-sample transient maxima may be missed"
+  ],
+  "launch_command": [
+    "env",
+    "CUDA_VISIBLE_DEVICES=",
+    "OMP_NUM_THREADS=8",
+    "OPENBLAS_NUM_THREADS=8",
+    "MKL_NUM_THREADS=8",
+    "NUMEXPR_NUM_THREADS=8",
+    "FIRELINE_OPTUNA_TRIALS=12",
+    "PYTHONHASHSEED=42",
+    "PYTHONFAULTHANDLER=1",
+    "TMPDIR=/home/nafisnaufal1426/or-fireline/.local/r0c/runs/R0-C-20261110-03-TRAIN/tmp",
+    "JOBLIB_TEMP_FOLDER=/home/nafisnaufal1426/or-fireline/.local/r0c/runs/R0-C-20261110-03-TRAIN/tmp/joblib",
+    "NUMBA_CACHE_DIR=/home/nafisnaufal1426/or-fireline/.local/r0c/runs/R0-C-20261110-03-TRAIN/tmp/numba",
+    "MPLCONFIGDIR=/home/nafisnaufal1426/or-fireline/.local/r0c/runs/R0-C-20261110-03-TRAIN/tmp/matplotlib",
+    "XDG_CACHE_HOME=/home/nafisnaufal1426/or-fireline/.local/r0c/runs/R0-C-20261110-03-TRAIN/tmp/xdg",
+    "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/bin/python",
+    "scripts/r0c_resource_guard.py",
+    "--cpus",
+    "8",
+    "--rss-bytes",
+    "68719476736",
+    "--wall-seconds",
+    "14400",
+    "--scratch-bytes",
+    "42949672960",
+    "--sample-seconds",
+    "0.5",
+    "--scratch-root",
+    ".local/r0c",
+    "--report",
+    "reports/r0c/training_03/training_resources.json",
+    "--samples",
+    "/home/nafisnaufal1426/or-fireline/.local/r0c/runs/R0-C-20261110-03-TRAIN/logs/training_resource_samples.jsonl",
+    "--",
+    "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/bin/python",
+    "scripts/r0c_execute_training.py",
+    "--manifest",
+    "configs/r0c/training_03_ready.json"
+  ],
+  "no_automatic_retry": true,
+  "stop_after": "historical pipeline, archived comparison and dedicated results PR; no B0/new modeling"
+}

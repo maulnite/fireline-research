@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "violation": null,
+  "returncode": 0,
+  "command": [
+    ".local/r0c/venv/bin/python",
+    "scripts/r0c_training_readiness.py",
+    "--report",
+    "reports/r0c/training_03/readiness_checks.json"
+  ],
+  "elapsed_seconds": 9.753513381816447,
+  "peak_aggregate_rss_bytes": 458493952,
+  "peak_scratch_bytes": 3866374144,
+  "initial_scratch_bytes": 3866308608,
+  "peak_process_count_including_monitor": 2,
+  "observed_cpu_seconds": 14.9,
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "affinity_events": [],
+  "rss_limit_bytes": 68719476736,
+  "wall_limit_seconds": 120.0,
+  "scratch_limit_bytes": 42949672960,
+  "sample_seconds": 0.5,
+  "enforcement": "Inherited thread affinity; sampled aggregate RSS/scratch/wall; SIGKILL owned descendants; subreaper",
+  "sampling_limitation": "Not a kernel quota; transients between samples may be missed",
+  "child_maxrss_kib": 431364
+}
