@@ -236,7 +236,7 @@ def main():
     require(json.loads((ROOT / 'reports/r0c/training_03/training_resources.json').read_text())['status'] == 'PASS', 'Training resource enforcement failed')
     output = ROOT / args.report_dir
     output.mkdir(parents=True, exist_ok=False)
-    detail_output = workspace / 'comparison_details'
+    detail_output = workspace / f'{output.name}_details'
     detail_output.mkdir(exist_ok=False)
     started = time.monotonic()
     base_archive = ROOT / '.local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3'
@@ -248,11 +248,17 @@ def main():
     old_temporal_meta = json.loads((temporal_archive / 'reports/posthoc_context_recalibration_metadata.json').read_text())
     new_temporal_meta = json.loads((temporal_output / 'reports/posthoc_context_recalibration_metadata.json').read_text())
     atol = manifest['comparison_contract']['score_atol']
+    archived_files = json.loads((ROOT/'reports/r0b/staging_manifest.json').read_text())['files']
+    def archived_prediction(name):
+        record = next(r for r in archived_files if r['path'] == f'history/{name}_predictions.parquet')
+        path = ROOT / record['source_path']
+        require(digest(path) == record['sha256'], 'Archived base prediction hash changed')
+        return path
     predictions = {}
     subgroup_results = []
     for label, new_path, old_path, score, alert_column, new_threshold, old_threshold in [
-        ('base_validation_2024', base_output/'predictions/validation_predictions.parquet', base_archive/'predictions/validation_predictions.parquet', 'raw_score', None, new_base_metadata['test_metrics']['threshold'], original_base_metadata['test_metrics']['threshold']),
-        ('base_development_2025', base_output/'predictions/test_predictions.parquet', base_archive/'predictions/test_predictions.parquet', 'raw_score', 'alert_f2', new_base_metadata['test_metrics']['threshold'], original_base_metadata['test_metrics']['threshold']),
+        ('base_validation_2024', base_output/'predictions/validation_predictions.parquet', archived_prediction('validation'), 'raw_score', None, new_base_metadata['test_metrics']['threshold'], original_base_metadata['test_metrics']['threshold']),
+        ('base_development_2025', base_output/'predictions/test_predictions.parquet', archived_prediction('test'), 'raw_score', 'alert_f2', new_base_metadata['test_metrics']['threshold'], original_base_metadata['test_metrics']['threshold']),
         ('temporal_development_2025', temporal_output/'predictions/test_context_recalibrated_predictions.parquet', temporal_archive/'predictions/test_context_recalibrated_predictions.parquet', 'context_recalibrated_score', 'context_recalibrated_alert', new_temporal_meta['validation_threshold_f2'], old_temporal_meta['validation_threshold_f2'])]:
         new, old = align(pd.read_parquet(new_path), pd.read_parquet(old_path))
         new_alert = new[alert_column].to_numpy() if alert_column else new['calibrated_probability'].to_numpy() >= new_threshold
