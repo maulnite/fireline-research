@@ -1,0 +1,2432 @@
+[
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/README.md",
+    "size_bytes": 2553,
+    "sha256": "e6076096b342e196b6431b02a51b97695997d1762be20e2c3e1cd21016ddb330"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "size_bytes": 3969,
+    "sha256": "f137d38bee3b18f266d50dbfda5a7a9949ae7a7ee5abd360a7b6edd7c4abca3f"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/data/DATA_MANIFEST.md",
+    "size_bytes": 176,
+    "sha256": "47586239cdca657d4458d41ef21d94f11b04d67c07cc39cfcee747b4c5670aae"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/experiments/v6/evaluate_v4_spatial_holdout.py",
+    "size_bytes": 8874,
+    "sha256": "f56ddc691d5721d03e38a7d102d3ca93cf97c469a935d59c91db4af6c139847d"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/experiments/v6/fold_metrics.csv",
+    "size_bytes": 6628,
+    "sha256": "506a4f8398c44d065c220b2d36c7ee59a68ee4bf4cc8da1c0503f000606fccac"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/experiments/v6/oof_candidate_summary.csv",
+    "size_bytes": 2083,
+    "sha256": "233d2baf6abf668b4d4beef18284f25f8bec91dfb7bc40144a6ebb82efa39a6b"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/experiments/v6/prepare_v6_meta_features.py",
+    "size_bytes": 4159,
+    "sha256": "86f71d60e292a092e29dc3046586e6934e64c877db46b8fe2275eecf3882a502"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/experiments/v6/promotion_decision.json",
+    "size_bytes": 315,
+    "sha256": "3f4bd00254311d7da3d84441f9c0ab087d2e04f1f811c796721303ed9326090e"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/experiments/v6/run_metadata.json",
+    "size_bytes": 2668,
+    "sha256": "2cd8fee06359da0d37849f2ba6d956e8c08ced16b7f3df1d694cfdf71f0f1bb9"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/experiments/v6/test_comparison.csv",
+    "size_bytes": 1131,
+    "sha256": "51e66ec0b706bda4adfbabcd205494e82a7209d43fc69572aa9dc8b3ed8a44f7"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/experiments/v6/train_v6_temporal_stacker.py",
+    "size_bytes": 16057,
+    "sha256": "f8f09bd0596db0aa24a5b14cd54f1183a5da016d4a8dde55718dac8604756344"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/experiments/v6/v6_metrics_by_province.csv",
+    "size_bytes": 859,
+    "sha256": "f2812aeb2dcc3900b6b245061c11e28b39daccc562badb96819a14430533adc6"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/experiments/v6/v6_metrics_by_subtype.csv",
+    "size_bytes": 255,
+    "sha256": "d7958cc7790769fe9d629a9976fdf402ab51559555a705e957804b2499f854f4"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/models/context_recalibrator_v4.joblib",
+    "size_bytes": 1743,
+    "sha256": "91053247eb8b860f73b0cd0c89d380b9a07500b51281ac0b6ab1ecf0a6caabd8"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/models/fireline_optimized_v3_base.joblib",
+    "size_bytes": 2301610,
+    "sha256": "c5ef2ba3cb8d3f04848d9263b1a94042b230ceaad502f654cfcdbdcf81ee6e1f"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/models/spatial_validation_models.joblib",
+    "size_bytes": 4283013,
+    "sha256": "3a22c5bc812646f2c8af5fa4558889b41d48b71d463dc3e71e0498f3c2238b7a"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/notebooks/FIRELINE_v4_Spatial_Verification.executed.ipynb",
+    "size_bytes": 5423,
+    "sha256": "90064a9dda84b659e76eb70e5f3fc83d20f4055ee31345f09905d684fa7d4e64"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/notebooks/FIRELINE_v4_Spatial_Verification.ipynb",
+    "size_bytes": 1985,
+    "sha256": "07f2f6a0b019d89e33d76cdc48d965ebc1254e361e844d7b6cb5f936ec5b150b"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/predictions/test_context_recalibrated_predictions.parquet",
+    "size_bytes": 17641881,
+    "sha256": "e1af909e2c1a247d9375257bc7429e00aa7bcf706f57951fc79e31ee4ba90192"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/EXPERIMENT_CONCLUSION.md",
+    "size_bytes": 1078,
+    "sha256": "b98a991da38512100b627d34ee341e68e2f15d57c59fac65321197881861b284"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/FINAL_PROMOTION_DECISION.json",
+    "size_bytes": 565,
+    "sha256": "aaa9714f87ad727268b1edf30a369f898d80f17bc5b409f7a0c37fabc8bc2bde"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/RELEASE_QA.json",
+    "size_bytes": 713,
+    "sha256": "7617264a1e381032d93a0a5fbb220e9554fb7a32944462ace075247659cdcd72"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/metrics_by_2024_grid_activity.csv",
+    "size_bytes": 615,
+    "sha256": "882d12fce6e4374f2bdbc2b23d2379cf93835234f78a5b05a7c0a2bd3096aa54"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/metrics_by_month.csv",
+    "size_bytes": 1480,
+    "sha256": "e4b09bb65c864cf00d0738d201de387341f95fce17d8a3cb09b6fab19fb43f2f"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/metrics_by_province.csv",
+    "size_bytes": 742,
+    "sha256": "b63606779613a0636aeade008b7d91dda4771ad0a0ff25ef70d77589bd99d5cc"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/new_vs_recurrent_sensitivity.csv",
+    "size_bytes": 1353,
+    "sha256": "462ec77c8177f032fa515876086c3434076c123793d63c8d1fbaaf2d621e966e"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/overall_metrics.json",
+    "size_bytes": 238,
+    "sha256": "4e4a5dd126c2e6cc7918727a0180fb284c766fc5cbc83746601bf3240e51c821"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/positive_and_alert_error_audit.parquet",
+    "size_bytes": 451195,
+    "sha256": "d08d837ea643232aebfde2e10e29d44d55e62789e0f2a703510671b6c49fba14"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/posthoc_context_recalibration_metadata.json",
+    "size_bytes": 1039,
+    "sha256": "c7cd67f6d9c71bccec418ae7a3b796cc94260eee99b4fcc8a1171aa9906f0abe"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/posthoc_context_recalibration_test.csv",
+    "size_bytes": 588,
+    "sha256": "b863269017776a27df776523a3473b6aa5db956cc6030f43a493b1e2ffd4883c"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/qa_report.json",
+    "size_bytes": 617,
+    "sha256": "f9c0f8790177d0707642f94bc2fce1b426f8cbddc3e707bdc92eb4a3d8cf3dc6"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/spatial_holdout_comparison.csv",
+    "size_bytes": 727,
+    "sha256": "aa6513476143d3af8159b72aa5e08838bccc4cf78f8ce394e078717a467a784b"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/spatial_holdout_metadata.json",
+    "size_bytes": 358,
+    "sha256": "f4e897e0752404e403fc4bf6ef6e7d2c49deb387d4880f1402defea2dd352a1c"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/spatial_v4_by_province.csv",
+    "size_bytes": 1540,
+    "sha256": "b486ca805153f4f9667637ddb3dd916d9838b9e17bff0b9ea48b006bec854c33"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/subtype_one_vs_all_ranking.csv",
+    "size_bytes": 304,
+    "sha256": "597e22d8169f2fa3a89cb5941303b6640139ad4ee12407352ff3c97e377b7c81"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/threshold_errors_by_history_context.csv",
+    "size_bytes": 375,
+    "sha256": "214254fc20e7099f622f97bb59ab76afebd4f112378a7990990ca2842056a929"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/v3_v4_recall_by_subtype.csv",
+    "size_bytes": 630,
+    "sha256": "52d367af0fb55dcf713aba2b20ace904eb0aaaad2abbcc6a940c6f2926b3235c"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/scripts/analyze_new_vs_recurrent.py",
+    "size_bytes": 10779,
+    "sha256": "8c4a47cf76e342374feab3ba748e469b4aad5dc736f2476b19ff6974d386ec74"
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/scripts/posthoc_context_recalibration.py",
+    "size_bytes": 8518,
+    "sha256": "9861439edfd581c95a6afe1d7d0117c89078fd87ae718e7fd9435160295da4d4"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/notebooks/10_FIRELINE_New_vs_Recurrent_Error_Analysis.ipynb",
+    "size_bytes": 2970,
+    "sha256": "df218cc9a438f001b5aad0b7ae90261778987da4afa2e6d406ffd33b5f481822"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/notebooks/10_FIRELINE_New_vs_Recurrent_Error_Analysis.executed.ipynb",
+    "size_bytes": 7529,
+    "sha256": "6f583b3908f9a696ad42ce8c3d5f4e89f79eea142296c4b9f2bb8bbd9e3fbc30"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/README.md",
+    "size_bytes": 3213,
+    "sha256": "4165b29a35ed4adc3f0f8e481eda5816b787b9f38113f9293fd478233440cb6c"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/scripts/analyze_new_vs_recurrent.py",
+    "size_bytes": 10779,
+    "sha256": "8c4a47cf76e342374feab3ba748e469b4aad5dc736f2476b19ff6974d386ec74"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/scripts/create_experiment_notebook.py",
+    "size_bytes": 4488,
+    "sha256": "cfa52f907306dea455ee7584adb4843adeb24f3e7bd85e12d6b72716e617b9e8"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/scripts/posthoc_context_recalibration.py",
+    "size_bytes": 8518,
+    "sha256": "9861439edfd581c95a6afe1d7d0117c89078fd87ae718e7fd9435160295da4d4"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "size_bytes": 2910,
+    "sha256": "d30743b3a558b03ec4952b43416d96934c112f6f813e835b42581f3a369f583f"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/requirements.txt",
+    "size_bytes": 79,
+    "sha256": "023f0027e51e9165b01452df32137775a4c1dea7776cb6b8653f892bd6796e71"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/predictions/test_context_recalibrated_predictions.parquet",
+    "size_bytes": 17641881,
+    "sha256": "e1af909e2c1a247d9375257bc7429e00aa7bcf706f57951fc79e31ee4ba90192"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/data/raw/master_grid/kalimantan_grid_0p1deg.csv",
+    "size_bytes": 470464,
+    "sha256": "5e2b159bfcfd13ef9366cec1bc0add3238af42d5014f117c289fd4ba4dd4f747"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/data/context/target_2023.parquet",
+    "size_bytes": 4838302,
+    "sha256": "de43f446e8c96a6c9956a1cffffe48efa32a341ffa5f88df4fcb30c7a52eb1b0"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/data/source_predictions/validation_predictions.parquet",
+    "size_bytes": 9489041,
+    "sha256": "6548ac364a2169e18714955af2942990da8c45f861cbc9dc6a25b59b5da097d6"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/data/source_predictions/test_predictions.parquet",
+    "size_bytes": 9491646,
+    "sha256": "ed130de1871eca9d9aa617d15197306e8f1e74b305c8c128def0d12a4cba5991"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/reports/v3_v4_recall_by_subtype.csv",
+    "size_bytes": 630,
+    "sha256": "52d367af0fb55dcf713aba2b20ace904eb0aaaad2abbcc6a940c6f2926b3235c"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/reports/subtype_one_vs_all_ranking.csv",
+    "size_bytes": 304,
+    "sha256": "597e22d8169f2fa3a89cb5941303b6640139ad4ee12407352ff3c97e377b7c81"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/reports/EXPERIMENT_CONCLUSION.md",
+    "size_bytes": 1078,
+    "sha256": "b98a991da38512100b627d34ee341e68e2f15d57c59fac65321197881861b284"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/reports/metrics_by_month.csv",
+    "size_bytes": 1480,
+    "sha256": "e4b09bb65c864cf00d0738d201de387341f95fce17d8a3cb09b6fab19fb43f2f"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/reports/metrics_by_2024_grid_activity.csv",
+    "size_bytes": 615,
+    "sha256": "882d12fce6e4374f2bdbc2b23d2379cf93835234f78a5b05a7c0a2bd3096aa54"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/reports/threshold_errors_by_history_context.csv",
+    "size_bytes": 375,
+    "sha256": "214254fc20e7099f622f97bb59ab76afebd4f112378a7990990ca2842056a929"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/reports/qa_report.json",
+    "size_bytes": 617,
+    "sha256": "f9c0f8790177d0707642f94bc2fce1b426f8cbddc3e707bdc92eb4a3d8cf3dc6"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/reports/posthoc_context_recalibration_test.csv",
+    "size_bytes": 588,
+    "sha256": "b863269017776a27df776523a3473b6aa5db956cc6030f43a493b1e2ffd4883c"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/reports/posthoc_context_recalibration_metadata.json",
+    "size_bytes": 1039,
+    "sha256": "c7cd67f6d9c71bccec418ae7a3b796cc94260eee99b4fcc8a1171aa9906f0abe"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/reports/new_vs_recurrent_sensitivity.csv",
+    "size_bytes": 1353,
+    "sha256": "462ec77c8177f032fa515876086c3434076c123793d63c8d1fbaaf2d621e966e"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/reports/positive_and_alert_error_audit.parquet",
+    "size_bytes": 451195,
+    "sha256": "d08d837ea643232aebfde2e10e29d44d55e62789e0f2a703510671b6c49fba14"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/reports/metrics_by_province.csv",
+    "size_bytes": 742,
+    "sha256": "b63606779613a0636aeade008b7d91dda4771ad0a0ff25ef70d77589bd99d5cc"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/reports/RELEASE_QA.json",
+    "size_bytes": 713,
+    "sha256": "7617264a1e381032d93a0a5fbb220e9554fb7a32944462ace075247659cdcd72"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/reports/overall_metrics.json",
+    "size_bytes": 238,
+    "sha256": "4e4a5dd126c2e6cc7918727a0180fb284c766fc5cbc83746601bf3240e51c821"
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/models/context_recalibrator_v4.joblib",
+    "size_bytes": 1743,
+    "sha256": "91053247eb8b860f73b0cd0c89d380b9a07500b51281ac0b6ab1ecf0a6caabd8"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "FIRELINE_Explainable_Modeling_250Grids_README.md",
+    "size_bytes": 2343,
+    "sha256": "6259fa647c415d8053105bf1412d61a04a065ce590a8601c5697e66f8e8422e0"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "notebooks/06_FIRELINE_Modeling_250Grids_Explainable.ipynb",
+    "size_bytes": 79871,
+    "sha256": "58a57faeede02a87961849411b73acf6d351742ab57b3f4f600f5f6d8beaca07"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "notebooks/06_FIRELINE_Modeling_250Grids_Explainable.executed.ipynb",
+    "size_bytes": 2499841,
+    "sha256": "ebf5dc8b39fb89fc18b011bb28609472577cf487291434e2984b1100fa0ae9b0"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "scripts/build_fireline_modeling_checkpoint_notebook.py",
+    "size_bytes": 64708,
+    "sha256": "3ec33c290ae1068ad00a5cb7fe82346db73e5c33d63477dbc28bd12daf3a9ba9"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "scripts/execute_notebook_inprocess.py",
+    "size_bytes": 3758,
+    "sha256": "1c1c3e2b6b9ae62722d0ef066f4b4452f870dd31676d928115a3bca25afd6199"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/MODEL_CARD.md",
+    "size_bytes": 1545,
+    "sha256": "0767b22a52ddc128cc49ee47da16d09f6ab950d587c3c6f62a3218806f85f413"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/spatial_holdout_metrics.csv",
+    "size_bytes": 202,
+    "sha256": "c0ce365fbd58910a58d707f751854a5d666eb5450f225561c1f9210e08bfdc14"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/test_alert_budget.csv",
+    "size_bytes": 266,
+    "sha256": "dbc6ec2feade30577f76e545a6da809525de3cee05e5c6f155ce7cd96728bd3b"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/validation_predictions.parquet",
+    "size_bytes": 928692,
+    "sha256": "da91caf0aa7378fa42f4b114571e133f5b6906fb0e6f886b06d606eaed29e6c3"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/ablation_results.csv",
+    "size_bytes": 1001,
+    "sha256": "f041ff133543a3ebc534f21c9fada529a55aa05da98221880fa4b5ef8b8866d2"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/RUN_METADATA.json",
+    "size_bytes": 4066,
+    "sha256": "673fb99699063f962efb274aeb7a878806769e367ab998486c72b66559f0f37d"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/decision_gate.csv",
+    "size_bytes": 575,
+    "sha256": "1f0f11e6bceaf372132042735124e323fb27d46c41ed842c2f9ce229a1fb1721"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/shap_global_importance.csv",
+    "size_bytes": 2634,
+    "sha256": "f610140fba656be12d58cb05ffaa47ce8e5e1ea530df97162bd303449f09432f"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/permutation_importance.csv",
+    "size_bytes": 3888,
+    "sha256": "6b4ab637bd4e2bc5b3b4c2972d26ad5eb83de89117c217f943afe40ff6dafb51"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/test_metrics.csv",
+    "size_bytes": 410,
+    "sha256": "313035947504086f12fb263302c6f4d98a9c7a5375843d94a5b8dee975e9eeb5"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/test_predictions.parquet",
+    "size_bytes": 918070,
+    "sha256": "e1a18f34c4974fff85fbc28aa7bb292faccd7a5ad7bc72ac4adfa135adcbd147"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/comparison_110_vs_250.csv",
+    "size_bytes": 1066,
+    "sha256": "a93d8765fc4748d327a1207612ab267355f2149b073c4de29676fb26ba377418"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/validation_model_comparison.csv",
+    "size_bytes": 823,
+    "sha256": "3f93ede9c4b31b1127fd32cada65923ae0efb9d74b1a26d41ddd0da081bffd58"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/threshold_choice_validation_f2.csv",
+    "size_bytes": 120,
+    "sha256": "7e0147f303b048f8bc042d5cb3ec038e9d16fa08819d7d1785598142133fb08f"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/fireline_best_model.joblib",
+    "size_bytes": 630698,
+    "sha256": "02bc90b29b4e4c6dfbeaf825ca0834ec78a127b86e691b05c3ffee98843af3e0"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/test_metrics_by_province.csv",
+    "size_bytes": 720,
+    "sha256": "fd41cc579858d9d0d019c597781a2e187cfa86a09228275f080fb5781436f9d1"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/requirements_modeling.txt",
+    "size_bytes": 177,
+    "sha256": "a47856c9e41cba83d9f7404dfea1dfad5804a296f7b33c7d29a1e3164b8afb71"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/fireline_modeling_table_250grids_2021_2025.parquet",
+    "size_bytes": 16176776,
+    "sha256": "933faf071062ea3e011e488a6a06a8116928c16c93767c73afe0e13ff3265ca3"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "recovered_sample500/data/processed/openmeteo_weather_sample_500_v1/current_available/openmeteo_weather_available_250grids_2021_2025.parquet",
+    "size_bytes": 4470137,
+    "sha256": "d820c91f36181598723c961154e62a4059f15c2d694864c2379b7a7c7813ba48"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "recovered_sample500/data/processed/openmeteo_weather_sample_500_v1/current_available/CURRENT_AVAILABLE_QA.json",
+    "size_bytes": 1536,
+    "sha256": "415313a777ff173672f90089682d22c2465739a38ba2876a906ef320bfa37a87"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "recovered_sample500/data/processed/openmeteo_weather_sample_500_v1/selected_training_grids_500.csv",
+    "size_bytes": 83038,
+    "sha256": "1394c6c4c767cc4916323cd7d18209f2e05b83f34c2a35abbe626b5c17160867"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "recovered_sample500/data/processed/openmeteo_weather_sample_500_v1/SELECTION_SUMMARY.json",
+    "size_bytes": 1410,
+    "sha256": "954fc2a213c5b73622becf8d16f4e48cfe27055ad8e827f92adfef398c3a9b2d"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=validation/target_year=2024/part-000.parquet",
+    "size_bytes": 4345615,
+    "sha256": "a9b72a82975a911437a86a7fd9190011361e1342bac10781b8ae14077f441113"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=test/target_year=2025/part-000.parquet",
+    "size_bytes": 4193535,
+    "sha256": "4ea3fc5dfa91f3b03aad89683788135ceb799b17a5695ca3df701aae96e74f2f"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=train/target_year=2021/part-000.parquet",
+    "size_bytes": 4009212,
+    "sha256": "993810e2a6be97c03a6a345a3dad279cbfff76059009b570baf2226d3d5efda1"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=train/target_year=2023/part-000.parquet",
+    "size_bytes": 4838302,
+    "sha256": "de43f446e8c96a6c9956a1cffffe48efa32a341ffa5f88df4fcb30c7a52eb1b0"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=train/target_year=2022/part-000.parquet",
+    "size_bytes": 4001400,
+    "sha256": "becdd64e028157fb822719e2aaa8c38853c5637e9f9061f20672b4bab6ced1af"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/firms_noaa20_kalimantan_2018_2025.parquet",
+    "size_bytes": 10129734,
+    "sha256": "8f47aa8b4c287387b298635b433b5409892bdb7b030e9fbb6dadc800a4e9eb26"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/kalimantan_grid_0p1deg.csv",
+    "size_bytes": 470464,
+    "sha256": "5e2b159bfcfd13ef9366cec1bc0add3238af42d5014f117c289fd4ba4dd4f747"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_static_features_v1/fireline_static_hazard_features.parquet",
+    "size_bytes": 134092,
+    "sha256": "b502170861f6a416719b0e1a4cf083917fe941d6a5d27749529e7b79813884c1"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "baseline_250_metrics/ablation_results.csv",
+    "size_bytes": 1001,
+    "sha256": "f041ff133543a3ebc534f21c9fada529a55aa05da98221880fa4b5ef8b8866d2"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "baseline_250_metrics/spatial_holdout_metrics.csv",
+    "size_bytes": 202,
+    "sha256": "c0ce365fbd58910a58d707f751854a5d666eb5450f225561c1f9210e08bfdc14"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "baseline_250_metrics/test_alert_budget.csv",
+    "size_bytes": 266,
+    "sha256": "dbc6ec2feade30577f76e545a6da809525de3cee05e5c6f155ce7cd96728bd3b"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "baseline_250_metrics/test_metrics_by_province.csv",
+    "size_bytes": 720,
+    "sha256": "fd41cc579858d9d0d019c597781a2e187cfa86a09228275f080fb5781436f9d1"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "baseline_250_metrics/RUN_METADATA.json",
+    "size_bytes": 4066,
+    "sha256": "673fb99699063f962efb274aeb7a878806769e367ab998486c72b66559f0f37d"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "baseline_250_metrics/test_metrics.csv",
+    "size_bytes": 410,
+    "sha256": "313035947504086f12fb263302c6f4d98a9c7a5375843d94a5b8dee975e9eeb5"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "FIRELINE_Explainable_Modeling_370Grids_README.md",
+    "size_bytes": 1762,
+    "sha256": "1ba42a1807a9b31d467c51a047d76a3515a8272404aa595ca9621288349396d7"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "notebooks/06_FIRELINE_Modeling_370Grids_Explainable.ipynb",
+    "size_bytes": 79871,
+    "sha256": "c4cade8eb9d557c3ea3d0c29ca9456b721fce04b7df286b55372143bfaacc9b8"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "notebooks/06_FIRELINE_Modeling_370Grids_Explainable.executed.ipynb",
+    "size_bytes": 2477295,
+    "sha256": "5788997b329b057e243eb4bc145f7bcb1f3683eb5c13a77ab1a04702549e3e87"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "recovered_sample500/data/processed/openmeteo_weather_sample_500_v1/SELECTION_SUMMARY.json",
+    "size_bytes": 1410,
+    "sha256": "954fc2a213c5b73622becf8d16f4e48cfe27055ad8e827f92adfef398c3a9b2d"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "recovered_sample500/data/processed/openmeteo_weather_sample_500_v1/selected_training_grids_500.csv",
+    "size_bytes": 83038,
+    "sha256": "1394c6c4c767cc4916323cd7d18209f2e05b83f34c2a35abbe626b5c17160867"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "recovered_sample500/data/processed/openmeteo_weather_sample_500_v1/current_available/CURRENT_AVAILABLE_QA.json",
+    "size_bytes": 1982,
+    "sha256": "9455690dac97457ef1875930c097b88c5e6f8010f0916974e2f1be6a5f54f1f1"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "recovered_sample500/data/processed/openmeteo_weather_sample_500_v1/current_available/openmeteo_weather_available_370grids_2021_2025.parquet",
+    "size_bytes": 6627562,
+    "sha256": "3c95ac24df33871441e6533c24ab442c22a1abf84a8ae5e3849b0fe982e5c987"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "scripts/execute_notebook_inprocess.py",
+    "size_bytes": 3758,
+    "sha256": "1c1c3e2b6b9ae62722d0ef066f4b4452f870dd31676d928115a3bca25afd6199"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "scripts/build_fireline_modeling_checkpoint_notebook.py",
+    "size_bytes": 64708,
+    "sha256": "3ec33c290ae1068ad00a5cb7fe82346db73e5c33d63477dbc28bd12daf3a9ba9"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "scripts/qa_and_compare_370.py",
+    "size_bytes": 5736,
+    "sha256": "3cfcb9dc1b81b09d1dc75e57e07c3d6384cc8da775b35f247d3a361a3c11b0ee"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/test_predictions.parquet",
+    "size_bytes": 829706,
+    "sha256": "4275bcb82100ec30d0142be699c054c10441e43c72f17c4a9800c530b2f299b2"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/permutation_importance.csv",
+    "size_bytes": 3928,
+    "sha256": "ef4e840f245da020a9ef0d44bc40e130f221704ce412208d112469c8fbc9c678"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/ablation_results.csv",
+    "size_bytes": 1005,
+    "sha256": "f1121fda13e0290b63756ca53f9952fb26b38dbb79c4eb9c93bdaad01a8ceffe"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/test_confusion_matrix.csv",
+    "size_bytes": 32,
+    "sha256": "64e5118e00bc6d065491b8720fc7915144eeab177af55755bf3fdbf777f677ce"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/requirements_modeling.txt",
+    "size_bytes": 177,
+    "sha256": "a47856c9e41cba83d9f7404dfea1dfad5804a296f7b33c7d29a1e3164b8afb71"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/spatial_holdout_metrics.csv",
+    "size_bytes": 201,
+    "sha256": "9fe20150d07188baeabed183396b7f60b9348bb95f6e0a8ad2ca274e371f06d0"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/test_alert_budget.csv",
+    "size_bytes": 269,
+    "sha256": "8563acde6ca28b80b6bcc0598f694939a3140ace58498fe87b6d8f5ff15b5275"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/shap_global_importance.csv",
+    "size_bytes": 2193,
+    "sha256": "d8a76f1dd1f560ffe6b0f18c6b1acdd1d692537f813de6b168e128ffd7b3472c"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/threshold_choice_validation_f2.csv",
+    "size_bytes": 119,
+    "sha256": "7e396e65f13d2236a7dbfc9af06aa73aea93b3e9e3bb5cdb7e3805be885863b5"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/fireline_best_model.joblib",
+    "size_bytes": 923147,
+    "sha256": "253787003c382d3b7ed990bfa428ab1db357d2f924a51b12f67e5d7dc66d2f3b"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/test_metrics_by_province.csv",
+    "size_bytes": 721,
+    "sha256": "77f35c7d7ffc6a4efef120890084d7b2bae1e01aa4992979c9f1fb3483087cb0"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/MODELING_QA_REPORT.json",
+    "size_bytes": 645,
+    "sha256": "7a83250e9ee7acd458d9d827b29e7ddf33dff3fe54063b025fc4bdc61c3a506d"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/validation_model_comparison.csv",
+    "size_bytes": 819,
+    "sha256": "a942895e3d6b300cf7bc28bb30e8e721e6af67ca1a88dec8cc8bd5470a2a3a2c"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/decision_gate.csv",
+    "size_bytes": 575,
+    "sha256": "ac11c263386c8c9bc01adb080a41adca5ff3c996d24fb9b7c725d515b4e4f6c6"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/fireline_modeling_table_370grids_2021_2025.parquet",
+    "size_bytes": 23545007,
+    "sha256": "35e69c1898df3ca0b802282597dd416607bab39eaa5a90c7080efce7f3b9e5e7"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/MODEL_CARD.md",
+    "size_bytes": 1541,
+    "sha256": "9ded44945e3329e5d4fb5647775e2236704613011bfb9b58ae04562f72890681"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/RUN_METADATA.json",
+    "size_bytes": 4052,
+    "sha256": "205da9f12f04e471e64791fefd81178608f0bda47b4de8497539dee20ca44729"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/comparison_250_vs_370.csv",
+    "size_bytes": 963,
+    "sha256": "01844c746a0c1ec1a01bc20798e3c37dc1f25953eccac8c702c8c6cf0fe31eac"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/validation_predictions.parquet",
+    "size_bytes": 844363,
+    "sha256": "67166aef23de8e78806d75ba5f598b3e93c02bedd7dfc28021afd6881cec72b8"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/test_calibration_curve_quantile10.csv",
+    "size_bytes": 437,
+    "sha256": "0ac20e8d336989aaafb1573f02373adb353f527854c21c4c0f4d1d19c47edc97"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/test_metrics.csv",
+    "size_bytes": 402,
+    "sha256": "c1c479dd709493be5f17b8b99852e3287c1c3a607e4f7926227c08d2dad8f0f6"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_static_features_v1/fireline_static_hazard_features.parquet",
+    "size_bytes": 134092,
+    "sha256": "b502170861f6a416719b0e1a4cf083917fe941d6a5d27749529e7b79813884c1"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/firms_noaa20_kalimantan_2018_2025.parquet",
+    "size_bytes": 10129734,
+    "sha256": "8f47aa8b4c287387b298635b433b5409892bdb7b030e9fbb6dadc800a4e9eb26"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/kalimantan_grid_0p1deg.csv",
+    "size_bytes": 470464,
+    "sha256": "5e2b159bfcfd13ef9366cec1bc0add3238af42d5014f117c289fd4ba4dd4f747"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=train/target_year=2023/part-000.parquet",
+    "size_bytes": 4838302,
+    "sha256": "de43f446e8c96a6c9956a1cffffe48efa32a341ffa5f88df4fcb30c7a52eb1b0"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=train/target_year=2022/part-000.parquet",
+    "size_bytes": 4001400,
+    "sha256": "becdd64e028157fb822719e2aaa8c38853c5637e9f9061f20672b4bab6ced1af"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=train/target_year=2021/part-000.parquet",
+    "size_bytes": 4009212,
+    "sha256": "993810e2a6be97c03a6a345a3dad279cbfff76059009b570baf2226d3d5efda1"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=validation/target_year=2024/part-000.parquet",
+    "size_bytes": 4345615,
+    "sha256": "a9b72a82975a911437a86a7fd9190011361e1342bac10781b8ae14077f441113"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=test/target_year=2025/part-000.parquet",
+    "size_bytes": 4193535,
+    "sha256": "4ea3fc5dfa91f3b03aad89683788135ceb799b17a5695ca3df701aae96e74f2f"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_static_features_v1/fireline_static_hazard_features.parquet",
+    "size_bytes": 134092,
+    "sha256": "b502170861f6a416719b0e1a4cf083917fe941d6a5d27749529e7b79813884c1"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=train/target_year=2022/part-000.parquet",
+    "size_bytes": 4001400,
+    "sha256": "becdd64e028157fb822719e2aaa8c38853c5637e9f9061f20672b4bab6ced1af"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=train/target_year=2021/part-000.parquet",
+    "size_bytes": 4009212,
+    "sha256": "993810e2a6be97c03a6a345a3dad279cbfff76059009b570baf2226d3d5efda1"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=train/target_year=2023/part-000.parquet",
+    "size_bytes": 4838302,
+    "sha256": "de43f446e8c96a6c9956a1cffffe48efa32a341ffa5f88df4fcb30c7a52eb1b0"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=validation/target_year=2024/part-000.parquet",
+    "size_bytes": 4345615,
+    "sha256": "a9b72a82975a911437a86a7fd9190011361e1342bac10781b8ae14077f441113"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=test/target_year=2025/part-000.parquet",
+    "size_bytes": 4193535,
+    "sha256": "4ea3fc5dfa91f3b03aad89683788135ceb799b17a5695ca3df701aae96e74f2f"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/firms_noaa20_kalimantan_2018_2025.parquet",
+    "size_bytes": 10129734,
+    "sha256": "8f47aa8b4c287387b298635b433b5409892bdb7b030e9fbb6dadc800a4e9eb26"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/kalimantan_grid_0p1deg.csv",
+    "size_bytes": 470464,
+    "sha256": "5e2b159bfcfd13ef9366cec1bc0add3238af42d5014f117c289fd4ba4dd4f747"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/test_metrics.csv",
+    "size_bytes": 401,
+    "sha256": "6cf1f382bc67e5feb00833863e2caf1973dd54c9a4a7df95bd70ac4e18a259be"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/threshold_choice_validation_f2.csv",
+    "size_bytes": 118,
+    "sha256": "fe3be53e82ff8f935796c1e6ed35364345ed00feaba394e27515d9af134f6d77"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/fireline_best_model.joblib",
+    "size_bytes": 916729,
+    "sha256": "a0a0d102704b9c76bbc328c9b44a240c348ee093ea7800f7b5acb01811edf8b5"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/MODELING_QA_REPORT.json",
+    "size_bytes": 645,
+    "sha256": "a72b15d6ec3a4c72ed218e945add0f226f5315d0a7668a4546f4139df7ed729e"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/test_alert_budget.csv",
+    "size_bytes": 267,
+    "sha256": "69aa235a5c60e9a4fba1e868ee5c5920335028f0ac1321ab67b39707873820ae"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/requirements_modeling.txt",
+    "size_bytes": 177,
+    "sha256": "a47856c9e41cba83d9f7404dfea1dfad5804a296f7b33c7d29a1e3164b8afb71"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/test_metrics_by_province.csv",
+    "size_bytes": 727,
+    "sha256": "008982d8105a0d4225329823140815d0bdf83e0fa704653ab65592900ecbae51"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/comparison_250_vs_460.csv",
+    "size_bytes": 963,
+    "sha256": "5ab0afdf4143c267c766e35a12bd9ac2ce5c9f652028042a48951602c04be53c"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/ablation_results.csv",
+    "size_bytes": 1003,
+    "sha256": "961855101264eea32a1d85ae0cac5f518f85fe12e9b5d567f43758f605233544"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/test_calibration_curve_quantile10.csv",
+    "size_bytes": 454,
+    "sha256": "eca27e53b36c8bc0d182df0187bee28f20f128c1301f9b8a64ba057d6b510aa7"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/decision_gate.csv",
+    "size_bytes": 576,
+    "sha256": "f84fefa9511370c876a297e15e33a67b820909c5cea6fc9f73a3e15584d85eee"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/spatial_holdout_metrics.csv",
+    "size_bytes": 204,
+    "sha256": "80f1509021566b954d8e20213c01c47e286f3566ea4bd17a55961b440984e8c3"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/MODEL_CARD.md",
+    "size_bytes": 1541,
+    "sha256": "db922d55aac54a88bf3c5c2cbdafbfd37290d3ffa4ef258b461dc52f3770e9d8"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/validation_predictions.parquet",
+    "size_bytes": 1070444,
+    "sha256": "91ea09459fd7e2ab6b3e27982e19189f7ec19436282c8f54f35b91ef049734fd"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/RUN_METADATA.json",
+    "size_bytes": 4053,
+    "sha256": "b71456ba72bba72641b96c66b21f6c1b43918a7d74ce2b46e2fbc07f5fd84914"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/test_confusion_matrix.csv",
+    "size_bytes": 32,
+    "sha256": "64a2118a73675bc71a350f56828a3a1198fc2528784d1984ace0d731b9c212e1"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/permutation_importance.csv",
+    "size_bytes": 3927,
+    "sha256": "89fc360ce75647251b998382709bcf8b1188dfa79ab0da56c40d8adc962dfb7d"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/validation_model_comparison.csv",
+    "size_bytes": 823,
+    "sha256": "b6ae94083bd215281f31b4e69620acbc6f58f3d2a93894d8b3ac783fe3158614"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/fireline_modeling_table_460grids_2021_2025.parquet",
+    "size_bytes": 28147832,
+    "sha256": "607a3268d431ee57a7c0cf9d0e3f9b064808a47a1e6486332d7df6aa1ac594fe"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/test_predictions.parquet",
+    "size_bytes": 1057046,
+    "sha256": "7ee6cc5cd659317aff542a4f11cd04792dd8b2ca2bdf647b4b052cc81fba6b09"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/shap_global_importance.csv",
+    "size_bytes": 2184,
+    "sha256": "fc31a9f16f4041c14136fc415882421c304a6b715cb4c88d327e8ed1dec4be40"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "notebooks/06_FIRELINE_Modeling_460Grids_Explainable.ipynb",
+    "size_bytes": 79871,
+    "sha256": "3d9a87598a50c92d3ea0b4991005f8c9c70a7b4c3b2ce72afa4f2be6d591fe63"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "notebooks/06_FIRELINE_Modeling_460Grids_Explainable.executed.ipynb",
+    "size_bytes": 2479587,
+    "sha256": "eb783ac7e85e76b3d2b1d5dd4051430eea1e3cde47a02492c4dfd81c9bf0136f"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "notebooks/06_FIRELINE_Modeling_Latest_Grids_Explainable.ipynb",
+    "size_bytes": 79871,
+    "sha256": "3d9a87598a50c92d3ea0b4991005f8c9c70a7b4c3b2ce72afa4f2be6d591fe63"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "scripts/build_fireline_modeling_checkpoint_notebook.py",
+    "size_bytes": 64708,
+    "sha256": "3ec33c290ae1068ad00a5cb7fe82346db73e5c33d63477dbc28bd12daf3a9ba9"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "scripts/execute_notebook_inprocess.py",
+    "size_bytes": 3758,
+    "sha256": "1c1c3e2b6b9ae62722d0ef066f4b4452f870dd31676d928115a3bca25afd6199"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "scripts/qa_and_compare_460.py",
+    "size_bytes": 5736,
+    "sha256": "46c2ca715d935d0266d1894491a0e0e26177bbc31de83b57bf184caea5dbabfd"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "recovered_sample500/data/processed/openmeteo_weather_sample_500_v1/current_available/CURRENT_AVAILABLE_QA.json",
+    "size_bytes": 2312,
+    "sha256": "c878c6a3628cf747ed4b589f10ccc3d0f68c80e4880d34c548f60bb7ca5b717c"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "recovered_sample500/data/processed/openmeteo_weather_sample_500_v1/current_available/openmeteo_weather_available_460grids_2021_2025.parquet",
+    "size_bytes": 7963774,
+    "sha256": "d05e2ccf2cffb45c5ffb808b853071fe957d785874cc352da5c7cb71203d50e7"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "recovered_sample500/data/processed/openmeteo_weather_sample_500_v1/selected_training_grids_500.csv",
+    "size_bytes": 83038,
+    "sha256": "1394c6c4c767cc4916323cd7d18209f2e05b83f34c2a35abbe626b5c17160867"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "recovered_sample500/data/processed/openmeteo_weather_sample_500_v1/SELECTION_SUMMARY.json",
+    "size_bytes": 1410,
+    "sha256": "954fc2a213c5b73622becf8d16f4e48cfe27055ad8e827f92adfef398c3a9b2d"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "FIRELINE_Explainable_Modeling_460Grids_README.md",
+    "size_bytes": 1631,
+    "sha256": "d6288dc0abd0043a77dae93060b350a0f826ebb7daa080fc01a03538efa7101b"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "baseline_250_metrics/test_metrics.csv",
+    "size_bytes": 410,
+    "sha256": "313035947504086f12fb263302c6f4d98a9c7a5375843d94a5b8dee975e9eeb5"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "baseline_250_metrics/test_alert_budget.csv",
+    "size_bytes": 266,
+    "sha256": "dbc6ec2feade30577f76e545a6da809525de3cee05e5c6f155ce7cd96728bd3b"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "baseline_250_metrics/test_metrics_by_province.csv",
+    "size_bytes": 720,
+    "sha256": "fd41cc579858d9d0d019c597781a2e187cfa86a09228275f080fb5781436f9d1"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "baseline_250_metrics/ablation_results.csv",
+    "size_bytes": 1001,
+    "sha256": "f041ff133543a3ebc534f21c9fada529a55aa05da98221880fa4b5ef8b8866d2"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "baseline_250_metrics/spatial_holdout_metrics.csv",
+    "size_bytes": 202,
+    "sha256": "c0ce365fbd58910a58d707f751854a5d666eb5450f225561c1f9210e08bfdc14"
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "baseline_250_metrics/RUN_METADATA.json",
+    "size_bytes": 4066,
+    "sha256": "673fb99699063f962efb274aeb7a878806769e367ab998486c72b66559f0f37d"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/reports/score_comparison.csv",
+    "size_bytes": 5253,
+    "sha256": "5b71f4636dd2186e549cba7b1f3c56a975846c02f64e7132d365fdf69c2989aa"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/reports/paired_date_bootstrap.csv",
+    "size_bytes": 3929,
+    "sha256": "e76764c8447832c67cf35b1a799913646c9fd47f7263640077db94c63460d656"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/reports/skew_decision.csv",
+    "size_bytes": 1856,
+    "sha256": "462ec00928c4e2c94aa2a75a42a6ddd4858c8a66c00d22467bba5f5fcc7392c6"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/reports/feature_parity.csv",
+    "size_bytes": 37779,
+    "sha256": "ae4f4ae23dee0c9054cd672fe34ccb5d07d07659c013cae380b25603f36c5714"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/reports/champion_reproduction.json",
+    "size_bytes": 263,
+    "sha256": "08e4f073ed95fe26c15f35bd1dfd16ccbed0119b455d5ee301b301441bebdbec"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/reports/pilot_metadata.json",
+    "size_bytes": 2212,
+    "sha256": "13c7ebef6b1511bfb92e1da5efb6c3e2932afa7fc85fd799bddefb85dd681dc4"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/reports/final_skew_assessment.json",
+    "size_bytes": 469,
+    "sha256": "7ee5d77d9164d755ebfc7a768bee715685f0db25e0dbecc2349deef73fd3b672"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/forecast_parity_pilot.py",
+    "size_bytes": 25602,
+    "sha256": "de2d3f431ca08780b4f2b3425accfab014b5a86e47954c0aceb06d21eea93d35"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/data/gfs_fixed_lead_d1_daily.parquet",
+    "size_bytes": 2097637,
+    "sha256": "9bc1314af17583793dfd5c38cf0c2f7854171e3503bcfacda0dd49b68754abf9"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/data/pilot_grids.csv",
+    "size_bytes": 38826,
+    "sha256": "798737442136ad180f9bd30b303473ff85a7df9dd670464726e53a8f12633fbb"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/data/ifs_fixed_lead_d1_daily.parquet",
+    "size_bytes": 1642980,
+    "sha256": "7e2734b47c29ed1feab995c53de21652d921d26410c72fa9936c40ee98c66d9f"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/data/pilot_original_features.parquet",
+    "size_bytes": 225412,
+    "sha256": "24b5667ac7ba7d6ada7c5a797ccec5e1d17952efb068d01359a123c605e506f4"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/data/pilot_predictions.parquet",
+    "size_bytes": 182600,
+    "sha256": "bfcd8011358805b620624b645f1457cf7df8a477a43978979629640516ec89f5"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/requirements.txt",
+    "size_bytes": 139,
+    "sha256": "ff2de7305a91a829c51661ad677689e4a13a2b6d3d02f1e2c2ffb34eae787008"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/README.md",
+    "size_bytes": 8184,
+    "sha256": "0621a7f9383e33033d3d4c49b8e6b4c8f94269260df74777bf469722c06c2f04"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/bootstrap_skew.py",
+    "size_bytes": 6225,
+    "sha256": "43e886eaa33b5d5778350a97244f50b0bb365e0b1af9cb64138401701fee3b5d"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/gfs/batch_0007.json.gz",
+    "size_bytes": 521919,
+    "sha256": "8e0663544b40e1ba9e8f570ff82856069f2576114db7b93c225f1601bbbd6e4d"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/gfs/batch_0013.json.gz",
+    "size_bytes": 516260,
+    "sha256": "e354712ab00b9a6f259afc4404926b7ed26fd56de271a3fd1fe3d32a7dee9e08"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/gfs/batch_0002.json.gz",
+    "size_bytes": 509363,
+    "sha256": "37758909b04b5c3cbc2c3eb86953ca4b5113673395ae33665e08a4932f8db9d7"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/gfs/batch_0012.json.gz",
+    "size_bytes": 513755,
+    "sha256": "f85c36ce9e5040e401b24819b6dc1e22cf8c838eb25abc93de1fdda0ae16c4de"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/gfs/batch_0011.json.gz",
+    "size_bytes": 513976,
+    "sha256": "732f19808d57cd24077b71c21a187c0c241cb61a2833d50edf222206e6d0a9a2"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/gfs/batch_0016.json.gz",
+    "size_bytes": 83603,
+    "sha256": "cc64ecbfb4a5c00b7edb7edca8ae863adbdabe7cccf12c80c2b415db233853a9"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/gfs/batch_0014.json.gz",
+    "size_bytes": 514086,
+    "sha256": "c84d05bc4d11d9dde887c7581b70f8de57eea3d40d56058e28508703544575cc"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/gfs/batch_0005.json.gz",
+    "size_bytes": 512527,
+    "sha256": "99a984eaf6aa0362e762caceaca800cc914623c9150d74d70986e40c54bba89d"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/gfs/batch_0000.json.gz",
+    "size_bytes": 517830,
+    "sha256": "add937fa718c769fca2c61af0d1156aae2706634aeb2825608ccb9378fb8e8ef"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/gfs/batch_0003.json.gz",
+    "size_bytes": 508910,
+    "sha256": "66a9892874389661705933babb47987635bdc2b188fe574b217db85f7efdb621"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/gfs/batch_0015.json.gz",
+    "size_bytes": 512932,
+    "sha256": "e4c58118e049e2024efb3e880fd8147a63e00b999dd74e03a619f91c7f6832f9"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/gfs/batch_0004.json.gz",
+    "size_bytes": 508754,
+    "sha256": "685b1c086b729f03b4e8bfee3eb54a58ec3500bdce03263f7e71c35561a0f1aa"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/gfs/batch_0001.json.gz",
+    "size_bytes": 510905,
+    "sha256": "9fa830b6868c087dd666bbee4066535c839af80080c7ce98c713a428f635c6ed"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/gfs/batch_0008.json.gz",
+    "size_bytes": 518672,
+    "sha256": "95ce946b3b6f35ba0d15420915d8f105d229649702eb9c585f42f3c26a660f46"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/gfs/batch_0010.json.gz",
+    "size_bytes": 511771,
+    "sha256": "c3db0b8f3a2d300c1f252a8f5790debd47fa850f9e3afd5390920a54a1e7c7c1"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/gfs/batch_0009.json.gz",
+    "size_bytes": 515570,
+    "sha256": "01cd4b27a5bd7eb986e3d9ff3d3a38ace0d7b388c59d4dcdaa031a01e5596068"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/gfs/batch_0006.json.gz",
+    "size_bytes": 514875,
+    "sha256": "ce6439b058125600dea6ab314ed8ac2b6e5e3e356a4950552031f77df8b7ab16"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/ifs/batch_0007.json.gz",
+    "size_bytes": 499148,
+    "sha256": "c1e2fe53f2dd67aaa90647e1b309fa369d2848752aa14651b42daf63e327c7cf"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/ifs/batch_0013.json.gz",
+    "size_bytes": 495990,
+    "sha256": "457d5040770a7f6dc78ec1a562c80baaf14a13f4058851c03aedc96ada105e88"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/ifs/batch_0002.json.gz",
+    "size_bytes": 496229,
+    "sha256": "0b6f27f556b1c7e7736dede549028565fd94130aa5e356c7ab379fa4eb010b48"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/ifs/batch_0012.json.gz",
+    "size_bytes": 497724,
+    "sha256": "efb5e35f9f8f54db78977141f31c910ddce64b677912a5cc757d0980cdf9f87e"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/ifs/batch_0011.json.gz",
+    "size_bytes": 498517,
+    "sha256": "b2fbed130a3724a241a3c2e9250e5e3d70db3683a1e17e69e39ce81a5ad66e4a"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/ifs/batch_0016.json.gz",
+    "size_bytes": 80566,
+    "sha256": "99c82a481fddede53407e1711973fd54d2b66754a869e9eb37d92d13f8df29a1"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/ifs/batch_0014.json.gz",
+    "size_bytes": 490928,
+    "sha256": "1a99594e5f0cdc1bd8560f2282d504baf5e364e0658cd8701486fce4054241db"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/ifs/batch_0005.json.gz",
+    "size_bytes": 496778,
+    "sha256": "d466dd5c16b4ca5950ea79fd907d5f631a6db5204c69b0dfb8c4abcc4c2a901a"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/ifs/batch_0000.json.gz",
+    "size_bytes": 498968,
+    "sha256": "ec5b0815109f74bd48c72d283f8f0c14b2d79d44218e32c132ec8eabea9be698"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/ifs/batch_0003.json.gz",
+    "size_bytes": 495401,
+    "sha256": "3c22c4f0305d46b8c1cb406b17fd5d97f3d200b6a03a706bb8f7d93f1564663c"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/ifs/batch_0015.json.gz",
+    "size_bytes": 493325,
+    "sha256": "f08b980d87d75fb00c4742b81f7888e1e3e37ebc2c8a84b0151e8121bcddf305"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/ifs/batch_0004.json.gz",
+    "size_bytes": 491835,
+    "sha256": "6e710b23eb66aedcb7b9d40e2eafbcfd56773af3f5e4be35a56379da819c7f22"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/ifs/batch_0001.json.gz",
+    "size_bytes": 495875,
+    "sha256": "1da41edb3e5a48c8e958a218d7129dee1e03bc8c6b060a2b40d4eed09fff780c"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/ifs/batch_0008.json.gz",
+    "size_bytes": 497754,
+    "sha256": "e798570d07daf40f91747359c996650ce36985869905f2a01666d17de2ab1f2b"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/ifs/batch_0010.json.gz",
+    "size_bytes": 492781,
+    "sha256": "5427115ba627172cba9f7ace49172ee1d584b898f313e7337209a9601c2347c4"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/ifs/batch_0009.json.gz",
+    "size_bytes": 497365,
+    "sha256": "4cdf9a18bcb072d5ac8b136671bfff70324b52d3f1bdeaa4789992524edc2bfa"
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/cache/ifs/batch_0006.json.gz",
+    "size_bytes": 498897,
+    "sha256": "b0ac4be50c0d3e0771df6a8afa1b14c6dcdca9cec03950409c97bd3ff3f49e4b"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Model_v1.zip",
+    "member": "FULL_DOMAIN_MODEL_REPORT.md",
+    "size_bytes": 3503,
+    "sha256": "ae5cd65f0086dede6b78ac2905ec3a9d1f3adc2b595ca3b38db5408afc61403a"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Model_v1.zip",
+    "member": "requirements_full_domain.txt",
+    "size_bytes": 92,
+    "sha256": "3a989cfdb24dfcecd383f83e509e7b4ddf6c84d5237178b5062423f1c92a1e06"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Model_v1.zip",
+    "member": "scripts/prepare_full_domain.py",
+    "size_bytes": 17941,
+    "sha256": "5fa2953ef2a71332b0ff67160153c9483a3b2229953c810ea69a5c0d6e0c04b1"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Model_v1.zip",
+    "member": "scripts/train_full_domain.py",
+    "size_bytes": 15354,
+    "sha256": "a8b7b4d7d46d78efe1471dbd6cff6e87e7b2340a72ff44aa29141a705c8d2ff1"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Model_v1.zip",
+    "member": "scripts/finalize_full_domain_run.py",
+    "size_bytes": 8442,
+    "sha256": "58b68a9db9fa7258f5bab06429e034c5d429aa23b15e2c2b11251d17a7c0cc6b"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Model_v1.zip",
+    "member": "models/fireline_full_domain_best_model.joblib",
+    "size_bytes": 193857,
+    "sha256": "521370e94b6b9d43af7f77a8f8a53e5389f600ff55b67391c9eaf1c9f7e0ac5b"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Model_v1.zip",
+    "member": "models/fireline_full_domain_best_model.ubj",
+    "size_bytes": 599481,
+    "sha256": "1b36e4973d6b9993a1e9a43ccac53e72858a35c73b67c81ead29ca7bbb21a369"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Model_v1.zip",
+    "member": "predictions/test_predictions.parquet",
+    "size_bytes": 7480157,
+    "sha256": "163122c120d44f3d83e10a7e3df1355be1968f7e1e4ed2bb1017932521786c1f"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Model_v1.zip",
+    "member": "predictions/validation_predictions.parquet",
+    "size_bytes": 7439154,
+    "sha256": "548bba4619dc2b4b62d9945263c105ac8180415010721775e2b6f7d404c041bd"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Model_v1.zip",
+    "member": "reports/feature_manifest.json",
+    "size_bytes": 2445,
+    "sha256": "ba7583d99bd185006e8c6ac5aafba57223e7ed4302bcea1cce433cd3552078f7"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Model_v1.zip",
+    "member": "reports/test_metrics.csv",
+    "size_bytes": 417,
+    "sha256": "78fb93ba6096b2095266fc903a5b7cb5637a4e29c32ffca7ac0a28e9b62459c7"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Model_v1.zip",
+    "member": "reports/validation_model_comparison.csv",
+    "size_bytes": 959,
+    "sha256": "bcb8a326948354f7d0ab13e8a4afa7438430a854c74c30b2f23070466f313d32"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Model_v1.zip",
+    "member": "reports/test_metrics_by_weather_coverage.csv",
+    "size_bytes": 937,
+    "sha256": "ceb5a87154708ba96ef30838704b14940ea586bc02a5dc385f98995ce03deb6a"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Model_v1.zip",
+    "member": "reports/weather_annual_qa.csv",
+    "size_bytes": 1163,
+    "sha256": "dc325bb66e691951a2023dcff3b46f3b2ce55b2d0fb8a53ad8b7c07017244ab2"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Model_v1.zip",
+    "member": "reports/modeling_annual_qa.csv",
+    "size_bytes": 1036,
+    "sha256": "1546f3a4c4c32091d9515fe49d015ad888b6e2f2f16d5aef05ae31228c1e03ba"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Model_v1.zip",
+    "member": "reports/validation_f2_threshold_curve_compact.csv",
+    "size_bytes": 340229,
+    "sha256": "e4ac231f26a10856f9c2b43bfd81dbb279239cdf348388a607438f881d8e1b00"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Model_v1.zip",
+    "member": "reports/split_audit.csv",
+    "size_bytes": 183,
+    "sha256": "1918d4e56a86b2a97ea560a0ff29940055d39b463118e63046181d06f7dc3540"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Model_v1.zip",
+    "member": "reports/run_metadata.json",
+    "size_bytes": 3601,
+    "sha256": "7d976859e19425b6f8e3b487abcf782ce3fadb5fb2d2759187d83e7e041a05b4"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Model_v1.zip",
+    "member": "reports/test_alert_budget.csv",
+    "size_bytes": 305,
+    "sha256": "bfbe4579a2600ff7da1c3130f13d4b066d4d966404daa6ac7660b37bffbaf576"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Model_v1.zip",
+    "member": "reports/test_metrics_by_province.csv",
+    "size_bytes": 1499,
+    "sha256": "97e752247789ff64fb04ef43f31621028096ea58599cf2bcfc9e950c47583dd6"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Model_v1.zip",
+    "member": "reports/feature_importance_gain.csv",
+    "size_bytes": 2332,
+    "sha256": "45184bc95463b5d1ec3b84883445394dc571d803861b55275e84f7d3d6bc989f"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "size_bytes": 3469,
+    "sha256": "24d26faf0d7def7a0d8d2738194cea7ca466cc7f773ec0ea8e95086789ab0fa8"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/data/raw/README.md",
+    "size_bytes": 169,
+    "sha256": "7da573403f4cecce7d7887d3c67647e51fb34b745577eeafa117d2e914fbca3a"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/data/processed/predictions/validation_predictions.parquet",
+    "size_bytes": 9489041,
+    "sha256": "6548ac364a2169e18714955af2942990da8c45f861cbc9dc6a25b59b5da097d6"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/data/processed/predictions/test_predictions.parquet",
+    "size_bytes": 9491646,
+    "sha256": "ed130de1871eca9d9aa617d15197306e8f1e74b305c8c128def0d12a4cba5991"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/data/processed/model_input_2025_schema_sample.parquet",
+    "size_bytes": 3864747,
+    "sha256": "696eb7233803a3e45064fffc713911f9d9a6f3dbb15a252ffd55c2271349c6b2"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/requirements_optimized.txt",
+    "size_bytes": 166,
+    "sha256": "2806c323432c8045106a106314d227fc1546894abe18460bed390347567ae88e"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/models/fireline_optimized_challenger.joblib",
+    "size_bytes": 2301610,
+    "sha256": "c5ef2ba3cb8d3f04848d9263b1a94042b230ceaad502f654cfcdbdcf81ee6e1f"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/models/xgb_tuned_challenger.ubj",
+    "size_bytes": 2540123,
+    "sha256": "054b390beb161e2bc8fe3e99dfd59d6b8693490265a9f6e63a3a999ac46baa73"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/models/released_baseline_model.joblib",
+    "size_bytes": 193857,
+    "sha256": "521370e94b6b9d43af7f77a8f8a53e5389f600ff55b67391c9eaf1c9f7e0ac5b"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/README.md",
+    "size_bytes": 2997,
+    "sha256": "31474700c4d998523ec7571dacf5e0f76eaed6cafbdff0464d0b9f40b21bc851"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/reports/best_params.json",
+    "size_bytes": 352,
+    "sha256": "0f64b51a7deec1ca36f6ca2852e188f7f384bbf13b05a3dbb381b24b886f9c81"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/reports/feature_qa.csv",
+    "size_bytes": 150,
+    "sha256": "5646b554ffc45eecde0a447eb847d6fe608d220e64dbbcd781b72b609be024f8"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/reports/ablation_test.csv",
+    "size_bytes": 722,
+    "sha256": "72732783461f86a785ada8aec171ab7a57ee6c5c58482d99e68354ea0e4927e5"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/reports/test_metrics_by_province.csv",
+    "size_bytes": 1492,
+    "sha256": "468bf89933db235f1095d426fa13ecf08759f4783cc81d7303a2aa9b814ae945"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/reports/qa_report.json",
+    "size_bytes": 1257,
+    "sha256": "43692e9fd31e6d4f1247ac430b8ba8b1c0fbc14ef1ff82cae075c75e9ce82db4"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/reports/champion_challenger_comparison.csv",
+    "size_bytes": 706,
+    "sha256": "62e7e37702bcc8777ff891a3607aae6278bb424f48d248b49893045a1067bb35"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/reports/optuna_trials.csv",
+    "size_bytes": 2945,
+    "sha256": "3e284bf852a1e65cc9a29fe75823830b5f98e0883bb1733a2933b3138777f862"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/reports/test_alert_budget.csv",
+    "size_bytes": 374,
+    "sha256": "1f7804e1c7715a77580af7bac11b895c058a7ed50807664e7cb080e9d990dd79"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/reports/baseline_reproduction_qa.json",
+    "size_bytes": 321,
+    "sha256": "0d7ad91d4633a5a22761d478b001e854d36ae39b823e4ed981a5647ce315063b"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/reports/run_metadata.json",
+    "size_bytes": 2417,
+    "sha256": "1a7741a99be68fc99e9eaacf2e922ced86875566e7d5e4b32cdf8cdc07164e02"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/reports/feature_manifest.json",
+    "size_bytes": 3703,
+    "sha256": "f01dc9c5dfcd455b5cef6353673a335a2e239aa2b189712019cf380deab7e3e7"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/reports/validation_candidate_comparison.csv",
+    "size_bytes": 4498,
+    "sha256": "f1946af777e4ac8e6d8f73726ce6ea46f275359ecebf4d28ecca480932ed008f"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/reports/spatial_holdout_comparison.csv",
+    "size_bytes": 412,
+    "sha256": "b9a1ef1ef283cc7ad8a9aa05230abc217cbb12cc3715043ed72c90564fe277a3"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/reports/promotion_decision.json",
+    "size_bytes": 379,
+    "sha256": "416ec931b46733f4d384546f4858c5f6b93ed017bfdd529fdbd588509e1dc69f"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/reports/test_metrics.csv",
+    "size_bytes": 486,
+    "sha256": "6e5132205a70ccf995039065739de0318cba79c0edb30c004f4a0fafff22d9c3"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/notebooks/09_FIRELINE_Full_Domain_Optimization.executed.ipynb",
+    "size_bytes": 12938,
+    "sha256": "7241b741492d6e84625d46a735c58c9574e3f71695e16009cc22d98a053da0fe"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/notebooks/09_FIRELINE_Full_Domain_Optimization.ipynb",
+    "size_bytes": 3949,
+    "sha256": "a1089c840b8528ca1bf83466bd93183063c04a3ccb41d228943766a7acf4357e"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/scripts/prepare_full_domain.py",
+    "size_bytes": 18164,
+    "sha256": "2e96c98ac27afe375a610d5d7799534a0f7b0155e32f314527735b8cbe2962b4"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/scripts/finalize_optimization_release.py",
+    "size_bytes": 8126,
+    "sha256": "aadc0a5d0dc21fdb565c9947ee5276fad4151d24780d0d464d050abb8e6f950d"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/scripts/execute_notebook_inprocess.py",
+    "size_bytes": 2423,
+    "sha256": "d8243579bc0469258b327513d8cd4493d1c4beda494808080d6c575d51a7aaed"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/scripts/build_challenger_features.py",
+    "size_bytes": 11124,
+    "sha256": "48eb3313887a091d6ad978d4fc5012121677d34422afddc1ebde7aed87e518b6"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/scripts/train_optimized_challenger.py",
+    "size_bytes": 21705,
+    "sha256": "03fad240992dc81501566574780be22ecb2f57a22ba6a18289edebdd77ccd7a8"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/scripts/create_optimization_notebook.py",
+    "size_bytes": 2659,
+    "sha256": "ae194d0e1852f030613601d48fcc1b8ab966e804fbef0fa68795ce8a0eb0d130"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/explainability/permutation_importance.csv",
+    "size_bytes": 5404,
+    "sha256": "67e04442d6a3519c9e45f104f8659b178fd33f8ec1afc695295f71d71b50c847"
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/explainability/shap_global_importance.csv",
+    "size_bytes": 2942,
+    "sha256": "2ba52be535a1d9e1068d42ca9a51ae210fb5a9e9f938a619bcf37daa4562bc6f"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/PRESENTATION_SUMMARY.md",
+    "size_bytes": 1443,
+    "sha256": "d6bfe936ea06dd8c5572631f7ad721e67893b18e14e48a7167d6f2ece6c603b3"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/README.md",
+    "size_bytes": 3978,
+    "sha256": "14e6a8cb99d4cecc978bb8170eaf60d3a9d80188a61462e0596d3c3d35b65961"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/requirements.txt",
+    "size_bytes": 79,
+    "sha256": "0d9ad8bd7cc88d37b344d5d62a43a6d47a8da003666714554f2e66991111a439"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "size_bytes": 4255,
+    "sha256": "7844a6f917d7457a8bbff64a8caf8776911fe2ed2cd2a00dfc84c479f21ab6fa"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/data/raw_master_grid/kalimantan_grid_0p1deg.csv",
+    "size_bytes": 470464,
+    "sha256": "5e2b159bfcfd13ef9366cec1bc0add3238af42d5014f117c289fd4ba4dd4f747"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/data/raw_external_audit/fireline_v7_forest_2021.csv",
+    "size_bytes": 1388027,
+    "sha256": "f62754a0be81f0b737ea0f3731f820556d7c1e96e67c283c120d5a888eddf239"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/data/raw_external_audit/fireline_v7_forest_2022.csv",
+    "size_bytes": 1388650,
+    "sha256": "2f1b2db48b6e4ae9ce981e168daf9bdd8fd69c1739293680868dd763ab9fe72d"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/data/raw_external_audit/fireline_v7_forest_2025.csv",
+    "size_bytes": 1378781,
+    "sha256": "b26e0ba55300e9380bcbd190e715ebf37051a78f0d03b069b4a25f72de6a9ae9"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/data/raw_external_audit/fireline_v7_static_human.csv",
+    "size_bytes": 962273,
+    "sha256": "35e67fe6b49852bae5709a44255d49c63dfbcf2cd7afb77df351195e2f19e6bf"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/data/raw_external_audit/fireline_v7_forest_2024.csv",
+    "size_bytes": 1383309,
+    "sha256": "21d3dc4fcd67eb48cd394c108fa9709d75c34c3a0554533c74f6b5e5706c7280"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/data/raw_external_audit/fireline_v7_forest_2023.csv",
+    "size_bytes": 1388282,
+    "sha256": "cb875d1a52c172adfa9b3ae3634c406f5669908759779d14c289138a217ae17b"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/data/processed/test_v7_predictions.parquet",
+    "size_bytes": 17634095,
+    "sha256": "3fda72d525fab1037e2431851e70626c608540ece574607e1a785d20985610e6"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/data/processed/safe_external_features_by_grid.parquet",
+    "size_bytes": 113661,
+    "sha256": "06ed777d6bfe5f28e99bcc0522347ec83a61c682ae45d197bf110eb87220ebca"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/metadata/release_qa.json",
+    "size_bytes": 1087,
+    "sha256": "f3304aeead9fb701ef7501304fdfe4d32f680514900378814760beb48cc14131"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/metadata/champion_reference.json",
+    "size_bytes": 190,
+    "sha256": "eedb32d0083b829080d7ca266bf5775bcb4715e83770e61e3a9509356d52be6a"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/scripts/repair_temporal_comparison.py",
+    "size_bytes": 5668,
+    "sha256": "d426f52e92c3eee6b9c1e3037236505fd987512c3657fa33e59bbbac0d42b8b6"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/scripts/build_result_notebook.py",
+    "size_bytes": 4294,
+    "sha256": "941fadc2dbff50c5ef446df3b01985f9c8ca8733d2172cb83079f3db539c60f9"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/scripts/build_release.py",
+    "size_bytes": 6258,
+    "sha256": "af790ba28ef887532387e9d4819534cb8ffafe1a6537f02fdaf28edd7abba5fb"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/scripts/explain_v7.py",
+    "size_bytes": 3040,
+    "sha256": "8cde808f2db7c7c943b1d4dbc5ddd891cb4a0ede1ed43b5ca6ee22a57041d98d"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/scripts/attach_safe_external_features.py",
+    "size_bytes": 5267,
+    "sha256": "93a992770b335bedf648303f60db3e2ca2b7eb06846117fe087c830c62c99f86"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/scripts/prepare_full_domain.py",
+    "size_bytes": 18164,
+    "sha256": "2e96c98ac27afe375a610d5d7799534a0f7b0155e32f314527735b8cbe2962b4"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/scripts/train_v7_safe_external.py",
+    "size_bytes": 19787,
+    "sha256": "f58616dd4a6727e45168a7b1e5d58a400e6de35141a04cafd501118cf4addda7"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/scripts/build_challenger_features.py",
+    "size_bytes": 11124,
+    "sha256": "48eb3313887a091d6ad978d4fc5012121677d34422afddc1ebde7aed87e518b6"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/notebooks/FIRELINE_Safe_External_v7_Executed.ipynb",
+    "size_bytes": 9481,
+    "sha256": "4329e22fa7db69ab7c4e37caa157d429b8680798ee4eff2c2374b196007f40ab"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/notebooks/FIRELINE_Safe_External_v7_Source.ipynb",
+    "size_bytes": 3895,
+    "sha256": "ffb9184c79e57fafe4a5003dcc9019248b8d95cc08787d835b5b351ea06656dc"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/models/spatial_v7_models.joblib",
+    "size_bytes": 1783875,
+    "sha256": "48ea8a6310e2deb86a52df0bbcab16f5fda1ea0edcf2b616851e6c0a494e068e"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/models/fireline_safe_external_v7.joblib",
+    "size_bytes": 1726133,
+    "sha256": "ab93645a76dd2ee51a41870b29992469307c3649a993070aeb08648503739002"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/reports/base_feature_manifest.json",
+    "size_bytes": 2445,
+    "sha256": "ba7583d99bd185006e8c6ac5aafba57223e7ed4302bcea1cce433cd3552078f7"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/reports/v7_explainability_qa.json",
+    "size_bytes": 288,
+    "sha256": "a718af3203b44111f98c3afd061dd6cb7ce792c3ce3ae2beeea4ebeb74c24ab6"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/reports/base_modeling_annual_qa.csv",
+    "size_bytes": 1111,
+    "sha256": "64cb8822607e486e3f01474388a5ab3012b7b5fa267680c17aa45f7f57f2d57e"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/reports/v7_feature_importance.csv",
+    "size_bytes": 13985,
+    "sha256": "b3b9ad870e6f01ebbde38be1797163a23de0993901dde06456b2288753ec11ac"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/reports/feature_engineering_feature_qa.csv",
+    "size_bytes": 165,
+    "sha256": "be8c1479be190b92e73d179424e72855caaf9a727b21a3e9f4e117ef03bee2f4"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/reports/v7_metrics_by_province.csv",
+    "size_bytes": 1748,
+    "sha256": "2516c83e10fffe459921ed09222f6a83c9cf2c28b019c9916ded558ddf1c0038"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/reports/promotion_decision.json",
+    "size_bytes": 6296,
+    "sha256": "46304f817a376973f590ac432263568222f543cfd736ac6b83b724225e909e43"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/reports/spatial_v7_by_province.csv",
+    "size_bytes": 1695,
+    "sha256": "07741c275d44da6b96c8a42037dcb47669a43cec56578eca4c44307a85792000"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/reports/feature_engineering_feature_manifest.json",
+    "size_bytes": 3703,
+    "sha256": "f01dc9c5dfcd455b5cef6353673a335a2e239aa2b189712019cf380deab7e3e7"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/reports/base_weather_annual_qa.csv",
+    "size_bytes": 921,
+    "sha256": "5513740ef125b82449af73d4e0ba44ceff81697305ee4dc2a997f0069b2d16d6"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/reports/external_join_qa.csv",
+    "size_bytes": 666,
+    "sha256": "2a9a5b7350c9362bcf007974c2c8d927d885c08d7109292fcfe1a6579ad2181a"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/reports/spatial_holdout_comparison.csv",
+    "size_bytes": 830,
+    "sha256": "517dedcc2ea6e16df46fde12187da8440ae7c486a6d93ea7b83efc5a21c4cee4"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/reports/external_source_qa.json",
+    "size_bytes": 798,
+    "sha256": "c4cf40920967df1f97fa41b4ec2757727c06c09b3bdcd76576202ea2fa0a663d"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/reports/v7_external_feature_importance.csv",
+    "size_bytes": 1147,
+    "sha256": "2a602ad817dbd03b8402c5cc02c13985164c6e65a59da27ea915c2732015df0f"
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/reports/temporal_test_comparison.csv",
+    "size_bytes": 1481,
+    "sha256": "755be49d189bc69e42415aa48cd88a7a2f919934165bbaaf6e6bc6f921926c18"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "size_bytes": 4278,
+    "sha256": "eb390fc07edcc0ec71bd66683a1413813fcee841b864be39b1314a97a3705e19"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/README.md",
+    "size_bytes": 2421,
+    "sha256": "edc574717c58416097002cf990f0a713d45e0c91b4853c052164b66a32ae891a"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/baseline_predictions/test_predictions.parquet",
+    "size_bytes": 9491646,
+    "sha256": "ed130de1871eca9d9aa617d15197306e8f1e74b305c8c128def0d12a4cba5991"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/baseline_predictions/validation_predictions.parquet",
+    "size_bytes": 9489041,
+    "sha256": "6548ac364a2169e18714955af2942990da8c45f861cbc9dc6a25b59b5da097d6"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/data/DATA_MANIFEST.md",
+    "size_bytes": 606,
+    "sha256": "6526a5408ea1612ba6d90b0b2758d8b649e3770a9c8ac9609468642b93a80246"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/data/qa/modeling_annual_qa.csv",
+    "size_bytes": 1106,
+    "sha256": "c3847fc03a418b1f06622632c44985db66268a52945133f9adb25833c818b784"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/data/qa/weather_annual_qa.csv",
+    "size_bytes": 801,
+    "sha256": "79bdb2553f181d57ac33bfbb38dac1bd751518d121cb1f705017b888d71e4430"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/data/reference/fireline_static_hazard_features.parquet",
+    "size_bytes": 134092,
+    "sha256": "b502170861f6a416719b0e1a4cf083917fe941d6a5d27749529e7b79813884c1"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/notebooks/FIRELINE_Target_Specific_v5_executed.ipynb",
+    "size_bytes": 5825,
+    "sha256": "e3134655e7abf6a464186084f92e36bdc1b0db13fc53cbda2c69ed212099e1a2"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/notebooks/FIRELINE_Target_Specific_v5_source.ipynb",
+    "size_bytes": 2640,
+    "sha256": "461ecf212442aefdb54cfdc980b806f006691013b59661c84ba70a01345a8e01"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/reports/delivery_qa.json",
+    "size_bytes": 115,
+    "sha256": "d5641423a06783090e5dd8df18d5aa1cdd98bebedce30a5e094142090167711b"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/reports/feature_manifest.json",
+    "size_bytes": 2445,
+    "sha256": "ba7583d99bd185006e8c6ac5aafba57223e7ed4302bcea1cce433cd3552078f7"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/reports/modeling_annual_qa.csv",
+    "size_bytes": 1106,
+    "sha256": "c3847fc03a418b1f06622632c44985db66268a52945133f9adb25833c818b784"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/reports/promotion_decision.json",
+    "size_bytes": 406,
+    "sha256": "ed0e1e5c363403b13c0ed68c5e2c817a98ac28f5aa35465539a3cce9702a95f3"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/reports/weather_annual_qa.csv",
+    "size_bytes": 801,
+    "sha256": "79bdb2553f181d57ac33bfbb38dac1bd751518d121cb1f705017b888d71e4430"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/reports_challenger/feature_manifest.json",
+    "size_bytes": 3703,
+    "sha256": "f01dc9c5dfcd455b5cef6353673a335a2e239aa2b189712019cf380deab7e3e7"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/reports_challenger/feature_qa.csv",
+    "size_bytes": 165,
+    "sha256": "13cc976d54f91b3d66391a5f27e6aeb61fe001a648e5fa8d1115dad52cb00dd1"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/scripts/build_challenger_features.py",
+    "size_bytes": 11124,
+    "sha256": "48eb3313887a091d6ad978d4fc5012121677d34422afddc1ebde7aed87e518b6"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/scripts/build_delivery.py",
+    "size_bytes": 7827,
+    "sha256": "c013410bd9bd3afa15c933120e5925f41d2c06230d5b4f9f654562828ed15360"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/scripts/build_v5_long_horizon_and_targets.py",
+    "size_bytes": 8548,
+    "sha256": "fc9f77df1082cd1fceb277c0ba91efef64847a2e0206766dc31c3d51bad825b8"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/scripts/evaluate_individual_subtype_models.py",
+    "size_bytes": 2808,
+    "sha256": "80044bb4f3b6e08f2bbb06c0d716fb4499683a2147d304fde09b932883502797"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/scripts/execute_notebook_inprocess.py",
+    "size_bytes": 1971,
+    "sha256": "e2cba9cb013aa76dbfec3b3bc3b35a4d1c965bd4e6fb3a9a2e423583edff1a65"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/scripts/finalize_delivery.py",
+    "size_bytes": 2455,
+    "sha256": "786d77931d2e29563466e91985ca0648ff8875b4ff7aea44064ebc2dc4618ee7"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/scripts/prepare_full_domain.py",
+    "size_bytes": 18203,
+    "sha256": "8a251fc0610832753c2d5faf8d5f36523d31c1a84444c96c7e708d1887380140"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/scripts/train_v5_target_specific.py",
+    "size_bytes": 13969,
+    "sha256": "22cc8a8a9855bdbe900f73d30af2344e950fc114c814b47dabe081398ac3b384"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/training_outputs/models/fireline_target_specific_v5.joblib",
+    "size_bytes": 8087308,
+    "sha256": "bc1b0b08de1b610bf6f28fa6d4d787942f1db4e1bd0a3b0f4f115b6411f6bb5d"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/training_outputs/predictions/test_predictions_v5.parquet",
+    "size_bytes": 25051800,
+    "sha256": "e9b42e44d26baa7a0af70127b7da6849f09f35e12ab7c4ae1b22535f00c24aeb"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/training_outputs/reports/feature_importance_global_v5.csv",
+    "size_bytes": 4504,
+    "sha256": "9baf26334c40d00e55f9a2a23fcd881b932420c2f6faa8105633cdccfae075c6"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/training_outputs/reports/feature_importance_target_new_ignition_7d.csv",
+    "size_bytes": 4363,
+    "sha256": "218a32ef2f6d55665588c1346df7ef60bb512c3fb8713ec7848857445ca12af1"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/training_outputs/reports/feature_importance_target_recurrent_nearby_7d.csv",
+    "size_bytes": 4457,
+    "sha256": "56f95e79868c1c5d7188af9e1984afbfe3f53b42b4497f5f9ec7db2820efc2be"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/training_outputs/reports/feature_importance_target_recurrent_same_7d.csv",
+    "size_bytes": 4507,
+    "sha256": "d693b3670bcaf4a7b30aa84bf842e934333c5939273a078b62c045d286829199"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/training_outputs/reports/fit_runtime.csv",
+    "size_bytes": 316,
+    "sha256": "2f9284a59e97b53c6fc88b2ab46d7615ffd5190714a0f5b5e39838922af22a38"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/training_outputs/reports/individual_subtype_model_metrics.csv",
+    "size_bytes": 704,
+    "sha256": "3d886498c0ae23a722ad52283d1fb0f373a85cb9ea20c8e0e270298f86e104c4"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/training_outputs/reports/run_metadata.json",
+    "size_bytes": 1061,
+    "sha256": "a6ed57ad9096e05a3bfea8d951ac4a63c55e95c52be786b5911dad87ccc98ed6"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/training_outputs/reports/test_alert_budget.csv",
+    "size_bytes": 333,
+    "sha256": "eff11211f59652e41148accaaffe0ea3e09eb5813d8a7df769ab66806656360b"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/training_outputs/reports/test_candidate_comparison.csv",
+    "size_bytes": 1220,
+    "sha256": "0a178349b5729a60e4ec7dbfadfdf12db86856b13515ca95216cf054ca3b3c32"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/training_outputs/reports/test_metrics_by_province.csv",
+    "size_bytes": 1421,
+    "sha256": "72108d75bb594bd38a25c8b65c52536bc8775c70151e6c368aeb09c304843fee"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/training_outputs/reports/test_metrics_by_subtype.csv",
+    "size_bytes": 401,
+    "sha256": "308c5e70c261fb136929a1d64dd7b19ce41bc2ade2d30ffd8080b411327442c4"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/training_outputs/reports/validation_candidate_comparison.csv",
+    "size_bytes": 1663,
+    "sha256": "d48db550932dec2b3c99e49d61c901ddcc13954eab0391b59abafd4bd07997be"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/v5_reports/feature_manifest.json",
+    "size_bytes": 5684,
+    "sha256": "7c9f1b9a63972beaa6f4268b7ebe4cb45a395dd35889c00484b8fe615eea6c31"
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/v5_reports/feature_qa.csv",
+    "size_bytes": 416,
+    "sha256": "95bf27a26e07c1dd236ca2a44d100f3128ce3b9782c81450642cf4be0ebfd5ea"
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/INFERENCE_CONTRACT.md",
+    "size_bytes": 1736,
+    "sha256": "e6c53aee10e8ae4d6bee5b96e22d0d7573b966384e7f99636b5bb05800b0b24c"
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/README.md",
+    "size_bytes": 876,
+    "sha256": "55471be82a0f550874cbd0675b8467d57aa6b08213e485235ada98168f172b21"
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/SHA256SUMS.txt",
+    "size_bytes": 2216,
+    "sha256": "06d8396375113588e13bc6848278d2a2f734e3bca95fe34eef011c7844525ce6"
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/contracts/inference_input.schema.json",
+    "size_bytes": 11730,
+    "sha256": "1ca8aff74cbfc95b4de9d91a14d9446c5de6d816bd6e766b362d42c17265617b"
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/contracts/inference_output.schema.json",
+    "size_bytes": 1150,
+    "sha256": "b8fc084189f7b1eb47dcd222499f4c7f325e01bb9c7177530edac52924ef27e6"
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/data/expected_output_2025-08-01.parquet",
+    "size_bytes": 42530,
+    "sha256": "ea60e1dedab2becc61ba2359585d2bae4aff0621971c181c50a1e282b9cec9dd"
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/data/inference_input_2025-08-01.parquet",
+    "size_bytes": 872284,
+    "sha256": "d51b30c13bed221d1898e8a591a91d1bb73a2618b59bca5b04eff0dc761d6ecc"
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/data/portable_output_2025-08-01.parquet",
+    "size_bytes": 71010,
+    "sha256": "ce2c3b35486da98e8c92ded74a237efb191adb226dfed0f0a20a390b08b9e375"
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/data/reproduced_output_2025-08-01.parquet",
+    "size_bytes": 71717,
+    "sha256": "ecde674e14a1f0bd1f2d2cc063a53e6234a913abd9c548f0d3a875a86744343d"
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/models/context_recalibrator_v4.joblib",
+    "size_bytes": 1743,
+    "sha256": "91053247eb8b860f73b0cd0c89d380b9a07500b51281ac0b6ab1ecf0a6caabd8"
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/models/fireline_optimized_v3_base.joblib",
+    "size_bytes": 2301610,
+    "sha256": "c5ef2ba3cb8d3f04848d9263b1a94042b230ceaad502f654cfcdbdcf81ee6e1f"
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/models/portable/lightgbm_challenger.txt",
+    "size_bytes": 1713923,
+    "sha256": "8688e7fdbac19deba9fe514ddc948d4e55a27a53b9b495978438f967fe58cb15"
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/models/portable/model_metadata.json",
+    "size_bytes": 4539,
+    "sha256": "1a595f67d37b670867deeb3e257176dc2ac24e2329f4e318fe2d7f49e8d91331"
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/models/portable/xgb_tuned_challenger.ubj",
+    "size_bytes": 2540233,
+    "sha256": "2a9f2d42d443789f305d1b80b104c7f137cad8cab1b96276c67555c006a5a0ef"
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/reports/inference_reproduction_qa.json",
+    "size_bytes": 183,
+    "sha256": "d504b1404b4fe2749494cb66b828625e3f869675763dce3ff591377ec21df623"
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/reports/portable_inference_reproduction_qa.json",
+    "size_bytes": 186,
+    "sha256": "75289e9d8adf885612d183ee4dbe6a9ce8e8b788c8726916d50428654e6f8d51"
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/reports/release_qa.json",
+    "size_bytes": 215,
+    "sha256": "c1b866664d76bbbcb6f3f9e2d4abb1399cac2026336ee55824fb12c836cefe65"
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/requirements.txt",
+    "size_bytes": 97,
+    "sha256": "9a3d98cf8c314f39eeb97ccbc5998b5eee1d50df4d1d7105f4882104413c33ee"
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/scripts/fireline_v4_inference.py",
+    "size_bytes": 6094,
+    "sha256": "ba1b044639f5497d0ff538acd2c417e4effaad3b9b67ec4af3b07f9b17da7601"
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/scripts/fireline_v4_inference_portable.py",
+    "size_bytes": 5306,
+    "sha256": "c0ac8c35d18ecabd248ea527ad680dba3a2df9a4ef393e93c898ed512014b678"
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/tests/test_inference_contract.py",
+    "size_bytes": 1223,
+    "sha256": "53e0068fc264ab92a353216b787f487c22e3d730d5ec3577c325bde82914b011"
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/v7/V7_EXTERNAL_FEATURE_PLAN.md",
+    "size_bytes": 2142,
+    "sha256": "7c7665eb034f76e74cc26d9e0e05427b15bf16dc62557d66f52d895229637006"
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/v7/gee_extract_v7_features.py",
+    "size_bytes": 4534,
+    "sha256": "73e45d06d7851fbf5f0b6c14c4ec49fcf89f5bec6dc1d623d45b7356e89bfab6"
+  }
+]

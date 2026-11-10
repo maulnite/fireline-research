@@ -20,6 +20,10 @@ drive_exports/
 *.ckpt
 *.h5
 *.onnx
+*.model
+*.safetensors
+*.npy
+*.npz
 *.ubj
 *.bin
 *.tif

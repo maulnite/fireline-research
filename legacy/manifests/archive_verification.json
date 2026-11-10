@@ -1,0 +1,112 @@
+[
+  {
+    "name": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "size_bytes": 22078100,
+    "sha256": "900fa15686bcc236a722e0497fed84e5d133864f9e5da55b2fa8c6ce2c122860",
+    "zip_entries": 39,
+    "zip_file_members": 39,
+    "zip_integrity": "PASS",
+    "original_sha256_match": true,
+    "original_file_count_match": true
+  },
+  {
+    "name": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "size_bytes": 41397265,
+    "sha256": "5231b5725e8760a57409e988d970f5613fc46d687911e17c548972314c2ad50c",
+    "zip_entries": 39,
+    "zip_file_members": 28,
+    "zip_integrity": "PASS",
+    "original_sha256_match": true,
+    "original_file_count_match": true
+  },
+  {
+    "name": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "size_bytes": 49958268,
+    "sha256": "365c20014bb660aaf9d9a6ba3cfc56b30d91149db5823c3eb602abe753b5efcc",
+    "zip_entries": 45,
+    "zip_file_members": 35,
+    "zip_integrity": "PASS",
+    "original_sha256_match": true,
+    "original_file_count_match": true
+  },
+  {
+    "name": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "size_bytes": 56988313,
+    "sha256": "78fa02622ca5497bdf7b8c7747e5d037b59a4b020b8a7e53830aa1b4328a52e2",
+    "zip_entries": 67,
+    "zip_file_members": 45,
+    "zip_integrity": "PASS",
+    "original_sha256_match": true,
+    "original_file_count_match": true
+  },
+  {
+    "name": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "size_bytes": 63942737,
+    "sha256": "7fc787200d8c7c603d1a4f6d5e17a20afe5e910e57e06a692e06c3160e17ae6e",
+    "zip_entries": 68,
+    "zip_file_members": 46,
+    "zip_integrity": "PASS",
+    "original_sha256_match": true,
+    "original_file_count_match": true
+  },
+  {
+    "name": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "size_bytes": 15744183,
+    "sha256": "57cdf7ddf7bc5c9252ddb0bfc7b2dcb435400ec9c5dfe332d485fb5da5e9ff9f",
+    "zip_entries": 56,
+    "zip_file_members": 50,
+    "zip_integrity": "PASS",
+    "original_sha256_match": null,
+    "original_file_count_match": null
+  },
+  {
+    "name": "FIRELINE_Full_Domain_4691_Model_v1.zip",
+    "size_bytes": 15309758,
+    "sha256": "8dc55cd6275d14e98a92547854f8e8e2a8c8fa2d6ccb52b09a21bcbb7837a234",
+    "zip_entries": 24,
+    "zip_file_members": 21,
+    "zip_integrity": "PASS",
+    "original_sha256_match": true,
+    "original_file_count_match": true
+  },
+  {
+    "name": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "size_bytes": 26160018,
+    "sha256": "0e5031edce5fc0ba67ceb12b5819725be59b26c44d46f57fdebdbbae1f8678cb",
+    "zip_entries": 45,
+    "zip_file_members": 35,
+    "zip_integrity": "PASS",
+    "original_sha256_match": true,
+    "original_file_count_match": true
+  },
+  {
+    "name": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "size_bytes": 23133047,
+    "sha256": "5fddff4bf0c57b4293c94bd1831f0573787c6b0e8c4f6548553b68e5901873d4",
+    "zip_entries": 52,
+    "zip_file_members": 42,
+    "zip_integrity": "PASS",
+    "original_sha256_match": true,
+    "original_file_count_match": true
+  },
+  {
+    "name": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "size_bytes": 46923585,
+    "sha256": "ca8cb476eba173d321458999948b78d900ade3ef04d16108cdc6729765b0eb30",
+    "zip_entries": 41,
+    "zip_file_members": 41,
+    "zip_integrity": "PASS",
+    "original_sha256_match": true,
+    "original_file_count_match": true
+  },
+  {
+    "name": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "size_bytes": 5036978,
+    "sha256": "b437a6f5e0e9b97d4403ea7e649d8f7ff4e31147bd12c5b531ae49384212a490",
+    "zip_entries": 23,
+    "zip_file_members": 23,
+    "zip_integrity": "PASS",
+    "original_sha256_match": true,
+    "original_file_count_match": true
+  }
+]

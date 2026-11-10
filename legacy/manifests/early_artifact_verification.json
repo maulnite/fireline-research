@@ -1,0 +1,76 @@
+[
+  {
+    "file": "01_FIRELINE_Full_EDA_NASA_FIRMS.ipynb",
+    "local_path": ".local/phase0/early/01_FIRELINE_Full_EDA_NASA_FIRMS.ipynb.bin",
+    "sha256": "4742b61650d982a48b717c7ec2c0dd0d4f4a59907e77bebd646a67d99e58ca96",
+    "original_sha256_match": true,
+    "cells": 67,
+    "stored_errors": 0
+  },
+  {
+    "file": "02_FIRELINE_Spatial_Filter_Target_Engineering.ipynb",
+    "local_path": ".local/phase0/early/02_FIRELINE_Spatial_Filter_Target_Engineering.ipynb.bin",
+    "sha256": "117ab7e43091ca4ae136f1185209ce5264234a9f6b32a01363fd6f25ddae8205",
+    "original_sha256_match": true,
+    "cells": 21,
+    "stored_errors": 0
+  },
+  {
+    "file": "03_FIRELINE_Static_Feature_Engineering.ipynb",
+    "local_path": ".local/phase0/early/03_FIRELINE_Static_Feature_Engineering.ipynb.bin",
+    "sha256": "54cfe14f89a40ad8d97e5f29791fe3f2407de14264a9de66c85e795a36caa378",
+    "original_sha256_match": true,
+    "cells": 21,
+    "stored_errors": 0
+  },
+  {
+    "file": "04_FIRELINE_Weather_Target_Integration.executed.ipynb",
+    "local_path": ".local/phase0/early/04_FIRELINE_Weather_Target_Integration.executed.ipynb.bin",
+    "sha256": "3b7249227b5a13c276c6878ba49e6de5260d11ec18ff2d580388459b0f6969ef",
+    "original_sha256_match": true,
+    "cells": 25,
+    "stored_errors": 0
+  },
+  {
+    "file": "05_FIRELINE_Modeling_Proof_of_Concept.executed.ipynb",
+    "local_path": ".local/phase0/early/05_FIRELINE_Modeling_Proof_of_Concept.executed.ipynb.bin",
+    "sha256": "b327f51f25f93810355b02297f8afb8bcfb12826c11c5eabfc94c7a7231c684d",
+    "original_sha256_match": true,
+    "cells": 26,
+    "stored_errors": 0
+  },
+  {
+    "file": "06_FIRELINE_Modeling_Latest_Grids_Explainable.executed.ipynb",
+    "local_path": ".local/phase0/early/06_FIRELINE_Modeling_Latest_Grids_Explainable.executed.ipynb.bin",
+    "sha256": "ef5b0b87a86dc356536b652eccb5db3db3ec0f6cdef73133483db0ec06ea5b63",
+    "original_sha256_match": true,
+    "cells": 45,
+    "stored_errors": 0
+  },
+  {
+    "file": "07_FIRELINE_GEE_ERA5Land_Full_4691Grids.ipynb",
+    "local_path": ".local/phase0/early/07_FIRELINE_GEE_ERA5Land_Full_4691Grids.ipynb.bin",
+    "sha256": "f143c5b23a94cf77227b3ff401f6cf4178ee7bdb6d75948b36e0205cebceb10b",
+    "original_sha256_match": true,
+    "cells": 22,
+    "stored_errors": 0
+  },
+  {
+    "file": "download_openmeteo_fireline_full.py",
+    "local_path": ".local/phase0/early/download_openmeteo_fireline_full.py",
+    "sha256": "d8b2d16be2d17272d6e3912d38ce2575e2252924f0c0c699ab3c90615af75dfa",
+    "original_sha256_match": true
+  },
+  {
+    "file": "FIRELINE_Data_Science_Research_Brief.md",
+    "local_path": ".local/phase0/original_docs/FIRELINE_Data_Science_Research_Brief.md",
+    "sha256": "3d561f24bd4233da09b854e29b444e3f8e954f9e573e52500b2ebdeef7db01b1",
+    "original_sha256_match": true
+  },
+  {
+    "file": "README_FIRELINE_PROJECT_AND_DATA.md",
+    "local_path": ".local/phase0/original_docs/README_FIRELINE_PROJECT_AND_DATA.md",
+    "sha256": "ea0b8e9e6c9f8bbb7998d0f5843f2daa6fe9fec8897e6bb002f4defd4b6e1971",
+    "original_sha256_match": true
+  }
+]

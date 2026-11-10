@@ -17,3 +17,9 @@ Tanggal: 2026-11-10. Source register awal dari handoff; akses listing tidak bera
 Alur yang perlu diverifikasi: master grid + FIRMS → filter/aggregation/targets; ERA5-Land + WorldCover/static → historical features; lag/rolling/neighbors → 25 yearly/province model-ready partitions (81 model features, handoff claim) → ensemble → context recalibration → predictions/reports. GFS/IFS fixed-lead parity pilot adalah jalur serving terpisah.
 
 Raw FIRMS 2024–2026 tersedia menurut handoff; processed FIRMS/targets 2018–2025 diarsipkan tetapi seluruh provider-native export lama tidak dipertahankan. Delapan annual ERA5-Land CSV 2018–2025 dan ZIP backup 2021–2025 overlap: tidak boleh di-append sebagai data berbeda. Local storage: `.local/phase0/`, ignored Git; rekam checksum sumber/hasil transfer dan jangan mengubah arsip.
+
+## Verified Phase 0 snapshot — 2026-11-10
+
+Lihat [dataset integrity](../reports/phase0/dataset_integrity.md) dan [source register](../legacy/manifests/drive_source_register.json). Seluruh 25 partitions cocok SHA; 8.565.766 rows / 8.532.929 eligible. Archived targets dan FIRMS copies byte-match processed catalog dan labelnya konsisten. Missing observation masks dipertahankan; coverage fisik per-grid belum diketahui. Master grid dan raw export Agustus 2024–Mei 2026 diunduh untuk lineage checks; tidak dipakai mengganti target. Delapan weather CSV dan lima ZIP backup hanya dilisting. Target/static generation scripts dan national daily quality evidence belum ditemukan dalam scope arsip ini.
+
+Tableau master terkini: 59 header columns, 4.691 unique grid IDs; model-version/scope fields hadir, values seluruh kolom belum diaudit. Broader native docs/PM/team folders: metadata verified, content not audited. Standalone raw provider sources lama dan rasters dinyatakan tidak preserved oleh canonical README; raw-to-target reconstruction tetap blocked.

@@ -1,0 +1,41 @@
+[
+  {
+    "n_rows": 1712215,
+    "positives": 12492,
+    "prevalence": 0.007295812733798033,
+    "duplicate_keys": 0,
+    "invalid_scores": 0,
+    "brier": 0.0063182921451577926,
+    "score": "optimized_v3_raw_score",
+    "file": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/predictions/test_context_recalibrated_predictions.parquet",
+    "sha256": "e1af909e2c1a247d9375257bc7429e00aa7bcf706f57951fc79e31ee4ba90192",
+    "average_precision": 0.2192936877098266,
+    "roc_auc": 0.9312766963021881
+  },
+  {
+    "n_rows": 1712215,
+    "positives": 12492,
+    "prevalence": 0.007295812733798033,
+    "duplicate_keys": 0,
+    "invalid_scores": 0,
+    "brier": 0.0062833483843546195,
+    "score": "context_recalibrated_score",
+    "file": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/predictions/test_context_recalibrated_predictions.parquet",
+    "sha256": "e1af909e2c1a247d9375257bc7429e00aa7bcf706f57951fc79e31ee4ba90192",
+    "average_precision": 0.22686153940543521,
+    "roc_auc": 0.9348615693352257,
+    "stored_alert_metrics": {
+      "alerts": 30980,
+      "tp": 5869,
+      "fp": 25111,
+      "fn": 6623,
+      "precision": 0.1894448030987734,
+      "recall": 0.4698206852385527
+    },
+    "top5_deterministic": {
+      "alerts": 85775,
+      "captured": 4591,
+      "recall": 0.3675152097342299
+    }
+  }
+]
