@@ -1,0 +1,16 @@
+# Research roadmap — planned, not executed
+
+Tanggal: 2026-11-10. Saat ini hanya Phase 0; setiap fase berikut perlu review.
+
+| ID | Rencana |
+|---|---|
+| R0-historical-reproduction | Recompute stored predictions/models dahulu; eventual exact retraining |
+| B0-verified-baseline | Baseline konsisten dengan audit dan evaluation contract |
+| E01-strong-tabular-benchmarks | CatBoost/XGBoost/LightGBM dan tabular baselines |
+| E02-ignition-aware-learning | Definisi dan validasi subgroup tanpa local history; label tetap anomaly |
+| E03-spatial-context-learning | Spatial context dan out-of-region transfer |
+| E04-spatiotemporal-models | Kandidat opsional ConvLSTM/GNN/temporal DL |
+| E05-forecast-consistent-learning | Forecast parity dan serving compatibility |
+| E06-ensemble-calibration | Ensemble dan calibration |
+
+Tidak ada arsitektur diprioritaskan karena GPU. Sebelum optimasi: rolling/OOF development, independent holdout, alert budget, subgroup definitions, environment, dan immutable experiment manifests.

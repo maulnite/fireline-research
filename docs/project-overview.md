@@ -1,0 +1,15 @@
+# Project overview
+
+Tanggal: 2026-11-10. Sumber awal: bootstrap lokal owner, SHA-256 `5b6e5ba91a0ceb7b77017560c0d6f633f5c9cd22af99f105c1cfebf11f6fb71a`. Isi berikut adalah handoff claims sampai audit sumber mendukungnya.
+
+FIRELINE-SIGAP berasal dari konsep fire intelligence dan dukungan respons BPBD Kalimantan: thermal detections, konteks lingkungan/exposure, explainable ranking, prioritas kasus, verifikasi Satgas, dan closed-loop tracking. Tidak semua teknik konsep sudah terintegrasi dalam model utama.
+
+Kontributor historis: Orie (grid, FIRMS/target t+1, weather, WorldCover, ensemble dan recalibration, evaluasi/serving parity); Nazril (ST-DBSCAN, spatial autocorrelation, fire regime, KFDI dan eksplorasi spread); Dea (recurrence dan Isolation Forest); Dion (priority risk, exposure/vulnerability dan optimasi respons).
+
+Dua kanal operasional terpisah: active-response memakai hotspot yang benar-benar terdeteksi hari ini; predictive/preventive memakai skor risiko besok untuk monitoring. Skor prediktif bukan konfirmasi api atau dispatch otomatis.
+
+Tugas supervised Orie: 4.691 grid Kalimantan resolusi 0,1°, satu baris grid × feature_date. `hotspot_detected_next_day` berarti minimal satu VIIRS NOAA-20 vegetation-fire type 0 dengan nominal/high confidence pada grid yang sama, target_date = feature_date + satu hari. Label tidak membuktikan ignition, burned area, severity, atau confirmed fire.
+
+Pelatihan full-domain historis umumnya 2021–2023, selection 2024, benchmark 2025. Catatan lama 110/370 grid dan usulan 2018–2023 tetap dibedakan dari full-domain 4.691. Tableau grid summary terpisah dari daily modeling table; handoff menyebut 59 kolom versus 58 pada laporan lama.
+
+Misi saat ini hanya GitHub initialization dan Phase 0. Semua eksperimen baru dan reproduction execution menunggu review owner/advisor.
