@@ -1,0 +1,415 @@
+[
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/predictions/test_context_recalibrated_predictions.parquet",
+    "status": "readable",
+    "rows": 1712215,
+    "columns": 8
+  },
+  {
+    "archive": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "member": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/positive_and_alert_error_audit.parquet",
+    "status": "readable",
+    "rows": 40439,
+    "columns": 16
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/predictions/test_context_recalibrated_predictions.parquet",
+    "status": "readable",
+    "rows": 1712215,
+    "columns": 8
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/data/context/target_2023.parquet",
+    "status": "readable",
+    "rows": 1712215,
+    "columns": 32
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/data/source_predictions/validation_predictions.parquet",
+    "status": "readable",
+    "rows": 1707524,
+    "columns": 7
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/data/source_predictions/test_predictions.parquet",
+    "status": "readable",
+    "rows": 1712215,
+    "columns": 8
+  },
+  {
+    "archive": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "member": "FIRELINE_Error_Analysis_v4/reports/positive_and_alert_error_audit.parquet",
+    "status": "readable",
+    "rows": 40439,
+    "columns": 16
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/validation_predictions.parquet",
+    "status": "readable",
+    "rows": 91000,
+    "columns": 5
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/test_predictions.parquet",
+    "status": "readable",
+    "rows": 91000,
+    "columns": 5
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/fireline_modeling_table_250grids_2021_2025.parquet",
+    "status": "readable",
+    "rows": 454500,
+    "columns": 81
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "recovered_sample500/data/processed/openmeteo_weather_sample_500_v1/current_available/openmeteo_weather_available_250grids_2021_2025.parquet",
+    "status": "readable",
+    "rows": 456500,
+    "columns": 17
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=validation/target_year=2024/part-000.parquet",
+    "status": "readable",
+    "rows": 1716906,
+    "columns": 32
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=test/target_year=2025/part-000.parquet",
+    "status": "readable",
+    "rows": 1712215,
+    "columns": 32
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=train/target_year=2021/part-000.parquet",
+    "status": "readable",
+    "rows": 1712215,
+    "columns": 32
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=train/target_year=2023/part-000.parquet",
+    "status": "readable",
+    "rows": 1712215,
+    "columns": 32
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=train/target_year=2022/part-000.parquet",
+    "status": "readable",
+    "rows": 1712215,
+    "columns": 32
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/firms_noaa20_kalimantan_2018_2025.parquet",
+    "status": "readable",
+    "rows": 453126,
+    "columns": 22
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "member": "data/processed/fireline_static_features_v1/fireline_static_hazard_features.parquet",
+    "status": "readable",
+    "rows": 4691,
+    "columns": 30
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "recovered_sample500/data/processed/openmeteo_weather_sample_500_v1/current_available/openmeteo_weather_available_370grids_2021_2025.parquet",
+    "status": "readable",
+    "rows": 675620,
+    "columns": 17
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/test_predictions.parquet",
+    "status": "readable",
+    "rows": 134680,
+    "columns": 5
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/fireline_modeling_table_370grids_2021_2025.parquet",
+    "status": "readable",
+    "rows": 672660,
+    "columns": 81
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/validation_predictions.parquet",
+    "status": "readable",
+    "rows": 134680,
+    "columns": 5
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_static_features_v1/fireline_static_hazard_features.parquet",
+    "status": "readable",
+    "rows": 4691,
+    "columns": 30
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/firms_noaa20_kalimantan_2018_2025.parquet",
+    "status": "readable",
+    "rows": 453126,
+    "columns": 22
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=train/target_year=2023/part-000.parquet",
+    "status": "readable",
+    "rows": 1712215,
+    "columns": 32
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=train/target_year=2022/part-000.parquet",
+    "status": "readable",
+    "rows": 1712215,
+    "columns": 32
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=train/target_year=2021/part-000.parquet",
+    "status": "readable",
+    "rows": 1712215,
+    "columns": 32
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=validation/target_year=2024/part-000.parquet",
+    "status": "readable",
+    "rows": 1716906,
+    "columns": 32
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=test/target_year=2025/part-000.parquet",
+    "status": "readable",
+    "rows": 1712215,
+    "columns": 32
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_static_features_v1/fireline_static_hazard_features.parquet",
+    "status": "readable",
+    "rows": 4691,
+    "columns": 30
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=train/target_year=2022/part-000.parquet",
+    "status": "readable",
+    "rows": 1712215,
+    "columns": 32
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=train/target_year=2021/part-000.parquet",
+    "status": "readable",
+    "rows": 1712215,
+    "columns": 32
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=train/target_year=2023/part-000.parquet",
+    "status": "readable",
+    "rows": 1712215,
+    "columns": 32
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=validation/target_year=2024/part-000.parquet",
+    "status": "readable",
+    "rows": 1716906,
+    "columns": 32
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/grid_day_target/split=test/target_year=2025/part-000.parquet",
+    "status": "readable",
+    "rows": 1712215,
+    "columns": 32
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_target_v1/firms_noaa20_kalimantan_2018_2025.parquet",
+    "status": "readable",
+    "rows": 453126,
+    "columns": 22
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/validation_predictions.parquet",
+    "status": "readable",
+    "rows": 167440,
+    "columns": 5
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/fireline_modeling_table_460grids_2021_2025.parquet",
+    "status": "readable",
+    "rows": 836280,
+    "columns": 81
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "data/processed/fireline_modeling_latest_grids_explainable_v1/test_predictions.parquet",
+    "status": "readable",
+    "rows": 167440,
+    "columns": 5
+  },
+  {
+    "archive": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "member": "recovered_sample500/data/processed/openmeteo_weather_sample_500_v1/current_available/openmeteo_weather_available_460grids_2021_2025.parquet",
+    "status": "readable",
+    "rows": 839960,
+    "columns": 17
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/data/gfs_fixed_lead_d1_daily.parquet",
+    "status": "readable",
+    "rows": 37976,
+    "columns": 26
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/data/ifs_fixed_lead_d1_daily.parquet",
+    "status": "readable",
+    "rows": 37976,
+    "columns": 26
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/data/pilot_original_features.parquet",
+    "status": "readable",
+    "rows": 877,
+    "columns": 89
+  },
+  {
+    "archive": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "member": "forecast_parity_pilot/data/pilot_predictions.parquet",
+    "status": "readable",
+    "rows": 877,
+    "columns": 32
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Model_v1.zip",
+    "member": "predictions/test_predictions.parquet",
+    "status": "readable",
+    "rows": 1712215,
+    "columns": 8
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Model_v1.zip",
+    "member": "predictions/validation_predictions.parquet",
+    "status": "readable",
+    "rows": 1707524,
+    "columns": 8
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/data/processed/predictions/validation_predictions.parquet",
+    "status": "readable",
+    "rows": 1707524,
+    "columns": 7
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/data/processed/predictions/test_predictions.parquet",
+    "status": "readable",
+    "rows": 1712215,
+    "columns": 8
+  },
+  {
+    "archive": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "member": "FIRELINE_Full_Domain_4691_Optimized_v3/data/processed/model_input_2025_schema_sample.parquet",
+    "status": "readable",
+    "rows": 20000,
+    "columns": 89
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/data/processed/test_v7_predictions.parquet",
+    "status": "readable",
+    "rows": 1712215,
+    "columns": 7
+  },
+  {
+    "archive": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "member": "FIRELINE_Safe_External_v7_Experiment/data/processed/safe_external_features_by_grid.parquet",
+    "status": "readable",
+    "rows": 4691,
+    "columns": 8
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/baseline_predictions/test_predictions.parquet",
+    "status": "readable",
+    "rows": 1712215,
+    "columns": 8
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/baseline_predictions/validation_predictions.parquet",
+    "status": "readable",
+    "rows": 1707524,
+    "columns": 7
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/data/reference/fireline_static_hazard_features.parquet",
+    "status": "readable",
+    "rows": 4691,
+    "columns": 30
+  },
+  {
+    "archive": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "member": "FIRELINE_Target_Specific_LongHorizon_v5/training_outputs/predictions/test_predictions_v5.parquet",
+    "status": "readable",
+    "rows": 1712215,
+    "columns": 14
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/data/expected_output_2025-08-01.parquet",
+    "status": "readable",
+    "rows": 4691,
+    "columns": 4
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/data/inference_input_2025-08-01.parquet",
+    "status": "readable",
+    "rows": 4691,
+    "columns": 90
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/data/portable_output_2025-08-01.parquet",
+    "status": "readable",
+    "rows": 4691,
+    "columns": 9
+  },
+  {
+    "archive": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "member": "FIRELINE_v4_Deployment_and_v7_Starter/data/reproduced_output_2025-08-01.parquet",
+    "status": "readable",
+    "rows": 4691,
+    "columns": 10
+  }
+]

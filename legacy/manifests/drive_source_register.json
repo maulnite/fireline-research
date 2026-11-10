@@ -1,0 +1,776 @@
+[
+  {
+    "id": "1dZGSX8x3HXJt_n_ZS7H96K53FVjRwslO",
+    "name": "DATASET_CATALOG.csv",
+    "url": "https://drive.google.com/file/d/1dZGSX8x3HXJt_n_ZS7H96K53FVjRwslO/view",
+    "scope": "fetch_dataset_catalog"
+  },
+  {
+    "id": "13Kq_e8fiTOS6PvGLtovIS61AS1B4VI7-",
+    "name": "README_FIRELINE_COMPLETE_JOURNEY.md",
+    "url": "https://drive.google.com/file/d/13Kq_e8fiTOS6PvGLtovIS61AS1B4VI7-/view",
+    "scope": "fetch_journey"
+  },
+  {
+    "id": "1VyxRMhE2kFEkNHNmt_C3TTBfMbpGQwQx",
+    "name": "ORIGINAL_ARTIFACT_MANIFEST.csv",
+    "url": "https://drive.google.com/file/d/1VyxRMhE2kFEkNHNmt_C3TTBfMbpGQwQx/view",
+    "scope": "fetch_original_manifest"
+  },
+  {
+    "id": "10nqbXJ9Osb4qpjPiFqCVTU5E228B5_3S",
+    "name": "partition_manifest.csv",
+    "url": "https://drive.google.com/file/d/10nqbXJ9Osb4qpjPiFqCVTU5E228B5_3S/view",
+    "scope": "fetch_partition_manifest"
+  },
+  {
+    "id": "1rYIjG5_a62-OWvx20mvhh9U6Cm7YOwXm",
+    "name": "README_PROCESSED_DATASETS.md",
+    "url": "https://drive.google.com/file/d/1rYIjG5_a62-OWvx20mvhh9U6Cm7YOwXm/view",
+    "scope": "fetch_processed_readme"
+  },
+  {
+    "id": "101XkE64pjvrEH6I3NGppWDmcUoa9cd5V",
+    "name": "RAW_DATA_CATALOG.csv",
+    "url": "https://drive.google.com/file/d/101XkE64pjvrEH6I3NGppWDmcUoa9cd5V/view",
+    "scope": "fetch_raw_catalog"
+  },
+  {
+    "id": "1WtIpBVjEMin3R7ThEt449ivqUm2uOTvn",
+    "name": "README_RAW_DATASETS.md",
+    "url": "https://drive.google.com/file/d/1WtIpBVjEMin3R7ThEt449ivqUm2uOTvn/view",
+    "scope": "fetch_raw_readme"
+  },
+  {
+    "id": "1OU9X3XmfaXBz7YC2CEvgbczWhyklS6RK",
+    "name": "README_STAGE1_AS_IS.md",
+    "url": "https://drive.google.com/file/d/1OU9X3XmfaXBz7YC2CEvgbczWhyklS6RK/view",
+    "scope": "fetch_stage1_readme"
+  },
+  {
+    "id": "157Kl7eWgljDRf4n06imaPgdwcIU-gHTD",
+    "name": "README_ADD_WEATHER_FILES_SOURCE.md",
+    "url": "https://drive.google.com/file/d/157Kl7eWgljDRf4n06imaPgdwcIU-gHTD/view",
+    "scope": "fetch_weather_note"
+  },
+  {
+    "id": "1O8vbyhWRvYDZKFFzAmc8C4P2CTTBTheB",
+    "name": "FIRELINE_Perjalanan_Eksperimen_End_to_End.pdf",
+    "url": "https://drive.google.com/file/d/1O8vbyhWRvYDZKFFzAmc8C4P2CTTBTheB/view?usp=drivesdk",
+    "size_bytes": "317761",
+    "mime_type": "application/pdf",
+    "scope": "listing_documentation"
+  },
+  {
+    "id": "1cvP_z4NEPopJ_cjf6ZQM4-S1Uqi2wkUJ",
+    "name": "README_FIRELINE_PROJECT_AND_DATA.md",
+    "url": "https://drive.google.com/file/d/1cvP_z4NEPopJ_cjf6ZQM4-S1Uqi2wkUJ/view?usp=drivesdk",
+    "size_bytes": "31358",
+    "mime_type": "text/markdown",
+    "scope": "listing_documentation"
+  },
+  {
+    "id": "1deZFmTuV1s4AEtojvWmp8vBXPMMUX0QX",
+    "name": "FIRELINE_Data_Science_Research_Brief.md",
+    "url": "https://drive.google.com/file/d/1deZFmTuV1s4AEtojvWmp8vBXPMMUX0QX/view?usp=drivesdk",
+    "size_bytes": "20524",
+    "mime_type": "text/markdown",
+    "scope": "listing_documentation"
+  },
+  {
+    "id": "17hz5yUDdFVTHV-bxMW8HBuSr3Zb2tDFJ",
+    "name": "download_openmeteo_fireline_full.py",
+    "url": "https://drive.google.com/file/d/17hz5yUDdFVTHV-bxMW8HBuSr3Zb2tDFJ/view?usp=drivesdk",
+    "size_bytes": "17473",
+    "mime_type": "text/x-python",
+    "scope": "listing_early"
+  },
+  {
+    "id": "1MNAPHAXoOHdnaqn13bXmATxTDvELKxP_",
+    "name": "07_FIRELINE_GEE_ERA5Land_Full_4691Grids.ipynb",
+    "url": "https://drive.google.com/file/d/1MNAPHAXoOHdnaqn13bXmATxTDvELKxP_/view?usp=drivesdk",
+    "size_bytes": "25880",
+    "mime_type": "application/octet-stream",
+    "scope": "listing_early"
+  },
+  {
+    "id": "1soSeS5tKLVEommUvAlXuCFx6BznWbav4",
+    "name": "06_FIRELINE_Modeling_Latest_Grids_Explainable.executed.ipynb",
+    "url": "https://drive.google.com/file/d/1soSeS5tKLVEommUvAlXuCFx6BznWbav4/view?usp=drivesdk",
+    "size_bytes": "2467057",
+    "mime_type": "application/octet-stream",
+    "scope": "listing_early"
+  },
+  {
+    "id": "1ytmA-R4CyA_iuBhuv2nITXTywh2cjXZV",
+    "name": "05_FIRELINE_Modeling_Proof_of_Concept.executed.ipynb",
+    "url": "https://drive.google.com/file/d/1ytmA-R4CyA_iuBhuv2nITXTywh2cjXZV/view?usp=drivesdk",
+    "size_bytes": "884861",
+    "mime_type": "application/octet-stream",
+    "scope": "listing_early"
+  },
+  {
+    "id": "1XmAPXiVmE1hlWGNzbcdr-R5iMo1twKfI",
+    "name": "04_FIRELINE_Weather_Target_Integration.executed.ipynb",
+    "url": "https://drive.google.com/file/d/1XmAPXiVmE1hlWGNzbcdr-R5iMo1twKfI/view?usp=drivesdk",
+    "size_bytes": "1112550",
+    "mime_type": "application/octet-stream",
+    "scope": "listing_early"
+  },
+  {
+    "id": "1UQz07ZK3FkjWuEKhTco2O3NIZYygHs00",
+    "name": "03_FIRELINE_Static_Feature_Engineering.ipynb",
+    "url": "https://drive.google.com/file/d/1UQz07ZK3FkjWuEKhTco2O3NIZYygHs00/view?usp=drivesdk",
+    "size_bytes": "1768782",
+    "mime_type": "application/octet-stream",
+    "scope": "listing_early"
+  },
+  {
+    "id": "1Pnc_b3FH-oWxCvKjNoQGUVHrG2MIvaqG",
+    "name": "02_FIRELINE_Spatial_Filter_Target_Engineering.ipynb",
+    "url": "https://drive.google.com/file/d/1Pnc_b3FH-oWxCvKjNoQGUVHrG2MIvaqG/view?usp=drivesdk",
+    "size_bytes": "1227996",
+    "mime_type": "application/octet-stream",
+    "scope": "listing_early"
+  },
+  {
+    "id": "1uA_Ky0VOqzdXiQHL_C37AGRmQMEOULm1",
+    "name": "01_FIRELINE_Full_EDA_NASA_FIRMS.ipynb",
+    "url": "https://drive.google.com/file/d/1uA_Ky0VOqzdXiQHL_C37AGRmQMEOULm1/view?usp=drivesdk",
+    "size_bytes": "3547585",
+    "mime_type": "application/octet-stream",
+    "scope": "listing_early"
+  },
+  {
+    "id": "14eijFRXg_6CFnhj4DMacbtPzhb9jlvaa",
+    "name": "03_Operational_Forecast_Parity_Pilot",
+    "url": "https://drive.google.com/drive/folders/14eijFRXg_6CFnhj4DMacbtPzhb9jlvaa",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "listing_experiments"
+  },
+  {
+    "id": "1OU9X3XmfaXBz7YC2CEvgbczWhyklS6RK",
+    "name": "README_STAGE1_AS_IS.md",
+    "url": "https://drive.google.com/file/d/1OU9X3XmfaXBz7YC2CEvgbczWhyklS6RK/view?usp=drivesdk",
+    "size_bytes": "4073",
+    "mime_type": "text/markdown",
+    "scope": "listing_experiments"
+  },
+  {
+    "id": "1VyxRMhE2kFEkNHNmt_C3TTBfMbpGQwQx",
+    "name": "ORIGINAL_ARTIFACT_MANIFEST.csv",
+    "url": "https://drive.google.com/file/d/1VyxRMhE2kFEkNHNmt_C3TTBfMbpGQwQx/view?usp=drivesdk",
+    "size_bytes": "2723",
+    "mime_type": "text/csv",
+    "scope": "listing_experiments"
+  },
+  {
+    "id": "1R_-GkO8hFyqIgfcufNoeuT9sDjcwe6oT",
+    "name": "02_Project_Documentation",
+    "url": "https://drive.google.com/drive/folders/1R_-GkO8hFyqIgfcufNoeuT9sDjcwe6oT",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "listing_experiments"
+  },
+  {
+    "id": "1QVBIBP--RgYkMdrSUaM9GsiLqbWL_qit",
+    "name": "01_Original_Experiment_Checkpoints",
+    "url": "https://drive.google.com/drive/folders/1QVBIBP--RgYkMdrSUaM9GsiLqbWL_qit",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "listing_experiments"
+  },
+  {
+    "id": "1U2za057E6cPa-9CFMIQFKYJdkvt8GiJJ",
+    "name": "00_Early_Notebooks_and_Utilities",
+    "url": "https://drive.google.com/drive/folders/1U2za057E6cPa-9CFMIQFKYJdkvt8GiJJ",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "listing_experiments"
+  },
+  {
+    "id": "10nqbXJ9Osb4qpjPiFqCVTU5E228B5_3S",
+    "name": "partition_manifest.csv",
+    "url": "https://drive.google.com/file/d/10nqbXJ9Osb4qpjPiFqCVTU5E228B5_3S/view?usp=drivesdk",
+    "size_bytes": "4143",
+    "mime_type": "text/csv",
+    "scope": "listing_model_partitions"
+  },
+  {
+    "id": "1Y5WkZILqIxahf6H7nuUdbM9wDQDNBFV6",
+    "name": "2025",
+    "url": "https://drive.google.com/drive/folders/1Y5WkZILqIxahf6H7nuUdbM9wDQDNBFV6",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "listing_model_partitions"
+  },
+  {
+    "id": "1ptmTEjHfjYq_qj-SKu-FtWow1yTmYKyc",
+    "name": "2024",
+    "url": "https://drive.google.com/drive/folders/1ptmTEjHfjYq_qj-SKu-FtWow1yTmYKyc",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "listing_model_partitions"
+  },
+  {
+    "id": "1Mfk8SHmT2VTeEWPtwr9sXCn8KSPLECvb",
+    "name": "2023",
+    "url": "https://drive.google.com/drive/folders/1Mfk8SHmT2VTeEWPtwr9sXCn8KSPLECvb",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "listing_model_partitions"
+  },
+  {
+    "id": "1qWy6fnMC49_HfuQx-S6SEW5HtHJ7u19W",
+    "name": "2022",
+    "url": "https://drive.google.com/drive/folders/1qWy6fnMC49_HfuQx-S6SEW5HtHJ7u19W",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "listing_model_partitions"
+  },
+  {
+    "id": "1Xbgno9JyqF59nbPh-Yd7lm89E8xFYhCb",
+    "name": "2021",
+    "url": "https://drive.google.com/drive/folders/1Xbgno9JyqF59nbPh-Yd7lm89E8xFYhCb",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "listing_model_partitions"
+  },
+  {
+    "id": "1NGBKqOFBJAMDPf0kmwK_1yoDsRNk3mRq",
+    "name": "FIRELINE_FixedLead_IFS_GFS_Parity_Pilot_v1.zip",
+    "url": "https://drive.google.com/file/d/1NGBKqOFBJAMDPf0kmwK_1yoDsRNk3mRq/view?usp=drivesdk",
+    "size_bytes": "15744183",
+    "mime_type": "application/zip",
+    "scope": "listing_parity"
+  },
+  {
+    "id": "1rYIjG5_a62-OWvx20mvhh9U6Cm7YOwXm",
+    "name": "README_PROCESSED_DATASETS.md",
+    "url": "https://drive.google.com/file/d/1rYIjG5_a62-OWvx20mvhh9U6Cm7YOwXm/view?usp=drivesdk",
+    "size_bytes": "3408",
+    "mime_type": "text/markdown",
+    "scope": "listing_processed"
+  },
+  {
+    "id": "1dZGSX8x3HXJt_n_ZS7H96K53FVjRwslO",
+    "name": "DATASET_CATALOG.csv",
+    "url": "https://drive.google.com/file/d/1dZGSX8x3HXJt_n_ZS7H96K53FVjRwslO/view?usp=drivesdk",
+    "size_bytes": "4165",
+    "mime_type": "text/csv",
+    "scope": "listing_processed"
+  },
+  {
+    "id": "1zrEX6KHMGJt4FZ40JKI42HnTm3J27i5P",
+    "name": "06_supporting_samples",
+    "url": "https://drive.google.com/drive/folders/1zrEX6KHMGJt4FZ40JKI42HnTm3J27i5P",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "listing_processed"
+  },
+  {
+    "id": "1xnlOrVZ1NUh3IrCQMiAZAps025YjoKAz",
+    "name": "05_modeling_full_domain_optimized_v3_81features",
+    "url": "https://drive.google.com/drive/folders/1xnlOrVZ1NUh3IrCQMiAZAps025YjoKAz",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "listing_processed"
+  },
+  {
+    "id": "1aJ7LTzj8JPATjTv-tv0CvZezOSqxoMu8",
+    "name": "04_modeling_subset",
+    "url": "https://drive.google.com/drive/folders/1aJ7LTzj8JPATjTv-tv0CvZezOSqxoMu8",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "listing_processed"
+  },
+  {
+    "id": "1s_YaU4P33Eq6kqA2vD3CH1XbmyAlsf5O",
+    "name": "03_weather_subset_openmeteo",
+    "url": "https://drive.google.com/drive/folders/1s_YaU4P33Eq6kqA2vD3CH1XbmyAlsf5O",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "listing_processed"
+  },
+  {
+    "id": "1nMj35IavzX-2huB3N_DK0hWjf349jSfr",
+    "name": "02_static_features",
+    "url": "https://drive.google.com/drive/folders/1nMj35IavzX-2huB3N_DK0hWjf349jSfr",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "listing_processed"
+  },
+  {
+    "id": "1Jbif20YurHqywwJd-KEmJ7b5PnWSnqHh",
+    "name": "01_targets",
+    "url": "https://drive.google.com/drive/folders/1Jbif20YurHqywwJd-KEmJ7b5PnWSnqHh",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "listing_processed"
+  },
+  {
+    "id": "1XffqtFe-bSy9JEfl6lG5hMACrF41eOjj",
+    "name": "00_reference",
+    "url": "https://drive.google.com/drive/folders/1XffqtFe-bSy9JEfl6lG5hMACrF41eOjj",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "listing_processed"
+  },
+  {
+    "id": "101XkE64pjvrEH6I3NGppWDmcUoa9cd5V",
+    "name": "RAW_DATA_CATALOG.csv",
+    "url": "https://drive.google.com/file/d/101XkE64pjvrEH6I3NGppWDmcUoa9cd5V/view?usp=drivesdk",
+    "size_bytes": "1459",
+    "mime_type": "text/csv",
+    "scope": "listing_raw"
+  },
+  {
+    "id": "1WtIpBVjEMin3R7ThEt449ivqUm2uOTvn",
+    "name": "README_RAW_DATASETS.md",
+    "url": "https://drive.google.com/file/d/1WtIpBVjEMin3R7ThEt449ivqUm2uOTvn/view?usp=drivesdk",
+    "size_bytes": "3120",
+    "mime_type": "text/markdown",
+    "scope": "listing_raw"
+  },
+  {
+    "id": "1sMjxHgbLuasJlxzoysFEGdt-UIVUPb5I",
+    "name": "03_external_context_v7",
+    "url": "https://drive.google.com/drive/folders/1sMjxHgbLuasJlxzoysFEGdt-UIVUPb5I",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "listing_raw"
+  },
+  {
+    "id": "1pBrXp99Wx5n_Wd_-h5moc1eAmYuvNVkH",
+    "name": "02_weather_era5_land",
+    "url": "https://drive.google.com/drive/folders/1pBrXp99Wx5n_Wd_-h5moc1eAmYuvNVkH",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "listing_raw"
+  },
+  {
+    "id": "16Ju9jKdgTRApHBIG7fKSxNePIjxDENoE",
+    "name": "01_hotspot_firms",
+    "url": "https://drive.google.com/drive/folders/16Ju9jKdgTRApHBIG7fKSxNePIjxDENoE",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "listing_raw"
+  },
+  {
+    "id": "1a_dYF_CxsPk7ScHydf74TTmOd8NmMI-f",
+    "name": "00_master_grid",
+    "url": "https://drive.google.com/drive/folders/1a_dYF_CxsPk7ScHydf74TTmOd8NmMI-f",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "listing_raw"
+  },
+  {
+    "id": "1q93nyWK6Ayl82dRCp3NkuJTDfAe0GA6F",
+    "name": "fireline_hotspot_kalimantan_viirs_noaa20_2024_2026.csv",
+    "url": "https://drive.google.com/file/d/1q93nyWK6Ayl82dRCp3NkuJTDfAe0GA6F/view?usp=drivesdk",
+    "size_bytes": "4989683",
+    "mime_type": "text/csv",
+    "scope": "listing_raw_firms"
+  },
+  {
+    "id": "1QGXIjh-aiTpp_iqADt_DWURKjrGmAsWj",
+    "name": "kalimantan_grid_0p1deg.csv",
+    "url": "https://drive.google.com/file/d/1QGXIjh-aiTpp_iqADt_DWURKjrGmAsWj/view?usp=drivesdk",
+    "size_bytes": "470464",
+    "mime_type": "text/csv",
+    "scope": "listing_raw_grid"
+  },
+  {
+    "id": "157Kl7eWgljDRf4n06imaPgdwcIU-gHTD",
+    "name": "README_ADD_WEATHER_FILES_SOURCE.md",
+    "url": "https://drive.google.com/file/d/157Kl7eWgljDRf4n06imaPgdwcIU-gHTD/view?usp=drivesdk",
+    "size_bytes": "1090",
+    "mime_type": "text/markdown",
+    "scope": "listing_raw_weather"
+  },
+  {
+    "id": "1FvH2Au79C7bELOJ074vJtmKc_IwOx_Lf",
+    "name": "compressed_exports_2021_2025",
+    "url": "https://drive.google.com/drive/folders/1FvH2Au79C7bELOJ074vJtmKc_IwOx_Lf",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "listing_raw_weather"
+  },
+  {
+    "id": "1MWfmbYpwdnLZQOGEGab-NvXVKxfzWXwv",
+    "name": "csv_extracted_2018_2025",
+    "url": "https://drive.google.com/drive/folders/1MWfmbYpwdnLZQOGEGab-NvXVKxfzWXwv",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "listing_raw_weather"
+  },
+  {
+    "id": "1p8Yb3TV4rGZfnhq6jQNgUqr2Y3e3VxhG",
+    "name": "selected_training_grids_500.csv",
+    "url": "https://drive.google.com/file/d/1p8Yb3TV4rGZfnhq6jQNgUqr2Y3e3VxhG/view?usp=drivesdk",
+    "size_bytes": "83038",
+    "mime_type": "text/csv",
+    "scope": "listing_reference"
+  },
+  {
+    "id": "1VmuO_eD3UnZG8HNgSGrVM0gSBY7psboD",
+    "name": "kalimantan_grid_0p1deg.csv",
+    "url": "https://drive.google.com/file/d/1VmuO_eD3UnZG8HNgSGrVM0gSBY7psboD/view?usp=drivesdk",
+    "size_bytes": "470464",
+    "mime_type": "text/csv",
+    "scope": "listing_reference"
+  },
+  {
+    "id": "16k8RqXTyml1yyMq27d0aMZ-JYUGactZY",
+    "name": "target_2025.parquet",
+    "url": "https://drive.google.com/file/d/16k8RqXTyml1yyMq27d0aMZ-JYUGactZY/view?usp=drivesdk",
+    "size_bytes": "4193535",
+    "mime_type": "application/octet-stream",
+    "scope": "listing_targets"
+  },
+  {
+    "id": "1Dw4bJtF7nOb_gQEVtInpiLAHOQ0fyECa",
+    "name": "target_2024.parquet",
+    "url": "https://drive.google.com/file/d/1Dw4bJtF7nOb_gQEVtInpiLAHOQ0fyECa/view?usp=drivesdk",
+    "size_bytes": "4345615",
+    "mime_type": "application/octet-stream",
+    "scope": "listing_targets"
+  },
+  {
+    "id": "1zN3WU567l-Xnxa4MAZEDF-yOvyPVtgnA",
+    "name": "target_2023.parquet",
+    "url": "https://drive.google.com/file/d/1zN3WU567l-Xnxa4MAZEDF-yOvyPVtgnA/view?usp=drivesdk",
+    "size_bytes": "4838302",
+    "mime_type": "application/octet-stream",
+    "scope": "listing_targets"
+  },
+  {
+    "id": "1KYZz0-Ey4Z8xqmQIsPIg6BLQO2WykC9R",
+    "name": "target_2022.parquet",
+    "url": "https://drive.google.com/file/d/1KYZz0-Ey4Z8xqmQIsPIg6BLQO2WykC9R/view?usp=drivesdk",
+    "size_bytes": "4001400",
+    "mime_type": "application/octet-stream",
+    "scope": "listing_targets"
+  },
+  {
+    "id": "1wz1fQC8FGIwVt78xnFlpcy_wC-IBYQ3G",
+    "name": "target_2021.parquet",
+    "url": "https://drive.google.com/file/d/1wz1fQC8FGIwVt78xnFlpcy_wC-IBYQ3G/view?usp=drivesdk",
+    "size_bytes": "4009212",
+    "mime_type": "application/octet-stream",
+    "scope": "listing_targets"
+  },
+  {
+    "id": "1rE2TbCbUcs3gX69zjK1JixbiQAvcOod6",
+    "name": "firms_noaa20_kalimantan_2018_2025.parquet",
+    "url": "https://drive.google.com/file/d/1rE2TbCbUcs3gX69zjK1JixbiQAvcOod6/view?usp=drivesdk",
+    "size_bytes": "10129734",
+    "mime_type": "application/octet-stream",
+    "scope": "listing_targets"
+  },
+  {
+    "id": "1FKOuxjn7DU52xHpPPUSRil8_1-WMy3YQ",
+    "name": "fireline_era5_land_full_4691_2018.csv",
+    "url": "https://drive.google.com/file/d/1FKOuxjn7DU52xHpPPUSRil8_1-WMy3YQ/view?usp=drivesdk",
+    "size_bytes": "386549541",
+    "mime_type": "text/csv",
+    "scope": "listing_weather_csv"
+  },
+  {
+    "id": "16xeWlJ7DB_FVos6KMTtvPMYX7ZACTAhH",
+    "name": "fireline_era5_land_full_4691_2019.csv",
+    "url": "https://drive.google.com/file/d/16xeWlJ7DB_FVos6KMTtvPMYX7ZACTAhH/view?usp=drivesdk",
+    "size_bytes": "386684019",
+    "mime_type": "text/csv",
+    "scope": "listing_weather_csv"
+  },
+  {
+    "id": "1xdgBymNZWDhiBOEnHi9vJ0G2ABqwQJXJ",
+    "name": "fireline_era5_land_full_4691_2020.csv",
+    "url": "https://drive.google.com/file/d/1xdgBymNZWDhiBOEnHi9vJ0G2ABqwQJXJ/view?usp=drivesdk",
+    "size_bytes": "387911496",
+    "mime_type": "text/csv",
+    "scope": "listing_weather_csv"
+  },
+  {
+    "id": "1VOUQoMIKL2FD2bI3h1kALDt82SPJXvbc",
+    "name": "fireline_era5_land_full_4691_2021.csv",
+    "url": "https://drive.google.com/file/d/1VOUQoMIKL2FD2bI3h1kALDt82SPJXvbc/view?usp=drivesdk",
+    "size_bytes": "386443998",
+    "mime_type": "text/csv",
+    "scope": "listing_weather_csv"
+  },
+  {
+    "id": "1eLV-Hi39KKFHJBTIX_lKI96qYnQTKqTM",
+    "name": "fireline_era5_land_full_4691_2022.csv",
+    "url": "https://drive.google.com/file/d/1eLV-Hi39KKFHJBTIX_lKI96qYnQTKqTM/view?usp=drivesdk",
+    "size_bytes": "386600935",
+    "mime_type": "text/csv",
+    "scope": "listing_weather_csv"
+  },
+  {
+    "id": "1AJ1ghGMlN9hCsXI1sB2rWI4hlbj7Eb7D",
+    "name": "fireline_era5_land_full_4691_2023.csv",
+    "url": "https://drive.google.com/file/d/1AJ1ghGMlN9hCsXI1sB2rWI4hlbj7Eb7D/view?usp=drivesdk",
+    "size_bytes": "386531394",
+    "mime_type": "text/csv",
+    "scope": "listing_weather_csv"
+  },
+  {
+    "id": "1ug066yXGTAJbKdCH-u_L7MyXZUO3JuKJ",
+    "name": "fireline_era5_land_full_4691_2025.csv",
+    "url": "https://drive.google.com/file/d/1ug066yXGTAJbKdCH-u_L7MyXZUO3JuKJ/view?usp=drivesdk",
+    "size_bytes": "386381248",
+    "mime_type": "text/csv",
+    "scope": "listing_weather_csv"
+  },
+  {
+    "id": "1sIt2DD4B70adKKfPRnBxMXq210ldwv_V",
+    "name": "fireline_era5_land_full_4691_2024.csv",
+    "url": "https://drive.google.com/file/d/1sIt2DD4B70adKKfPRnBxMXq210ldwv_V/view?usp=drivesdk",
+    "size_bytes": "387668764",
+    "mime_type": "text/csv",
+    "scope": "listing_weather_csv"
+  },
+  {
+    "id": "1eGDWLYTgieIbjC-XjNX9meUfLDqGVDkt",
+    "name": "fireline_era5_land_full_4691_2025.zip",
+    "url": "https://drive.google.com/file/d/1eGDWLYTgieIbjC-XjNX9meUfLDqGVDkt/view?usp=drivesdk",
+    "size_bytes": "109814345",
+    "mime_type": "application/x-zip-compressed",
+    "scope": "listing_weather_zip"
+  },
+  {
+    "id": "11hICRTgrHBKPpXBwnigEOvvvHodCsHBX",
+    "name": "fireline_era5_land_full_4691_2024.zip",
+    "url": "https://drive.google.com/file/d/11hICRTgrHBKPpXBwnigEOvvvHodCsHBX/view?usp=drivesdk",
+    "size_bytes": "110239003",
+    "mime_type": "application/x-zip-compressed",
+    "scope": "listing_weather_zip"
+  },
+  {
+    "id": "1oR3kSjEMPxfWN7bGjB4X-XVlEjiytWvV",
+    "name": "fireline_era5_land_full_4691_2023.zip",
+    "url": "https://drive.google.com/file/d/1oR3kSjEMPxfWN7bGjB4X-XVlEjiytWvV/view?usp=drivesdk",
+    "size_bytes": "109855905",
+    "mime_type": "application/x-zip-compressed",
+    "scope": "listing_weather_zip"
+  },
+  {
+    "id": "13Oc09XZeV9wx8QKu6UQ9nxT6SrDQncKK",
+    "name": "fireline_era5_land_full_4691_2022.zip",
+    "url": "https://drive.google.com/file/d/13Oc09XZeV9wx8QKu6UQ9nxT6SrDQncKK/view?usp=drivesdk",
+    "size_bytes": "109979317",
+    "mime_type": "application/x-zip-compressed",
+    "scope": "listing_weather_zip"
+  },
+  {
+    "id": "1A2eQf_z47mHWAGOgilMES_FVgL8SVoJl",
+    "name": "fireline_era5_land_full_4691_2021.zip",
+    "url": "https://drive.google.com/file/d/1A2eQf_z47mHWAGOgilMES_FVgL8SVoJl/view?usp=drivesdk",
+    "size_bytes": "109782527",
+    "mime_type": "application/x-zip-compressed",
+    "scope": "listing_weather_zip"
+  },
+  {
+    "id": "1AvRKJ9Ti41tIOd2W6pcmGoPwQTGYVhyH",
+    "name": "modeling_2021_kalimantan_barat_81features.parquet",
+    "url": "https://drive.google.com/file/d/1AvRKJ9Ti41tIOd2W6pcmGoPwQTGYVhyH/view?usp=drivesdk",
+    "size_bytes": "74672511",
+    "mime_type": "application/vnd.apache.parquet",
+    "scope": "partitions_2021"
+  },
+  {
+    "id": "1E81fN4YiQNiLA2PVRxxwDZ63p57VSgTR",
+    "name": "modeling_2021_kalimantan_selatan_81features.parquet",
+    "url": "https://drive.google.com/file/d/1E81fN4YiQNiLA2PVRxxwDZ63p57VSgTR/view?usp=drivesdk",
+    "size_bytes": "18317454",
+    "mime_type": "application/vnd.apache.parquet",
+    "scope": "partitions_2021"
+  },
+  {
+    "id": "1UDGimEF8CKcPFNkuE7oBskDl3JPBu8by",
+    "name": "modeling_2021_kalimantan_tengah_81features.parquet",
+    "url": "https://drive.google.com/file/d/1UDGimEF8CKcPFNkuE7oBskDl3JPBu8by/view?usp=drivesdk",
+    "size_bytes": "75202339",
+    "mime_type": "application/vnd.apache.parquet",
+    "scope": "partitions_2021"
+  },
+  {
+    "id": "17l_KkLkeZ2s2-U8mSONVIcCA6AWg8h0O",
+    "name": "modeling_2021_kalimantan_timur_81features.parquet",
+    "url": "https://drive.google.com/file/d/17l_KkLkeZ2s2-U8mSONVIcCA6AWg8h0O/view?usp=drivesdk",
+    "size_bytes": "61216051",
+    "mime_type": "application/vnd.apache.parquet",
+    "scope": "partitions_2021"
+  },
+  {
+    "id": "17C_Su1nYK0eOd_VcVgPkLYiEvN1MNUKO",
+    "name": "modeling_2021_kalimantan_utara_81features.parquet",
+    "url": "https://drive.google.com/file/d/17C_Su1nYK0eOd_VcVgPkLYiEvN1MNUKO/view?usp=drivesdk",
+    "size_bytes": "36474306",
+    "mime_type": "application/vnd.apache.parquet",
+    "scope": "partitions_2021"
+  },
+  {
+    "id": "1ZM5Pi7nw3YhwYO_O--WtA2u_c4Bjeza_",
+    "name": "modeling_2022_kalimantan_barat_81features.parquet",
+    "url": "https://drive.google.com/file/d/1ZM5Pi7nw3YhwYO_O--WtA2u_c4Bjeza_/view?usp=drivesdk",
+    "size_bytes": "79676972",
+    "mime_type": "application/vnd.apache.parquet",
+    "scope": "partitions_2022"
+  },
+  {
+    "id": "1YEM-E2E4pAeyQ9as9cR7Fn9S_LiWHUfk",
+    "name": "modeling_2022_kalimantan_selatan_81features.parquet",
+    "url": "https://drive.google.com/file/d/1YEM-E2E4pAeyQ9as9cR7Fn9S_LiWHUfk/view?usp=drivesdk",
+    "size_bytes": "19444647",
+    "mime_type": "application/vnd.apache.parquet",
+    "scope": "partitions_2022"
+  },
+  {
+    "id": "1vFC6F-Kiccggcp7d5lh92guKRR7qnj3_",
+    "name": "modeling_2022_kalimantan_tengah_81features.parquet",
+    "url": "https://drive.google.com/file/d/1vFC6F-Kiccggcp7d5lh92guKRR7qnj3_/view?usp=drivesdk",
+    "size_bytes": "80311573",
+    "mime_type": "application/vnd.apache.parquet",
+    "scope": "partitions_2022"
+  },
+  {
+    "id": "19fvJkRVp0koXLjcfC_J8_DkFMrg-yBGl",
+    "name": "modeling_2022_kalimantan_timur_81features.parquet",
+    "url": "https://drive.google.com/file/d/19fvJkRVp0koXLjcfC_J8_DkFMrg-yBGl/view?usp=drivesdk",
+    "size_bytes": "65303711",
+    "mime_type": "application/vnd.apache.parquet",
+    "scope": "partitions_2022"
+  },
+  {
+    "id": "1zzRsdNd_SCdVKB4mB_3N7Gar3wUV5gEc",
+    "name": "modeling_2022_kalimantan_utara_81features.parquet",
+    "url": "https://drive.google.com/file/d/1zzRsdNd_SCdVKB4mB_3N7Gar3wUV5gEc/view?usp=drivesdk",
+    "size_bytes": "38678290",
+    "mime_type": "application/vnd.apache.parquet",
+    "scope": "partitions_2022"
+  },
+  {
+    "id": "1z-zdNAAlqP0CuYcdbC2vrsJ5Zw6snG31",
+    "name": "modeling_2023_kalimantan_barat_81features.parquet",
+    "url": "https://drive.google.com/file/d/1z-zdNAAlqP0CuYcdbC2vrsJ5Zw6snG31/view?usp=drivesdk",
+    "size_bytes": "80828809",
+    "mime_type": "application/vnd.apache.parquet",
+    "scope": "partitions_2023"
+  },
+  {
+    "id": "1QkAubYz7JISi3pyzgOA0nluMy4Y3Sowp",
+    "name": "modeling_2023_kalimantan_selatan_81features.parquet",
+    "url": "https://drive.google.com/file/d/1QkAubYz7JISi3pyzgOA0nluMy4Y3Sowp/view?usp=drivesdk",
+    "size_bytes": "20073664",
+    "mime_type": "application/vnd.apache.parquet",
+    "scope": "partitions_2023"
+  },
+  {
+    "id": "1T0ybbdCUs_JalGA3rSCgZJMxB4njDRhc",
+    "name": "modeling_2023_kalimantan_tengah_81features.parquet",
+    "url": "https://drive.google.com/file/d/1T0ybbdCUs_JalGA3rSCgZJMxB4njDRhc/view?usp=drivesdk",
+    "size_bytes": "82297448",
+    "mime_type": "application/vnd.apache.parquet",
+    "scope": "partitions_2023"
+  },
+  {
+    "id": "1IrAi4171xUHG9VdYsnXb0-e-hjHq51sm",
+    "name": "modeling_2023_kalimantan_timur_81features.parquet",
+    "url": "https://drive.google.com/file/d/1IrAi4171xUHG9VdYsnXb0-e-hjHq51sm/view?usp=drivesdk",
+    "size_bytes": "66652209",
+    "mime_type": "application/vnd.apache.parquet",
+    "scope": "partitions_2023"
+  },
+  {
+    "id": "1BCtnNIWVayoIKnozuPGy4sQbTrC3VQJo",
+    "name": "modeling_2023_kalimantan_utara_81features.parquet",
+    "url": "https://drive.google.com/file/d/1BCtnNIWVayoIKnozuPGy4sQbTrC3VQJo/view?usp=drivesdk",
+    "size_bytes": "38898836",
+    "mime_type": "application/vnd.apache.parquet",
+    "scope": "partitions_2023"
+  },
+  {
+    "id": "1F_XGZ4z35hNEgP9WbXQvNLZ0Io2AxPZC",
+    "name": "modeling_2024_kalimantan_barat_81features.parquet",
+    "url": "https://drive.google.com/file/d/1F_XGZ4z35hNEgP9WbXQvNLZ0Io2AxPZC/view?usp=drivesdk",
+    "size_bytes": "80257385",
+    "mime_type": "application/vnd.apache.parquet",
+    "scope": "partitions_2024"
+  },
+  {
+    "id": "1du4HB68v7Z4Px4N-lGu75IhhtxKkn6mm",
+    "name": "modeling_2024_kalimantan_selatan_81features.parquet",
+    "url": "https://drive.google.com/file/d/1du4HB68v7Z4Px4N-lGu75IhhtxKkn6mm/view?usp=drivesdk",
+    "size_bytes": "19677193",
+    "mime_type": "application/vnd.apache.parquet",
+    "scope": "partitions_2024"
+  },
+  {
+    "id": "1DVrZFkFvlCOrQIny-s-zxhjNENAs9eCh",
+    "name": "modeling_2024_kalimantan_tengah_81features.parquet",
+    "url": "https://drive.google.com/file/d/1DVrZFkFvlCOrQIny-s-zxhjNENAs9eCh/view?usp=drivesdk",
+    "size_bytes": "81258718",
+    "mime_type": "application/vnd.apache.parquet",
+    "scope": "partitions_2024"
+  },
+  {
+    "id": "1bv5JQK0jxgl1CGm_KPpNuaKtgvJAl2vl",
+    "name": "modeling_2024_kalimantan_timur_81features.parquet",
+    "url": "https://drive.google.com/file/d/1bv5JQK0jxgl1CGm_KPpNuaKtgvJAl2vl/view?usp=drivesdk",
+    "size_bytes": "66738349",
+    "mime_type": "application/vnd.apache.parquet",
+    "scope": "partitions_2024"
+  },
+  {
+    "id": "19dF1rZ7CUjCvn8jlZV9S1cE3bDUeWIQt",
+    "name": "modeling_2024_kalimantan_utara_81features.parquet",
+    "url": "https://drive.google.com/file/d/19dF1rZ7CUjCvn8jlZV9S1cE3bDUeWIQt/view?usp=drivesdk",
+    "size_bytes": "39274645",
+    "mime_type": "application/vnd.apache.parquet",
+    "scope": "partitions_2024"
+  },
+  {
+    "id": "1k8C26Cx7FbvKHrwhkbK_-Tic3CNdqkYK",
+    "name": "modeling_2025_kalimantan_barat_81features.parquet",
+    "url": "https://drive.google.com/file/d/1k8C26Cx7FbvKHrwhkbK_-Tic3CNdqkYK/view?usp=drivesdk",
+    "size_bytes": "80405365",
+    "mime_type": "application/vnd.apache.parquet",
+    "scope": "partitions_2025"
+  },
+  {
+    "id": "1d4ve0w6PwrP3j81-irtU371Bl2La91zj",
+    "name": "modeling_2025_kalimantan_selatan_81features.parquet",
+    "url": "https://drive.google.com/file/d/1d4ve0w6PwrP3j81-irtU371Bl2La91zj/view?usp=drivesdk",
+    "size_bytes": "19546428",
+    "mime_type": "application/vnd.apache.parquet",
+    "scope": "partitions_2025"
+  },
+  {
+    "id": "1X771iHiLT9EnnzqNURVIfDI0ZujhdDqi",
+    "name": "modeling_2025_kalimantan_tengah_81features.parquet",
+    "url": "https://drive.google.com/file/d/1X771iHiLT9EnnzqNURVIfDI0ZujhdDqi/view?usp=drivesdk",
+    "size_bytes": "80891657",
+    "mime_type": "application/vnd.apache.parquet",
+    "scope": "partitions_2025"
+  },
+  {
+    "id": "1dWZHPPXpv5fNPE03Y497MkitTBTlfxEX",
+    "name": "modeling_2025_kalimantan_timur_81features.parquet",
+    "url": "https://drive.google.com/file/d/1dWZHPPXpv5fNPE03Y497MkitTBTlfxEX/view?usp=drivesdk",
+    "size_bytes": "65788187",
+    "mime_type": "application/vnd.apache.parquet",
+    "scope": "partitions_2025"
+  },
+  {
+    "id": "1QcWL3P1FgN9vxVohKGW-jAzEdIcNcnRD",
+    "name": "modeling_2025_kalimantan_utara_81features.parquet",
+    "url": "https://drive.google.com/file/d/1QcWL3P1FgN9vxVohKGW-jAzEdIcNcnRD/view?usp=drivesdk",
+    "size_bytes": "39101728",
+    "mime_type": "application/vnd.apache.parquet",
+    "scope": "partitions_2025"
+  }
+]
