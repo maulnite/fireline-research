@@ -21,3 +21,11 @@ Setiap keputusan baru wajib mencatat evidence, ketidakpastian dan implikasi; jan
 - D012: Full R0 raw reproduction BLOCKED; stored-score verification COMPLETE; model inference deferred untuk staging/environment/review. Temporal dan spatial context contracts wajib dilaporkan terpisah.
 - D013: Git HTTPS audit push memakai ephemeral helper `gh-orie auth git-credential`; tidak mengubah global helper atau authentication state.
 - D014: Original bootstrap dan seluruh team docs/data/model/log tetap lokal/Drive; Git hanya authored summaries, metadata, source IDs/checksums dan audit scripts. PR terbuka untuk owner/advisor; jangan merge otomatis.
+
+## R0-B authorization and protocol — 2026-11-10
+
+- D015: Owner conditionally accepted Phase 0 as artifact/data audit and authorized **R0-B stored-model prediction replay only**. Generalization remains uncertified; no retraining/refitting/optimization authorized.
+- D016: Branch `r0/stored-model-inference-replay` descends from Phase 0 commit `0a56230`; use a stacked PR against `phase0/artifact-and-data-audit` while PR #1 remains unmerged.
+- D017: Dedicated local managed Python 3.12.12 / venv and hash-locked dependencies; no shared environment changed. Temporal logistic metadata is sklearn 1.8.0; base bundle also embeds sklearn 1.9.0 objects. Capture warnings and judge prediction parity, without altering weights.
+- D018: Fixture runs original deployment predictor. Full replay preserves original float32 learner blending and original temporal `design()`/`add_history_context()` functions. Do not feed archived scores into base predictions or substitute raw scores for baseline probabilities.
+- D019: Initial 8 GiB virtual-address cap caused runtime crashes before prediction; imports without it mapped ~9 GiB while using ~235 MiB RSS. Separate the 32 GiB address-space ceiling from an 8 GiB RSS watchdog and two-CPU affinity. Scientific parameters/tolerances unchanged; diagnostics retained.

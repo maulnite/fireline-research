@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "rows": 1712215,
+  "source_rows": [
+    1712215,
+    1707524,
+    1712215
+  ],
+  "original_function": "add_history_context",
+  "current_target_day_excluded": true,
+  "missing_history_policy": "Original zero fill, unchanged",
+  "fixture_context_mismatches": {
+    "prior_same_7d": 0,
+    "prior_neighborhood_7d": 0,
+    "prior_same_14d": 0,
+    "prior_neighborhood_14d": 0,
+    "prior_same_30d": 0,
+    "prior_neighborhood_30d": 0
+  },
+  "seconds": 6.110735249705613,
+  "output_path": ".local/r0b/outputs/context_2025.parquet",
+  "output_sha256": "cf64ea49f04c878e5e4731e1f4e288bb8c38ac19c3b5fe0f89b18f357c5c2482"
+}

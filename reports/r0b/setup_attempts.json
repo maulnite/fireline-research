@@ -1,0 +1,21 @@
+{
+  "attempts": [
+    {
+      "stage": "fixture runtime initialization",
+      "initial_config_sha256": "d0bcb72f9f815a9957950a008043d18513b29d7f5aad855c18e03bb8b5a8b9b3",
+      "initial_address_space_cap_bytes": 8589934592,
+      "exit_code": 139,
+      "status": "FAILED_BEFORE_PREDICTION",
+      "diagnostic_retry_exit_code": 139,
+      "observed_unconstrained_import_vm_size_kib": 9414024,
+      "observed_unconstrained_import_rss_kib": 240384,
+      "unconstrained_imports_passed": true,
+      "remediation": "Keep 8 GiB RSS budget with watchdog; use a separate 32 GiB address-space cap for native library mappings. No model weights, parameters or score tolerances changed.",
+      "logs": [
+        ".local/r0b/logs/fixture.log",
+        ".local/r0b/logs/fixture_retry_diagnostic.log",
+        ".local/r0b/logs/import_diagnostic.log"
+      ]
+    }
+  ]
+}

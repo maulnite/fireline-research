@@ -1,0 +1,26 @@
+{
+  "experiment_id": "R0-B-20261110-01",
+  "outputs": [
+    {
+      "path": ".local/r0b/outputs/fixture_predictions.parquet",
+      "bytes": 71627,
+      "sha256": "072fa7286dc12a2bba5663fd613dd500faf1881e22398356610c1193e660e3c2",
+      "role": "Original deployment fixture replay",
+      "git_tracked": false
+    },
+    {
+      "path": ".local/r0b/outputs/context_2025.parquet",
+      "bytes": 1037684,
+      "sha256": "cf64ea49f04c878e5e4731e1f4e288bb8c38ac19c3b5fe0f89b18f357c5c2482",
+      "role": "Derived history from original helper and past labels",
+      "git_tracked": false
+    },
+    {
+      "path": ".local/r0b/outputs/full_2025_predictions.parquet",
+      "bytes": 35410703,
+      "sha256": "66d9f4f9d797531fb225b4ddbaaf83160a93eda14899b242991a475ad6f896c7",
+      "role": "Stored-model full-2025 replay",
+      "git_tracked": false
+    }
+  ]
+}

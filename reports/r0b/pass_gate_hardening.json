@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "scope": "Reviewer-requested PASS-gate hardening, same stored models/data; no training",
+  "accepted_commit": "797c958b75e4942dec5fcb34485efc3db6c95717",
+  "updated_runner_sha256": "aa387eea8c42918f880d90005af4f476bd9ef2bd45a041832fd417decafe8242",
+  "config_unchanged_sha256": "6fb4b3a80a041d6d14c884d8ef84fbb720b3c60d340da45a4dc43f232c46b866",
+  "existing_tests": "4 passed",
+  "negative_pass_gate_checks": {
+    "base_float32": {
+      "injected_mismatch_count": 1,
+      "pass_result": false,
+      "expected_pass_result": false
+    },
+    "champion_float32": {
+      "injected_mismatch_count": 1,
+      "pass_result": false,
+      "expected_pass_result": false
+    },
+    "daily_top_k": {
+      "injected_mismatch_count": 1,
+      "pass_result": false,
+      "expected_pass_result": false
+    }
+  },
+  "all_accepted_report_files_byte_unchanged": true,
+  "derived_output_checks": [
+    {
+      "file": "fixture_predictions.parquet",
+      "accepted_sha256": "072fa7286dc12a2bba5663fd613dd500faf1881e22398356610c1193e660e3c2",
+      "recheck_sha256": "072fa7286dc12a2bba5663fd613dd500faf1881e22398356610c1193e660e3c2",
+      "unchanged": true
+    },
+    {
+      "file": "context_2025.parquet",
+      "accepted_sha256": "cf64ea49f04c878e5e4731e1f4e288bb8c38ac19c3b5fe0f89b18f357c5c2482",
+      "recheck_sha256": "cf64ea49f04c878e5e4731e1f4e288bb8c38ac19c3b5fe0f89b18f357c5c2482",
+      "unchanged": true
+    },
+    {
+      "file": "full_2025_predictions.parquet",
+      "accepted_sha256": "66d9f4f9d797531fb225b4ddbaaf83160a93eda14899b242991a475ad6f896c7",
+      "recheck_sha256": "66d9f4f9d797531fb225b4ddbaaf83160a93eda14899b242991a475ad6f896c7",
+      "unchanged": true
+    }
+  ],
+  "daily_top_k_json_byte_unchanged": true,
+  "metric_absolute_deltas": {
+    "pr_auc_ap": 0.0,
+    "roc_auc": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "brier": 8.239936510889834e-17
+  },
+  "base_float32_mismatches": 0,
+  "champion_float32_mismatches": 0,
+  "daily_capture_mismatches_total": 0,
+  "runtime_seconds": 58.83526896126568,
+  "peak_rss_bytes": 1792217088,
+  "training_attempts": [],
+  "private_logs": ".local/r0b/premerge/",
+  "note": "Any last-bit SQL aggregation differences are recorded; original accepted reports and prediction Parquet bytes remain unchanged."
+}

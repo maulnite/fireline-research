@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "scope": "First successful full replay versus final end-to-end shell reproduction after stronger base-key checks",
+  "first_output_sha256": "66d9f4f9d797531fb225b4ddbaaf83160a93eda14899b242991a475ad6f896c7",
+  "final_output_sha256": "66d9f4f9d797531fb225b4ddbaaf83160a93eda14899b242991a475ad6f896c7",
+  "identical_prediction_parquet_bytes": true,
+  "first_runtime_report": ".local/r0b/attempts/first_success/runtime_all.json",
+  "final_runtime_report": "reports/r0b/runtime_all.json"
+}

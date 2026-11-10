@@ -1,0 +1,12 @@
+{
+  "timestamp_utc": "2026-11-10T10:17:50.658416+00:00",
+  "status": "PASS",
+  "checks": {
+    "provenance_and_resources": "PASS; source/config/lock/input manifest hashes match recorded run; 2 CPUs, peak RSS under 8 GiB, zero fitting attempts",
+    "fixture_full_and_metrics": "PASS; exact stored float32 base/champion parity; all alerts and daily captured counts match",
+    "immutable_inputs_and_outputs": "PASS; original source/stage hashes intact, independent read-only copies, output hashes match, repeated full output identical",
+    "training_call_scan": "PASS; no fitting calls in executable replay/staging/summary/tests",
+    "tests": "PASS; four meaningful tests; Python compile and shell syntax checks",
+    "git_safety": "PASS; no private row data/models/logs/bootstrap/token patterns; all files <1 MiB; JSON/local links valid; Phase 0 evidence unchanged"
+  }
+}

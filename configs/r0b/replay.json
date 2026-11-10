@@ -1,0 +1,40 @@
+{
+  "experiment_id": "R0-B-20261110-01",
+  "phase0_commit": "0a56230e3792b9275b2c858b27186fb68afb8ae5",
+  "seed": 42,
+  "python_version": "3.12.12",
+  "batch_rows": 65536,
+  "cpu_count": 2,
+  "address_space_limit_bytes": 34359738368,
+  "duckdb_memory_limit": "1GB",
+  "expected_fixture_rows": 4691,
+  "expected_2025_rows": 1712215,
+  "expected_2025_positives": 12492,
+  "temporal_feature_count": 23,
+  "base_feature_count": 81,
+  "fixture_score_atol": 1e-06,
+  "full_score_atol": 1e-06,
+  "score_rtol": 0,
+  "allowed_alert_mismatches": 0,
+  "metric_atol": {
+    "pr_auc_ap": 1e-07,
+    "roc_auc": 1e-08,
+    "precision": 1e-12,
+    "recall": 1e-12,
+    "brier": 1e-10
+  },
+  "top_k": [
+    1,
+    5,
+    10,
+    25,
+    50,
+    100,
+    235
+  ],
+  "top_k_tie_break": "score descending, grid_id ascending",
+  "evaluation_scope": "2025 frozen historical development benchmark; not independent generalization",
+  "full_replay_arithmetic": "Original learner probabilities cast to float32 before legacy blend, then original temporal design() and stored logistic predict_proba; no fitting",
+  "history_contract": "Original add_history_context(), target 2023 plus eligible base validation/test label rows; current target day excluded; legacy missing-history zero behavior retained",
+  "rss_limit_bytes": 8589934592
+}

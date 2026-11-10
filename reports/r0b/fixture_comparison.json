@@ -1,0 +1,49 @@
+{
+  "rows_actual": 4691,
+  "rows_expected": 4691,
+  "joined_rows": 4691,
+  "missing_or_extra_keys": 0,
+  "invalid_scores": 0,
+  "max_abs_score_difference": 5.960464477539063e-08,
+  "mean_abs_score_difference": 1.0959847388100939e-09,
+  "score_difference_p50_p95_p99": [
+    0.0,
+    7.450580596923828e-09,
+    2.2351741790771484e-08
+  ],
+  "score_atol": 1e-06,
+  "score_rtol": 0,
+  "score_tolerance_violations": 0,
+  "alert_mismatches": 0,
+  "alert_agreement_rate": 1.0,
+  "status": "PASS",
+  "versus_archived_deployment_output": {
+    "rows_actual": 4691,
+    "rows_expected": 4691,
+    "joined_rows": 4691,
+    "missing_or_extra_keys": 0,
+    "invalid_scores": 0,
+    "max_abs_score_difference": 0.0,
+    "mean_abs_score_difference": 0.0,
+    "score_difference_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "score_atol": 1e-06,
+    "score_rtol": 0,
+    "score_tolerance_violations": 0,
+    "alert_mismatches": 0,
+    "alert_agreement_rate": 1.0,
+    "status": "PASS"
+  },
+  "experiment_id": "R0-B-20261110-01",
+  "method": "Original FirelineV4Predictor.predict",
+  "seconds": 0.18534187600016594,
+  "output_path": ".local/r0b/outputs/fixture_predictions.parquet",
+  "output_sha256": "072fa7286dc12a2bba5663fd613dd500faf1881e22398356610c1193e660e3c2",
+  "target_dates": [
+    "2025-08-01"
+  ],
+  "min_stored_score_distance_to_threshold": 6.750226020812988e-06
+}

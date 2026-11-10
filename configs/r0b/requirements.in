@@ -1,0 +1,13 @@
+# Exact model inference pins from optimized legacy requirements.
+# sklearn 1.8.0 matches the temporal logistic recalibrator metadata.
+pandas==2.2.3
+numpy==2.3.5
+pyarrow==21.0.0
+scikit-learn==1.8.0
+scipy==1.16.3
+xgboost==3.0.5
+lightgbm==4.6.0
+joblib==1.5.3
+threadpoolctl==3.6.0
+# Bounded joins/evaluation; same version as Phase 0.
+duckdb==1.4.3

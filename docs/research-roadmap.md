@@ -14,3 +14,7 @@ Tanggal: 2026-11-10. Saat ini hanya Phase 0; setiap fase berikut perlu review.
 | E06-ensemble-calibration | Ensemble dan calibration |
 
 Tidak ada arsitektur diprioritaskan karena GPU. Sebelum optimasi: rolling/OOF development, independent holdout, alert budget, subgroup definitions, environment, dan immutable experiment manifests.
+
+## R0 progress — 2026-11-10
+
+R0-B historical stored-model prediction replay completed under explicit owner authorization; fixture and full-2025 fixed-weight prediction parity passed. See [replay report](../reports/r0b/replay_report.md). Historical retraining, B0 and E01–E06 remain unexecuted and require review; original Phase 0 limitations remain.
