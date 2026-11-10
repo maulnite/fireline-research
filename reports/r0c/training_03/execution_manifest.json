@@ -1,0 +1,131 @@
+{
+  "experiment_id": "R0-C-20261110-03-TRAIN",
+  "status": "PIPELINE_COMPLETED_WITH_UNRESOLVED_NUMERICAL_DISCREPANCIES",
+  "reproduction_status": "PROCEDURAL_REPLAY_WITH_UNRESOLVED_NUMERICAL_DISCREPANCIES",
+  "training_complete": true,
+  "resource_enforcement": "PASS",
+  "post_run_integrity": "PASS",
+  "immutable_ready_manifest": "configs/r0c/training_03_ready.json",
+  "immutable_ready_sha256": "1769624d03e91e710f3245bee16aa6e6eb2197600efb491cfaf5fd4a2abd5ce9",
+  "ready_code_commit": "15a7c94ec5aef1f3ecb1b4c3a8aea670e936b2b7",
+  "ready_freeze_commit": "263df00",
+  "postprocessing_code_commit": "19c04f8885af62c81f91d3c48797fc52a2506e29",
+  "recipe_fit_counts": {
+    "XGBClassifier": 29,
+    "LGBMClassifier": 1,
+    "XGBRanker": 1,
+    "IsotonicRegression": 2,
+    "LogisticRegression": 1
+  },
+  "recipe_fit_counts_match": true,
+  "optuna_trials": 12,
+  "trial_parameters_and_objectives_exact": true,
+  "selected_blend": "blend_xgb_tuned_challenger_0.50_lightgbm_challenger",
+  "limits_and_actual_resource_use": {
+    "status": "PASS",
+    "violation": null,
+    "returncode": 0,
+    "command": [
+      "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/bin/python",
+      "scripts/r0c_execute_training.py",
+      "--manifest",
+      "configs/r0c/training_03_ready.json"
+    ],
+    "elapsed_seconds": 1789.4185473881662,
+    "peak_aggregate_rss_bytes": 15689826304,
+    "peak_scratch_bytes": 4852445184,
+    "initial_scratch_bytes": 4794880000,
+    "peak_process_count_including_monitor": 3,
+    "observed_cpu_seconds": 12545.160000000002,
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "affinity_events": [],
+    "rss_limit_bytes": 68719476736,
+    "wall_limit_seconds": 14400.0,
+    "scratch_limit_bytes": 42949672960,
+    "sample_seconds": 0.5,
+    "enforcement": "Inherited thread affinity; sampled aggregate RSS/scratch/wall; SIGKILL owned descendants; subreaper",
+    "sampling_limitation": "Not a kernel quota; transients between samples may be missed",
+    "child_maxrss_kib": 15289388
+  },
+  "main_metrics_recomputed_from_stored_scores": {
+    "base_validation_2024": {
+      "rows": 1707524,
+      "positives": 15393,
+      "alerts": 48654,
+      "tp": 8057,
+      "fp": 40597,
+      "fn": 7336,
+      "pr_auc_ap": 0.22223703934702904,
+      "roc_auc": 0.9348003950129562,
+      "brier": 0.007775042486699117,
+      "precision": 0.16559789534262342,
+      "recall": 0.5234197362437472
+    },
+    "base_development_2025": {
+      "rows": 1712215,
+      "positives": 12492,
+      "alerts": 35035,
+      "tp": 5964,
+      "fp": 29071,
+      "fn": 6528,
+      "pr_auc_ap": 0.21929368770982663,
+      "roc_auc": 0.9312766963021881,
+      "brier": 0.006318292145157554,
+      "precision": 0.17022977022977023,
+      "recall": 0.47742555235350626
+    },
+    "temporal_development_2025": {
+      "rows": 1712215,
+      "positives": 12492,
+      "alerts": 30980,
+      "tp": 5869,
+      "fp": 25111,
+      "fn": 6623,
+      "pr_auc_ap": 0.2268615394054346,
+      "roc_auc": 0.9348615693352256,
+      "brier": 0.006283348384354386,
+      "precision": 0.1894448030987734,
+      "recall": 0.4698206852385527
+    }
+  },
+  "comparison_report": "comparison_final/summary.json",
+  "artifact_hashes": "external_artifact_freeze.json",
+  "preserved_attempts": [
+    "R0-C-20261110-01",
+    "R0-C-20261110-02-STAGING"
+  ],
+  "review_issues": [
+    {
+      "severity": "P1",
+      "status": "CONFIRMED_DISCREPANCY_ORIGIN_UNRESOLVED",
+      "issue": "Base calibrated scores below 1e-6 tolerance but 1205 alert disagreements in 2025 and 1608 in 2024; old/new calibration knot arrays equal, public prediction under current runtime does not reconstruct archival calibrated values."
+    },
+    {
+      "severity": "P1",
+      "status": "CONFIRMED_DISCREPANCY_ORIGIN_UNRESOLVED",
+      "issue": "12 ranker-containing candidate AP values differ; largest change 0.0012844548789640031 for ranker alone. Winner/search/native booster serialization unchanged."
+    },
+    {
+      "severity": "P2",
+      "status": "WITHIN_FROZEN_TOLERANCE",
+      "issue": "Temporal coefficients differ <=2.435e-13; 5 float32 prediction mismatches <=4.657e-10, zero alerts/daily Top-K capture mismatch."
+    },
+    {
+      "severity": "P2",
+      "status": "KNOWN_LIMITATION",
+      "issue": "Archived mixed sklearn1.9/1.8 producer provenance is not certified; 2025 remains a reused development benchmark."
+    }
+  ],
+  "extra_training_or_methodology_changes": false,
+  "next_action": "STOP_FOR_TECHNICAL_REVIEW",
+  "b0_started": false
+}

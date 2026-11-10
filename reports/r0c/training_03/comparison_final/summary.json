@@ -1,0 +1,131 @@
+{
+  "experiment_id": "R0-C-20261110-03-TRAIN",
+  "status": "PROCEDURAL_REPLAY_WITH_UNRESOLVED_NUMERICAL_DISCREPANCIES",
+  "prediction_tolerance_and_alert_daily_pass": false,
+  "selection_parameter_trial_parity": true,
+  "observed_outer_fits": {
+    "XGBClassifier": 29,
+    "LGBMClassifier": 1,
+    "XGBRanker": 1,
+    "IsotonicRegression": 2,
+    "LabelBinarizer": 36,
+    "LabelEncoder": 24,
+    "LogisticRegression": 1
+  },
+  "observed_outer_fit_returns": {
+    "XGBClassifier": 29,
+    "LGBMClassifier": 1,
+    "XGBRanker": 1,
+    "IsotonicRegression": 2,
+    "LabelBinarizer": 36,
+    "LabelEncoder": 24,
+    "LogisticRegression": 1
+  },
+  "observed_recipe_fits": {
+    "XGBClassifier": 29,
+    "LGBMClassifier": 1,
+    "XGBRanker": 1,
+    "IsotonicRegression": 2,
+    "LogisticRegression": 1
+  },
+  "auxiliary_label_utility_fits": {
+    "LabelBinarizer": 36,
+    "LabelEncoder": 24
+  },
+  "expected_fit_counts_match": true,
+  "auxiliary_note": "Observed label utilities inside metrics/preprocessing; never additional tree/calibration fits",
+  "archived_best_params": {
+    "params": {
+      "learning_rate": 0.025820402920740157,
+      "max_depth": 8,
+      "min_child_weight": 13.597924843182254,
+      "subsample": 0.7373315598831346,
+      "colsample_bytree": 0.6800022391783432,
+      "reg_alpha": 0.0035498788321965025,
+      "reg_lambda": 1.1622891098010617,
+      "max_leaves": 0
+    },
+    "temporal_cv_mean_ap": 0.6302432764060852
+  },
+  "reproduced_best_params": {
+    "params": {
+      "learning_rate": 0.025820402920740157,
+      "max_depth": 8,
+      "min_child_weight": 13.597924843182254,
+      "subsample": 0.7373315598831346,
+      "colsample_bytree": 0.6800022391783432,
+      "reg_alpha": 0.0035498788321965025,
+      "reg_lambda": 1.1622891098010617,
+      "max_leaves": 0
+    },
+    "temporal_cv_mean_ap": 0.6302432764060852
+  },
+  "trial_parameter_or_state_changes": 0,
+  "trial_objective_value_difference": {
+    "exact_mismatches": 0,
+    "max_abs": 0.0
+  },
+  "selected_reproduced": "blend_xgb_tuned_challenger_0.50_lightgbm_challenger",
+  "selected_archived": "blend_xgb_tuned_challenger_0.50_lightgbm_challenger",
+  "main_metrics": {
+    "base_validation_2024": {
+      "rows": 1707524,
+      "positives": 15393,
+      "alerts": 48654,
+      "tp": 8057,
+      "fp": 40597,
+      "fn": 7336,
+      "pr_auc_ap": 0.22223703934702904,
+      "roc_auc": 0.9348003950129562,
+      "brier": 0.007775042486699117,
+      "precision": 0.16559789534262342,
+      "recall": 0.5234197362437472
+    },
+    "base_development_2025": {
+      "rows": 1712215,
+      "positives": 12492,
+      "alerts": 35035,
+      "tp": 5964,
+      "fp": 29071,
+      "fn": 6528,
+      "pr_auc_ap": 0.21929368770982663,
+      "roc_auc": 0.9312766963021881,
+      "brier": 0.006318292145157554,
+      "precision": 0.17022977022977023,
+      "recall": 0.47742555235350626
+    },
+    "temporal_development_2025": {
+      "rows": 1712215,
+      "positives": 12492,
+      "alerts": 30980,
+      "tp": 5869,
+      "fp": 25111,
+      "fn": 6623,
+      "pr_auc_ap": 0.2268615394054346,
+      "roc_auc": 0.9348615693352256,
+      "brier": 0.006283348384354386,
+      "precision": 0.1894448030987734,
+      "recall": 0.4698206852385527
+    }
+  },
+  "score_tolerance": {
+    "score_atol": 1e-06,
+    "score_rtol": 0,
+    "allowed_alert_mismatches": 0,
+    "allowed_daily_capture_mismatches": 0,
+    "params_trials_blend_drift": "report unresolved numerical discrepancy, never force archived selection"
+  },
+  "elapsed_seconds": 31.8912193919532,
+  "metric_precision": "Metrics recomputed float64 from stored float32 scores; original unrounded CSV differences reported separately",
+  "tie_break": "score descending, grid_id ascending; zero-positive days excluded only from mean daily recall",
+  "limitations": [
+    "2025 repeatedly reused development benchmark, not independent test",
+    "2024 early stopping/selection/calibration/threshold reuse",
+    "pooled2021-2023 climatology not fold-local",
+    "random spatial holdout without buffer",
+    "missing-observation/history zero-fill and realized-weather issue-time limitations",
+    "approved sklearn1.8.0 runtime while archived base contains1.9.0 objects",
+    "sampled watchdog not kernel quota; sub-sample transient maxima may be missed"
+  ],
+  "no_extra_fitting": true
+}

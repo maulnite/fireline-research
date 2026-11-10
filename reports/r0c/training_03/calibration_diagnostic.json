@@ -1,0 +1,125 @@
+{
+  "experiment_id": "R0-C-20261110-03-TRAIN",
+  "fitting_executed": false,
+  "raw_score_float32_bit_exact": true,
+  "stored_calibrated_score_reconstruction_mismatches": {
+    "reproduced": 0,
+    "archived": 509709
+  },
+  "thresholds": {
+    "archived": 0.07392777502536774,
+    "reproduced": 0.07392776757478714
+  },
+  "calibration_knots": {
+    "X_thresholds_": {
+      "reproduced_shape": [
+        256
+      ],
+      "archived_shape": [
+        256
+      ],
+      "max_abs": 0.0,
+      "exact_equal": true
+    },
+    "y_thresholds_": {
+      "reproduced_shape": [
+        256
+      ],
+      "archived_shape": [
+        256
+      ],
+      "max_abs": 0.0,
+      "exact_equal": true
+    }
+  },
+  "fixed_calibrator_threshold_matrix": {
+    "archived_calibrator__archived_threshold": {
+      "threshold": 0.07392777502536774,
+      "metrics": {
+        "rows": 1712215,
+        "positives": 12492,
+        "alerts": 33695,
+        "tp": 5875,
+        "fp": 27820,
+        "fn": 6617,
+        "pr_auc_ap": 0.212205020935624,
+        "roc_auc": 0.9311749696204902,
+        "brier": 0.006320097698947014,
+        "precision": 0.1743582133847752,
+        "recall": 0.4703009926352866
+      },
+      "alert_mismatches_against_archived": 135,
+      "alert_mismatches_against_reproduced": 1340
+    },
+    "archived_calibrator__reproduced_threshold": {
+      "threshold": 0.07392776757478714,
+      "metrics": {
+        "rows": 1712215,
+        "positives": 12492,
+        "alerts": 35035,
+        "tp": 5964,
+        "fp": 29071,
+        "fn": 6528,
+        "pr_auc_ap": 0.212205020935624,
+        "roc_auc": 0.9311749696204902,
+        "brier": 0.006320097698947014,
+        "precision": 0.17022977022977023,
+        "recall": 0.47742555235350626
+      },
+      "alert_mismatches_against_archived": 1205,
+      "alert_mismatches_against_reproduced": 0
+    },
+    "reproduced_calibrator__archived_threshold": {
+      "threshold": 0.07392777502536774,
+      "metrics": {
+        "rows": 1712215,
+        "positives": 12492,
+        "alerts": 33695,
+        "tp": 5875,
+        "fp": 27820,
+        "fn": 6617,
+        "pr_auc_ap": 0.212205020935624,
+        "roc_auc": 0.9311749696204902,
+        "brier": 0.006320097698947014,
+        "precision": 0.1743582133847752,
+        "recall": 0.4703009926352866
+      },
+      "alert_mismatches_against_archived": 135,
+      "alert_mismatches_against_reproduced": 1340
+    },
+    "reproduced_calibrator__reproduced_threshold": {
+      "threshold": 0.07392776757478714,
+      "metrics": {
+        "rows": 1712215,
+        "positives": 12492,
+        "alerts": 35035,
+        "tp": 5964,
+        "fp": 29071,
+        "fn": 6528,
+        "pr_auc_ap": 0.212205020935624,
+        "roc_auc": 0.9311749696204902,
+        "brier": 0.006320097698947014,
+        "precision": 0.17022977022977023,
+        "recall": 0.47742555235350626
+      },
+      "alert_mismatches_against_archived": 1205,
+      "alert_mismatches_against_reproduced": 0
+    }
+  },
+  "changed_alerts": 1205,
+  "new_alerts_added": 1205,
+  "old_alerts_removed": 0,
+  "changed_rows_on_reproduced_threshold": 1205,
+  "changed_rows_on_archived_threshold": 0,
+  "confirmed_attribution": "Attribution incomplete; inspect raw-score/reconstruction differences",
+  "causal_limitation": "Mixed archived sklearn1.9/runtime1.8 provenance is known; this prediction-only diagnostic does not isolate the producing version, row-order or numerical implementation cause of fit-time knot differences. No alternate fit or runtime attempted.",
+  "legacy_temporal_baseline_threshold_hardcoded": 0.07392777502536774,
+  "legacy_temporal_baseline_note": "Original temporal CSV baseline retains that historical constant; it is not the newly reproduced base model operating threshold.",
+  "archived_model_sha256": "c5ef2ba3cb8d3f04848d9263b1a94042b230ceaad502f654cfcdbdcf81ee6e1f",
+  "reproduced_model_sha256": "38bdfc7faf4c49fd5b0d6cfb1b40c43fe29875cf905d08d8e649f1167277d73f",
+  "warnings": [
+    "Trying to unpickle estimator LabelEncoder from version 1.9.0 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+    "Trying to unpickle estimator IsotonicRegression from version 1.9.0 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+    "Trying to unpickle estimator IsotonicRegression from version 1.9.0 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations"
+  ]
+}

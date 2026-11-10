@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "script": "/home/nafisnaufal1426/or-fireline/.local/r0c/runs/R0-C-20261110-03-TRAIN/base/scripts/train_optimized_challenger.py",
+  "sha256": "03fad240992dc81501566574780be22ecb2f57a22ba6a18289edebdd77ccd7a8",
+  "elapsed_seconds": 1769.4986068499275,
+  "outer_fits_started": {
+    "XGBClassifier": 29,
+    "LGBMClassifier": 1,
+    "XGBRanker": 1,
+    "IsotonicRegression": 2,
+    "LabelBinarizer": 36,
+    "LabelEncoder": 24
+  },
+  "outer_fit_returns": {
+    "XGBClassifier": 29,
+    "LGBMClassifier": 1,
+    "XGBRanker": 1,
+    "IsotonicRegression": 2,
+    "LabelBinarizer": 36,
+    "LabelEncoder": 24
+  },
+  "active_fit_at_exit": false,
+  "method": "sys.setprofile on calling thread; no estimator patches; nested fits suppressed"
+}

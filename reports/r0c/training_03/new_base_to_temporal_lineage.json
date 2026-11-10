@@ -1,0 +1,12 @@
+[
+  {
+    "source": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/predictions/validation_predictions.parquet",
+    "target": ".local/r0c/runs/R0-C-20261110-03-TRAIN/temporal/data/source_predictions/validation_predictions.parquet",
+    "sha256": "4d717dfaf8535b3551d843bd25790fba515a12516d2f724c0fff034254e13a5e"
+  },
+  {
+    "source": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/predictions/test_predictions.parquet",
+    "target": ".local/r0c/runs/R0-C-20261110-03-TRAIN/temporal/data/source_predictions/test_predictions.parquet",
+    "sha256": "c5021f80feb4ed5e2a0ff9a16a49040c091c73fdcdaef84ed29238ce334e05ca"
+  }
+]

@@ -1,0 +1,506 @@
+{
+  "status": "PASS",
+  "experiment_id": "R0-C-20261110-03-TRAIN",
+  "timestamp_utc": "2026-11-10T14:03:08.203698+00:00",
+  "manifest_sha256": "1769624d03e91e710f3245bee16aa6e6eb2197600efb491cfaf5fd4a2abd5ce9",
+  "original_and_staging_checks": [
+    {
+      "path": ".local/phase0/model_partitions/2021/modeling_2021_kalimantan_barat_81features.parquet",
+      "sha256": "b49076ce972405ffb0b9c769edec23daf96c0250bb96541119d766a0b6ab5d3b"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2021/modeling_2021_kalimantan_selatan_81features.parquet",
+      "sha256": "ed973fd495f31be1808eb2ae078b02a4b75ac5bfe55ac5ae48a4d0d2ebd7030f"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2021/modeling_2021_kalimantan_tengah_81features.parquet",
+      "sha256": "5376790fb68d2d99e4d044e667a87eaec3447bac9d34cf58c69913861004111e"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2021/modeling_2021_kalimantan_timur_81features.parquet",
+      "sha256": "702349a92442e4add9c8f2dcab9bf2da524e5f0c5b63c214b37299847a2ad28b"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2021/modeling_2021_kalimantan_utara_81features.parquet",
+      "sha256": "c6a618b573bd61071b55683515a96572e0fe657f0d08c48bd342fe83ad0190f8"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2022/modeling_2022_kalimantan_barat_81features.parquet",
+      "sha256": "866945c5cb3e26dac49c60d7a4443fdea6f76887036152bd7bf6eda5a0c699f9"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2022/modeling_2022_kalimantan_selatan_81features.parquet",
+      "sha256": "c60229eff7c5fffb4f1b8ff7913d1e78972d2eb5d1c53ff5a743266b4dc11880"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2022/modeling_2022_kalimantan_tengah_81features.parquet",
+      "sha256": "de25ee87f2d0b1891896d4dc99f8696393ca18e18db6a0d5711916e64d4d9fe3"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2022/modeling_2022_kalimantan_timur_81features.parquet",
+      "sha256": "a8489eb1a39589cdc8fce61e77e537b2c26a8a6b184dd14c6f7af99956311dc8"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2022/modeling_2022_kalimantan_utara_81features.parquet",
+      "sha256": "92e08b27e8c573bb8dbc2874476d7548660bf55018ea29137d215cf04b4a1925"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2023/modeling_2023_kalimantan_barat_81features.parquet",
+      "sha256": "a3dbd6ba4e18c3899256b5e50bd5b10d36be3181b419ce121c29e351d8a9e159"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2023/modeling_2023_kalimantan_selatan_81features.parquet",
+      "sha256": "4748314693f6ac2c7c5d5fbc59845cc6702ea5e06fe37539731ed9e0edb10ca5"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2023/modeling_2023_kalimantan_tengah_81features.parquet",
+      "sha256": "1a35816104b8662d34d0e0c4e1122632895a872c9375e58abae5e957e75f41e4"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2023/modeling_2023_kalimantan_timur_81features.parquet",
+      "sha256": "51cfb824c2b918a21baec4ac0b80c61dbe619db5d7d514a898649f5a42a33c82"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2023/modeling_2023_kalimantan_utara_81features.parquet",
+      "sha256": "d4666bf63506a9263f0687315e934eeae92503f052201cfdccc588f7081bd25d"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2024/modeling_2024_kalimantan_barat_81features.parquet",
+      "sha256": "01c4924b4437f30bb9a3b64c698c5ab833f9c0d881b4a9709ac47ca9dabb0c41"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2024/modeling_2024_kalimantan_selatan_81features.parquet",
+      "sha256": "02ed9773fff47f5ecabc60e7e68bdc04f7e556f2d413d27098e864cb58c05392"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2024/modeling_2024_kalimantan_tengah_81features.parquet",
+      "sha256": "101d05e33fc210679d6caacb0212b057a11db57d8368f48c112738b2657dff25"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2024/modeling_2024_kalimantan_timur_81features.parquet",
+      "sha256": "e135cc0e231a7e81201e7f229741106d74ae2dfe5172a4bd35811de69cc345c0"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2024/modeling_2024_kalimantan_utara_81features.parquet",
+      "sha256": "d644712fd96a77de762b789a7c319f974e70135e3a3a6396f623fea9fcf1f22d"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2025/modeling_2025_kalimantan_barat_81features.parquet",
+      "sha256": "0a4cee9b1d0eba7381a0fa5a87c36d8d9771d941d082c5d795991d6aaf317280"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2025/modeling_2025_kalimantan_selatan_81features.parquet",
+      "sha256": "98b019d20196ebd508d43608da31808f14354d1156269b3f6fad0553be8e96f3"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2025/modeling_2025_kalimantan_tengah_81features.parquet",
+      "sha256": "ea87df9916530769cff17519a3f3c99e59e22544c8dadbd9fcef4f3a048f3233"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2025/modeling_2025_kalimantan_timur_81features.parquet",
+      "sha256": "863be91eb5bf63d09fe70e53cfcef426de916cb8625d63342a5ba22db2cc7be5"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2025/modeling_2025_kalimantan_utara_81features.parquet",
+      "sha256": "56ac12e7a0fbf1fd4bbca731b77a8b30ae8494ea30dbfe7f39f1e50649bb607a"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/scripts/train_optimized_challenger.py",
+      "sha256": "03fad240992dc81501566574780be22ecb2f57a22ba6a18289edebdd77ccd7a8"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/feature_manifest.json",
+      "sha256": "f01dc9c5dfcd455b5cef6353673a335a2e239aa2b189712019cf380deab7e3e7"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Model_v1/predictions/validation_predictions.parquet",
+      "sha256": "548bba4619dc2b4b62d9945263c105ac8180415010721775e2b6f7d404c041bd"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Model_v1/predictions/test_predictions.parquet",
+      "sha256": "163122c120d44f3d83e10a7e3df1355be1968f7e1e4ed2bb1017932521786c1f"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/scripts/posthoc_context_recalibration.py",
+      "sha256": "9861439edfd581c95a6afe1d7d0117c89078fd87ae718e7fd9435160295da4d4"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/scripts/analyze_new_vs_recurrent.py",
+      "sha256": "8c4a47cf76e342374feab3ba748e469b4aad5dc736f2476b19ff6974d386ec74"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Explainable_Modeling_250Grids_v1/data/processed/fireline_target_v1/grid_day_target/split=train/target_year=2023/part-000.parquet",
+      "sha256": "de43f446e8c96a6c9956a1cffffe48efa32a341ffa5f88df4fcb30c7a52eb1b0"
+    },
+    {
+      "path": ".local/phase0/raw_selected/kalimantan_grid_0p1deg.csv",
+      "sha256": "5e2b159bfcfd13ef9366cec1bc0add3238af42d5014f117c289fd4ba4dd4f747"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/best_params.json",
+      "sha256": "0f64b51a7deec1ca36f6ca2852e188f7f384bbf13b05a3dbb381b24b886f9c81"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/optuna_trials.csv",
+      "sha256": "3e284bf852a1e65cc9a29fe75823830b5f98e0883bb1733a2933b3138777f862"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/test_metrics.csv",
+      "sha256": "6e5132205a70ccf995039065739de0318cba79c0edb30c004f4a0fafff22d9c3"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/validation_candidate_comparison.csv",
+      "sha256": "f1946af777e4ac8e6d8f73726ce6ea46f275359ecebf4d28ecca480932ed008f"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/run_metadata.json",
+      "sha256": "1a7741a99be68fc99e9eaacf2e922ced86875566e7d5e4b32cdf8cdc07164e02"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/posthoc_context_recalibration_test.csv",
+      "sha256": "b863269017776a27df776523a3473b6aa5db956cc6030f43a493b1e2ffd4883c"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/scripts/train_optimized_challenger.py",
+      "sha256": "03fad240992dc81501566574780be22ecb2f57a22ba6a18289edebdd77ccd7a8"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/reports_challenger/feature_manifest.json",
+      "sha256": "f01dc9c5dfcd455b5cef6353673a335a2e239aa2b189712019cf380deab7e3e7"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/data/processed/predictions/validation_predictions.parquet",
+      "sha256": "548bba4619dc2b4b62d9945263c105ac8180415010721775e2b6f7d404c041bd"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/data/processed/predictions/test_predictions.parquet",
+      "sha256": "163122c120d44f3d83e10a7e3df1355be1968f7e1e4ed2bb1017932521786c1f"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/temporal/scripts/posthoc_context_recalibration.py",
+      "sha256": "9861439edfd581c95a6afe1d7d0117c89078fd87ae718e7fd9435160295da4d4"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/temporal/scripts/analyze_new_vs_recurrent.py",
+      "sha256": "8c4a47cf76e342374feab3ba748e469b4aad5dc736f2476b19ff6974d386ec74"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/temporal/data/context/target_2023.parquet",
+      "sha256": "de43f446e8c96a6c9956a1cffffe48efa32a341ffa5f88df4fcb30c7a52eb1b0"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/temporal/data/raw/master_grid/kalimantan_grid_0p1deg.csv",
+      "sha256": "5e2b159bfcfd13ef9366cec1bc0add3238af42d5014f117c289fd4ba4dd4f747"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/reference/base/best_params.json",
+      "sha256": "0f64b51a7deec1ca36f6ca2852e188f7f384bbf13b05a3dbb381b24b886f9c81"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/reference/base/optuna_trials.csv",
+      "sha256": "3e284bf852a1e65cc9a29fe75823830b5f98e0883bb1733a2933b3138777f862"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/reference/base/test_metrics.csv",
+      "sha256": "6e5132205a70ccf995039065739de0318cba79c0edb30c004f4a0fafff22d9c3"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/reference/base/validation_candidate_comparison.csv",
+      "sha256": "f1946af777e4ac8e6d8f73726ce6ea46f275359ecebf4d28ecca480932ed008f"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/reference/base/run_metadata.json",
+      "sha256": "1a7741a99be68fc99e9eaacf2e922ced86875566e7d5e4b32cdf8cdc07164e02"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/reference/temporal/posthoc_context_recalibration_test.csv",
+      "sha256": "b863269017776a27df776523a3473b6aa5db956cc6030f43a493b1e2ffd4883c"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/challenger_parquet/modeling_2021.parquet",
+      "sha256": "3efb9ce112e30866ab8f2a3c47ffb7ceb52426d13b07ce620e3a5042dd6ce697"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/challenger_parquet/modeling_2022.parquet",
+      "sha256": "5d178ea7082466842401013c3ce438597941a2ab3cea0b4a48f68de2b46a4c36"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/challenger_parquet/modeling_2023.parquet",
+      "sha256": "3f53b4c1a4669fbc48385522a8e682d6647ef7ce9dfd42d8f8158893756a5d6d"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/challenger_parquet/modeling_2024.parquet",
+      "sha256": "b8a6bffa4b40fd71f2d3b43d05ae6a740ed5bb598e4dc9e6d48daecba1201977"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/challenger_parquet/modeling_2025.parquet",
+      "sha256": "8c712b0dde9f7529a938024d1eccd87547f7514542d66508a7960f500f14502a"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/models/fireline_optimized_v3_base.joblib",
+      "sha256": "c5ef2ba3cb8d3f04848d9263b1a94042b230ceaad502f654cfcdbdcf81ee6e1f"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/models/context_recalibrator_v4.joblib",
+      "sha256": "91053247eb8b860f73b0cd0c89d380b9a07500b51281ac0b6ab1ecf0a6caabd8"
+    }
+  ],
+  "independent_readonly_copies_verified": 19,
+  "all_frozen_code_and_readiness_hashes_match": true,
+  "dependency_versions": {
+    "alembic": "1.20.1",
+    "attrs": "26.1.0",
+    "cloudpickle": "3.1.2",
+    "colorlog": "6.12.0",
+    "duckdb": "1.4.3",
+    "fastjsonschema": "2.22.3",
+    "joblib": "1.5.3",
+    "jsonschema": "4.26.0",
+    "jsonschema-specifications": "2025.9.1",
+    "jupyter-core": "5.9.1",
+    "lightgbm": "4.6.0",
+    "llvmlite": "0.50.0",
+    "mako": "1.4.3",
+    "markupsafe": "3.0.4",
+    "nbformat": "5.10.4",
+    "numba": "0.68.1",
+    "numpy": "2.3.5",
+    "nvidia-nccl-cu12": "2.32.3",
+    "optuna": "4.5.0",
+    "packaging": "26.3",
+    "pandas": "2.2.3",
+    "platformdirs": "4.14.5",
+    "pyarrow": "21.0.0",
+    "python-dateutil": "4.0.0",
+    "pytz": "2026.6",
+    "pyyaml": "6.0.3",
+    "referencing": "0.37.0",
+    "rpds-py": "2026.9.1",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.16.3",
+    "shap": "0.48.0",
+    "slicer": "0.0.8",
+    "sqlalchemy": "2.1.8",
+    "threadpoolctl": "3.6.0",
+    "tqdm": "4.70.1",
+    "traitlets": "5.16.1",
+    "typing-extensions": "4.16.0",
+    "tzdata": "2026.6",
+    "xgboost": "3.0.5"
+  },
+  "preserved_prior_evidence": [
+    {
+      "path": "configs/r0c/staging_attempt_02.json",
+      "sha256": "3594b864903f45211fea16191b3b01683cfc2dff2ef5300749d9d8526d72cbc0"
+    },
+    {
+      "path": "reports/phase0/README.md",
+      "sha256": "bc792e90bce2a0674894edc60abcab30346310515c34137f79fefe37251bb44a"
+    },
+    {
+      "path": "reports/phase0/artifact_inventory.md",
+      "sha256": "0de5d44921c24e4967ed7279e54e1282cd0979c7a0cf9d88e00e6d8791adb52e"
+    },
+    {
+      "path": "reports/phase0/dataset_integrity.md",
+      "sha256": "ec735606792f9f50e9743d8f510a1c74e47b724d97310f1b847a59780375eb82"
+    },
+    {
+      "path": "reports/phase0/leakage_audit.md",
+      "sha256": "de9708f8ad5afb88a6680a06320d91d1ceb78f81c9245dfa47e7139712b801be"
+    },
+    {
+      "path": "reports/phase0/phase0_summary.md",
+      "sha256": "c2233d026d881395e80792214a727e170f631457bd915a0d35195be9df0392ea"
+    },
+    {
+      "path": "reports/phase0/reproduction_plan.md",
+      "sha256": "1c3297e91940cb8cdec811227e38a428b6681cb717647c043ba8e9fee8d780c6"
+    },
+    {
+      "path": "reports/r0b/README.md",
+      "sha256": "92f2faffffe9988336e911c284f4ca7b702f769b6e21a8ab644497d643a1c489"
+    },
+    {
+      "path": "reports/r0b/context_verification.json",
+      "sha256": "c9f9186d4445139cca69a8b4ab50ca3bfd374b38a421fcd4df78f0a81d2dcefc"
+    },
+    {
+      "path": "reports/r0b/daily_top_k.json",
+      "sha256": "8019817196fab48fb9bf2c1c46c3296603b9f096d86d9c802e58d93ec0bd0437"
+    },
+    {
+      "path": "reports/r0b/environment.json",
+      "sha256": "7940bdf6ef6e4cb42d9a3b9b8f3e326ec2f457309d9c49b242d3432db3323f6a"
+    },
+    {
+      "path": "reports/r0b/fixture_comparison.json",
+      "sha256": "f0d329fbf850b5440c380c1bebd607afc1db308e4aae4d6a5889c5e0683b21a0"
+    },
+    {
+      "path": "reports/r0b/full_2025_comparison.json",
+      "sha256": "d99d32efd6d82fe8bd58b3cacb2552aee59f943396504c0b08dec3bcb0bc4361"
+    },
+    {
+      "path": "reports/r0b/output_manifest.json",
+      "sha256": "4379e97db17f08917c2ad4020b92ffe17cf397c0039f368f707a113b4f77c251"
+    },
+    {
+      "path": "reports/r0b/pass_gate_hardening.json",
+      "sha256": "2a9e8da30b38e86f28296b69616e46d261ec995d50cd10f1d619f486abc622a4"
+    },
+    {
+      "path": "reports/r0b/prediction_run.json",
+      "sha256": "b5c435bbf5b31fe13650447c1114a4c1feb5b4943ba583caf719d2017305797e"
+    },
+    {
+      "path": "reports/r0b/replay_report.md",
+      "sha256": "b8e565a5b2fc6ae1a4323b7f2665573d40d91920f023808be79e3a9c8258aef2"
+    },
+    {
+      "path": "reports/r0b/reproduction_repeat_check.json",
+      "sha256": "510a5807901fe0d78d21af196da6c05eaeac39ae4d8f0caafbfcafd3376818f9"
+    },
+    {
+      "path": "reports/r0b/runtime_all.json",
+      "sha256": "7845c4ffd51f50ef6fb6f3d4c1bce0748985f1ab3ee00ac665881ec7e0ca2293"
+    },
+    {
+      "path": "reports/r0b/runtime_fixture.json",
+      "sha256": "7c2a4107fa2cbad8c9a521b54035145a1097c43e46410b18384f7a8bd0d3b1e9"
+    },
+    {
+      "path": "reports/r0b/setup_attempts.json",
+      "sha256": "2988bf2238e2b1df2e755eef2d93337edffb9cf8183e0bbdc466bd90df9b3d35"
+    },
+    {
+      "path": "reports/r0b/staging_manifest.json",
+      "sha256": "59e48d3bfa5b24a7954837ec9219b8b109e5a959cb13d25d8b4e02af13de7e5a"
+    },
+    {
+      "path": "reports/r0b/validation.json",
+      "sha256": "d3399e763f6d3967fb29ce9f0015f019ccabad251ab8df83d7c1f30297a224e7"
+    },
+    {
+      "path": "reports/r0c/affinity_diagnostics/README.md",
+      "sha256": "d3455372f1eba2395fd638ed61415aa216c61f2c232e27a4263e11c6aba1bc0f"
+    },
+    {
+      "path": "reports/r0c/affinity_diagnostics/comparison_tests_final_resources.json",
+      "sha256": "cc696a1e44fc962973f6d20dfe23a19846ff71debc979c48ae8227694c599c79"
+    },
+    {
+      "path": "reports/r0c/affinity_diagnostics/comparison_tests_resources.json",
+      "sha256": "4d0f5a1accbc2fc848eca11b46d0ef357f1cb6334c6df73caeb235c650464ef2"
+    },
+    {
+      "path": "reports/r0c/affinity_diagnostics/configured_lowlevel.json",
+      "sha256": "2de5214519c81a5d578dcdf67c93b1d2491021951dff8f1d06d3a4e23dbc0f5d"
+    },
+    {
+      "path": "reports/r0c/affinity_diagnostics/corrected_full_native.json",
+      "sha256": "a92d5ff535f6d10a1a4e4d529631b1a05dc977bdfedc99ef8ab732010986239a"
+    },
+    {
+      "path": "reports/r0c/affinity_diagnostics/corrected_full_native_v2.json",
+      "sha256": "311317837c248a4ddc2cc4b3dd5e6ed99527b868327d0519404e8500891bd793"
+    },
+    {
+      "path": "reports/r0c/affinity_diagnostics/corrected_nonzero_cpus.json",
+      "sha256": "e5d912a35c79fb12d956a8f70e663e01fb72117cc7d44eed50aa7c23a2c5e053"
+    },
+    {
+      "path": "reports/r0c/affinity_diagnostics/diagnostic_summary.json",
+      "sha256": "3356a8df0ee7b0d7889b3b65d5b929d2394068152ae627e2f1187268e5e11453"
+    },
+    {
+      "path": "reports/r0c/affinity_diagnostics/duckdb_call_trace.json",
+      "sha256": "263ca9c264785063f4f793cb32a464a13dc06688fc03650cce2f2c5391f1a9ff"
+    },
+    {
+      "path": "reports/r0c/affinity_diagnostics/duckdb_only.json",
+      "sha256": "cabc0e1a62319b8fc7ca3737d7dd46d4fa07f6b31cd3a30d0092285e4758eddb"
+    },
+    {
+      "path": "reports/r0c/affinity_diagnostics/final_validation.json",
+      "sha256": "330524841c895d393e3cc9c56e61508dd31a7e0b1c1218f7f7e0cd45f7480a46"
+    },
+    {
+      "path": "reports/r0c/affinity_diagnostics/import_original_order.json",
+      "sha256": "629a2873d4c60db2340ae54973da185261fbd453523307c9eefa695360c506d2"
+    },
+    {
+      "path": "reports/r0c/affinity_diagnostics/lowlevel_only.json",
+      "sha256": "f06184807081b31f8bb6be0715e9b534dd60e209fb8742c00fbae729e65ed5b9"
+    },
+    {
+      "path": "reports/r0c/affinity_diagnostics/numpy_only.json",
+      "sha256": "62d61e6b824cda4e2971d23569276eb727fbeef8c135e2a62beb524abc424668"
+    },
+    {
+      "path": "reports/r0c/affinity_diagnostics/numpy_then_duckdb.json",
+      "sha256": "d86391d2db7d486d65f5ef2aec741d47134aa8f6d2e8010a0287d189709b6fa5"
+    },
+    {
+      "path": "reports/r0c/affinity_diagnostics/staged_file_manifest.json",
+      "sha256": "c7fc878d6183f012f2c7436e1a7345a45f033405345dd7d3a5ab5c1efc0f22b6"
+    },
+    {
+      "path": "reports/r0c/affinity_diagnostics/staging_02_preflight.json",
+      "sha256": "5ed7f3cb915cb12b60b5f5a39aa9e2984888729d17757fc1b6dbfdfc35b997b8"
+    },
+    {
+      "path": "reports/r0c/affinity_diagnostics/staging_02_resources.json",
+      "sha256": "6ee47c7f1d35f943ccc2a092e874fd5540eaa37c6aa5c1260d77d6d4c0d98c01"
+    },
+    {
+      "path": "reports/r0c/affinity_diagnostics/staging_02_verification.json",
+      "sha256": "5ece528fb9dfc50d6cf30ade16a35016e3e72da1cafaa3750d4774969d68e6b6"
+    },
+    {
+      "path": "reports/r0c/affinity_diagnostics/verification_02_final_resources.json",
+      "sha256": "9c390ce6c752a8162e00f90cc4830be13b120ea4ce6eaeb44a5fc973061b22e3"
+    },
+    {
+      "path": "reports/r0c/affinity_diagnostics/verification_02_resources.json",
+      "sha256": "473fb9f06fa6448b8fcd3c5cda502cf0aa57651984aa8606d0ccdbfea3686ef9"
+    },
+    {
+      "path": "reports/r0c/execution/attempt_manifest.json",
+      "sha256": "aa90ee06c1b60f670ed1b2845a58a3bd6077fcbc04a903b8147770e99d4515aa"
+    },
+    {
+      "path": "reports/r0c/execution/environment_smoke.json",
+      "sha256": "9b0654092d9184c075141f0549fe0577d95baeca00983fed482d6f7f46ae2ac3"
+    },
+    {
+      "path": "reports/r0c/execution/github_integration.json",
+      "sha256": "e5937e10813af54ed2428dad9e154616a765a7d57caa199e17e61d0f60bac920"
+    },
+    {
+      "path": "reports/r0c/execution/resource_guard_validation.json",
+      "sha256": "729cf7a7c04c3fe30477b5f4f6ed676a4b453bf06013b8dc38ef3c92bdb34e26"
+    },
+    {
+      "path": "reports/r0c/execution/result_validation.json",
+      "sha256": "0d69ca8a0090fb8fc3663c4d601563483b285ca6ad9f90349b7aec46b5270055"
+    },
+    {
+      "path": "reports/r0c/execution/staging_resources.json",
+      "sha256": "f6fc027860e720bcaf344e9d08030df740512fdb5099c93b4559df8e4a7e864c"
+    },
+    {
+      "path": "reports/r0c/execution_report.md",
+      "sha256": "eb8ec4b9c9608d8fc8ca3f33bff14c267e1ce9bca0138b47323e063764c43f03"
+    },
+    {
+      "path": "reports/review/sequential_merge.md",
+      "sha256": "3b3c1e620f23cc881ff4b04ea101fa84b490dc87f7ca1432fa8f8c1df24ccf00"
+    },
+    {
+      "path": "reports/review/stack_readiness.json",
+      "sha256": "c3eee1a2f42d7a81fb4f460c2517a84fdf640a6d82fe7fe5fe87c97c67572fd2"
+    }
+  ],
+  "fitting_executed": false
+}

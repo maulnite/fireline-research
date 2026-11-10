@@ -1,0 +1,622 @@
+{
+  "base/optimization_outputs/reports/ablation_test.csv": {
+    "status": "COMPARED",
+    "new_path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/ablation_test.csv",
+    "archive_path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/ablation_test.csv",
+    "reproduced_sha256": "ddbc5eaf183f952e3028df2fe871ae54b4a86c08d2eb5a68f4b4cf35cfa42d1d",
+    "archived_sha256": "72732783461f86a785ada8aec171ab7a57ee6c5c58482d99e68354ea0e4927e5",
+    "rows_reproduced": 4,
+    "rows_archived": 4,
+    "keys": [
+      "feature_set"
+    ],
+    "missing_reproduced_keys": [],
+    "missing_archive_keys": [],
+    "columns_only_reproduced": [],
+    "columns_only_archived": [],
+    "timing_columns_excluded_from_parity": [],
+    "columns": {
+      "feature_count": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "rows": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "positives": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "prevalence": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "pr_auc_ap": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "pr_auc_lift": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "roc_auc": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "brier": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "log_loss": {
+        "exact_mismatches": 4,
+        "max_abs": 1.6915857013743985e-09
+      }
+    }
+  },
+  "base/optimization_outputs/reports/optuna_trials.csv": {
+    "status": "COMPARED",
+    "new_path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/optuna_trials.csv",
+    "archive_path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/optuna_trials.csv",
+    "reproduced_sha256": "06eb050c7c8799fefa0ed1650912ebfe23671bbe7cf659b19755a96bebebbb99",
+    "archived_sha256": "3e284bf852a1e65cc9a29fe75823830b5f98e0883bb1733a2933b3138777f862",
+    "rows_reproduced": 12,
+    "rows_archived": 12,
+    "keys": [
+      "number"
+    ],
+    "missing_reproduced_keys": [],
+    "missing_archive_keys": [],
+    "columns_only_reproduced": [],
+    "columns_only_archived": [],
+    "timing_columns_excluded_from_parity": [
+      "datetime_start",
+      "datetime_complete",
+      "duration"
+    ],
+    "columns": {
+      "value": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "params_colsample_bytree": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "params_learning_rate": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "params_max_depth": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "params_max_leaves": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "params_min_child_weight": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "params_reg_alpha": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "params_reg_lambda": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "params_subsample": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "state": {
+        "exact_mismatches": 0
+      }
+    }
+  },
+  "base/optimization_outputs/reports/spatial_holdout_comparison.csv": {
+    "status": "COMPARED",
+    "new_path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/spatial_holdout_comparison.csv",
+    "archive_path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/spatial_holdout_comparison.csv",
+    "reproduced_sha256": "176495ac88fa9a9fe21a73b00d9ad3cd72ac81a0b8eb27e3fcc23e0dc4b17708",
+    "archived_sha256": "b9a1ef1ef283cc7ad8a9aa05230abc217cbb12cc3715043ed72c90564fe277a3",
+    "rows_reproduced": 2,
+    "rows_archived": 2,
+    "keys": [
+      "model"
+    ],
+    "missing_reproduced_keys": [],
+    "missing_archive_keys": [],
+    "columns_only_reproduced": [],
+    "columns_only_archived": [],
+    "timing_columns_excluded_from_parity": [],
+    "columns": {
+      "heldout_grids": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "rows": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "positives": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "prevalence": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "pr_auc_ap": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "pr_auc_lift": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "roc_auc": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "brier": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "log_loss": {
+        "exact_mismatches": 2,
+        "max_abs": 1.7099469999670713e-09
+      }
+    }
+  },
+  "base/optimization_outputs/reports/test_alert_budget.csv": {
+    "status": "COMPARED",
+    "new_path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/test_alert_budget.csv",
+    "archive_path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/test_alert_budget.csv",
+    "reproduced_sha256": "1f7804e1c7715a77580af7bac11b895c058a7ed50807664e7cb080e9d990dd79",
+    "archived_sha256": "1f7804e1c7715a77580af7bac11b895c058a7ed50807664e7cb080e9d990dd79",
+    "rows_reproduced": 4,
+    "rows_archived": 4,
+    "keys": [
+      "daily_alert_fraction"
+    ],
+    "missing_reproduced_keys": [],
+    "missing_archive_keys": [],
+    "columns_only_reproduced": [],
+    "columns_only_archived": [],
+    "timing_columns_excluded_from_parity": [],
+    "columns": {
+      "daily_alerts_mean": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "selected_rows": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "precision": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "recall": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "captured_positives": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "total_positives": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      }
+    }
+  },
+  "base/optimization_outputs/reports/test_metrics.csv": {
+    "status": "COMPARED",
+    "new_path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/test_metrics.csv",
+    "archive_path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/test_metrics.csv",
+    "reproduced_sha256": "1f7218a70bac2c444ee398ecf3d6e1049a9660992cbb116e40a98e053a0e5a09",
+    "archived_sha256": "6e5132205a70ccf995039065739de0318cba79c0edb30c004f4a0fafff22d9c3",
+    "rows_reproduced": 1,
+    "rows_archived": 1,
+    "keys": null,
+    "missing_reproduced_keys": [],
+    "missing_archive_keys": [],
+    "columns_only_reproduced": [],
+    "columns_only_archived": [],
+    "timing_columns_excluded_from_parity": [],
+    "columns": {
+      "model": {
+        "exact_mismatches": 0
+      },
+      "feature_count": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "rows": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "positives": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "prevalence": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "pr_auc_ap": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "pr_auc_lift": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "roc_auc": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "brier": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "log_loss": {
+        "exact_mismatches": 1,
+        "max_abs": 2.5929758999676533e-09
+      },
+      "calibrated_brier": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "threshold": {
+        "exact_mismatches": 1,
+        "max_abs": 7.450580596923828e-09
+      },
+      "precision": {
+        "exact_mismatches": 1,
+        "max_abs": 0.003669136066416584
+      },
+      "recall": {
+        "exact_mismatches": 1,
+        "max_abs": 0.006484149855907784
+      },
+      "f1": {
+        "exact_mismatches": 1,
+        "max_abs": 0.003031445596695437
+      },
+      "f2": {
+        "exact_mismatches": 1,
+        "max_abs": 0.00021154959723890254
+      },
+      "tn": {
+        "exact_mismatches": 1,
+        "max_abs": 1124.0
+      },
+      "fp": {
+        "exact_mismatches": 1,
+        "max_abs": 1124.0
+      },
+      "fn": {
+        "exact_mismatches": 1,
+        "max_abs": 81.0
+      },
+      "tp": {
+        "exact_mismatches": 1,
+        "max_abs": 81.0
+      }
+    }
+  },
+  "base/optimization_outputs/reports/test_metrics_by_province.csv": {
+    "status": "COMPARED",
+    "new_path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/test_metrics_by_province.csv",
+    "archive_path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/test_metrics_by_province.csv",
+    "reproduced_sha256": "13756506286adc963d3168efc6245ee348294f0f03c8a5a18da052b79e13e83a",
+    "archived_sha256": "468bf89933db235f1095d426fa13ecf08759f4783cc81d7303a2aa9b814ae945",
+    "rows_reproduced": 5,
+    "rows_archived": 5,
+    "keys": [
+      "province"
+    ],
+    "missing_reproduced_keys": [],
+    "missing_archive_keys": [],
+    "columns_only_reproduced": [],
+    "columns_only_archived": [],
+    "timing_columns_excluded_from_parity": [],
+    "columns": {
+      "grids": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "rows": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "positives": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "prevalence": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "pr_auc_ap": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "pr_auc_lift": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "roc_auc": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "brier": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "log_loss": {
+        "exact_mismatches": 5,
+        "max_abs": 1.174683302018753e-09
+      },
+      "threshold": {
+        "exact_mismatches": 5,
+        "max_abs": 7.450580596923828e-09
+      },
+      "precision": {
+        "exact_mismatches": 5,
+        "max_abs": 0.005135695747150809
+      },
+      "recall": {
+        "exact_mismatches": 5,
+        "max_abs": 0.01152073732718889
+      },
+      "f1": {
+        "exact_mismatches": 5,
+        "max_abs": 0.004193474530166691
+      },
+      "f2": {
+        "exact_mismatches": 5,
+        "max_abs": 0.0029991367771540767
+      },
+      "tn": {
+        "exact_mismatches": 5,
+        "max_abs": 571.0
+      },
+      "fp": {
+        "exact_mismatches": 5,
+        "max_abs": 571.0
+      },
+      "fn": {
+        "exact_mismatches": 5,
+        "max_abs": 38.0
+      },
+      "tp": {
+        "exact_mismatches": 5,
+        "max_abs": 38.0
+      }
+    }
+  },
+  "base/optimization_outputs/reports/validation_candidate_comparison.csv": {
+    "status": "COMPARED",
+    "new_path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/validation_candidate_comparison.csv",
+    "archive_path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/validation_candidate_comparison.csv",
+    "reproduced_sha256": "f85e430ab1e29f974ea911f2de25530ff90018b3aeae126a14ef6cee38ba3105",
+    "archived_sha256": "f1946af777e4ac8e6d8f73726ce6ea46f275359ecebf4d28ecca480932ed008f",
+    "rows_reproduced": 24,
+    "rows_archived": 24,
+    "keys": [
+      "model"
+    ],
+    "missing_reproduced_keys": [],
+    "missing_archive_keys": [],
+    "columns_only_reproduced": [],
+    "columns_only_archived": [],
+    "timing_columns_excluded_from_parity": [
+      "fit_seconds"
+    ],
+    "columns": {
+      "rows": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "positives": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "prevalence": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "pr_auc_ap": {
+        "exact_mismatches": 12,
+        "max_abs": 0.0012844548789640031
+      },
+      "pr_auc_lift": {
+        "exact_mismatches": 12,
+        "max_abs": 0.14248278650998536
+      },
+      "roc_auc": {
+        "exact_mismatches": 12,
+        "max_abs": 3.196340767619432e-07
+      },
+      "brier": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "log_loss": {
+        "exact_mismatches": 24,
+        "max_abs": 3.2144324979554995e-09
+      }
+    }
+  },
+  "base/optimization_outputs/explainability/permutation_importance.csv": {
+    "status": "COMPARED",
+    "new_path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/explainability/permutation_importance.csv",
+    "archive_path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/explainability/permutation_importance.csv",
+    "reproduced_sha256": "67e04442d6a3519c9e45f104f8659b178fd33f8ec1afc695295f71d71b50c847",
+    "archived_sha256": "67e04442d6a3519c9e45f104f8659b178fd33f8ec1afc695295f71d71b50c847",
+    "rows_reproduced": 81,
+    "rows_archived": 81,
+    "keys": [
+      "feature"
+    ],
+    "missing_reproduced_keys": [],
+    "missing_archive_keys": [],
+    "columns_only_reproduced": [],
+    "columns_only_archived": [],
+    "timing_columns_excluded_from_parity": [],
+    "columns": {
+      "importance_mean": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "importance_std": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      }
+    }
+  },
+  "base/optimization_outputs/explainability/shap_global_importance.csv": {
+    "status": "COMPARED",
+    "new_path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/explainability/shap_global_importance.csv",
+    "archive_path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/explainability/shap_global_importance.csv",
+    "reproduced_sha256": "2ba52be535a1d9e1068d42ca9a51ae210fb5a9e9f938a619bcf37daa4562bc6f",
+    "archived_sha256": "2ba52be535a1d9e1068d42ca9a51ae210fb5a9e9f938a619bcf37daa4562bc6f",
+    "rows_reproduced": 81,
+    "rows_archived": 81,
+    "keys": [
+      "feature"
+    ],
+    "missing_reproduced_keys": [],
+    "missing_archive_keys": [],
+    "columns_only_reproduced": [],
+    "columns_only_archived": [],
+    "timing_columns_excluded_from_parity": [],
+    "columns": {
+      "mean_abs_shap": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      }
+    }
+  },
+  "temporal/reports/posthoc_context_recalibration_test.csv": {
+    "status": "COMPARED",
+    "new_path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/temporal/reports/posthoc_context_recalibration_test.csv",
+    "archive_path": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/posthoc_context_recalibration_test.csv",
+    "reproduced_sha256": "fffd5e8cf550a207fb543bf2c47d462e32672036bd6c19283148d9497d5c51a0",
+    "archived_sha256": "b863269017776a27df776523a3473b6aa5db956cc6030f43a493b1e2ffd4883c",
+    "rows_reproduced": 2,
+    "rows_archived": 2,
+    "keys": [
+      "model"
+    ],
+    "missing_reproduced_keys": [],
+    "missing_archive_keys": [],
+    "columns_only_reproduced": [],
+    "columns_only_archived": [],
+    "timing_columns_excluded_from_parity": [],
+    "columns": {
+      "pr_auc_ap": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "roc_auc": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "brier": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "threshold": {
+        "exact_mismatches": 1,
+        "max_abs": 1.2309597785531423e-14
+      },
+      "precision": {
+        "exact_mismatches": 1,
+        "max_abs": 0.0004593070885884065
+      },
+      "recall": {
+        "exact_mismatches": 1,
+        "max_abs": 0.0006404098623118415
+      },
+      "f1": {
+        "exact_mismatches": 1,
+        "max_abs": 0.00039601225126056905
+      },
+      "f2": {
+        "exact_mismatches": 1,
+        "max_abs": 8.830742567528249e-05
+      },
+      "tp": {
+        "exact_mismatches": 1,
+        "max_abs": 8.0
+      },
+      "fp": {
+        "exact_mismatches": 1,
+        "max_abs": 127.0
+      },
+      "fn": {
+        "exact_mismatches": 1,
+        "max_abs": 8.0
+      },
+      "alerts": {
+        "exact_mismatches": 1,
+        "max_abs": 135.0
+      },
+      "top5_precision": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "top5_recall": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      }
+    }
+  },
+  "temporal/reports/v3_v4_recall_by_subtype.csv": {
+    "status": "COMPARED",
+    "new_path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/temporal/reports/v3_v4_recall_by_subtype.csv",
+    "archive_path": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/v3_v4_recall_by_subtype.csv",
+    "reproduced_sha256": "a8fb3da94a9423a02c0d8b96a30d88e3f381bf71369c44c35f90f24d69fdb804",
+    "archived_sha256": "52d367af0fb55dcf713aba2b20ace904eb0aaaad2abbcc6a940c6f2926b3235c",
+    "rows_reproduced": 6,
+    "rows_archived": 6,
+    "keys": [
+      "model",
+      "subtype_7d"
+    ],
+    "missing_reproduced_keys": [],
+    "missing_archive_keys": [],
+    "columns_only_reproduced": [],
+    "columns_only_archived": [],
+    "timing_columns_excluded_from_parity": [],
+    "columns": {
+      "positives": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "threshold_captured": {
+        "exact_mismatches": 2,
+        "max_abs": 4.0
+      },
+      "threshold_recall": {
+        "exact_mismatches": 2,
+        "max_abs": 0.001077295987072402
+      },
+      "top5_captured": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      },
+      "top5_recall": {
+        "exact_mismatches": 0,
+        "max_abs": 0.0
+      }
+    }
+  }
+}

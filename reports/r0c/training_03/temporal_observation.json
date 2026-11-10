@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "script": "/home/nafisnaufal1426/or-fireline/.local/r0c/runs/R0-C-20261110-03-TRAIN/temporal/scripts/posthoc_context_recalibration.py",
+  "sha256": "9861439edfd581c95a6afe1d7d0117c89078fd87ae718e7fd9435160295da4d4",
+  "elapsed_seconds": 17.74977706419304,
+  "outer_fits_started": {
+    "LogisticRegression": 1
+  },
+  "outer_fit_returns": {
+    "LogisticRegression": 1
+  },
+  "active_fit_at_exit": false,
+  "method": "sys.setprofile on calling thread; no estimator patches; nested fits suppressed"
+}
