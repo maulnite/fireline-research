@@ -33,16 +33,25 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--plan", default="configs/r0c/plan.json")
     parser.add_argument("--report", default="reports/r0c/preflight.json")
+    parser.add_argument("--attempt", help="Separate immutable staging-attempt manifest")
     parser.add_argument("--stage", action="store_true")
     args = parser.parse_args()
     started = time.monotonic()
     os.sched_setaffinity(0, sorted(os.sched_getaffinity(0))[:2])
-    import duckdb
+    from r0c_duckdb import import_bounded_duckdb
+    duckdb = import_bounded_duckdb()
     import pyarrow.parquet as pq
 
     plan_path = ROOT / args.plan
     plan = json.loads(plan_path.read_text())
-    workspace = ROOT / plan["workspace"]
+    attempt = json.loads((ROOT / args.attempt).read_text()) if args.attempt else None
+    if args.stage:
+        require(attempt is not None, "Staging requires a new explicit --attempt; preserve failed attempts")
+    if attempt:
+        require(attempt['reference_plan_sha256'] == digest(plan_path), "Reviewed plan hash changed")
+        require(attempt['scope'] == 'STAGING_AND_VERIFICATION_ONLY', "Wrong attempt scope")
+        require(attempt['attempt_id'] != plan['plan_id'], "Do not reuse the failed attempt ID")
+    workspace = ROOT / (attempt['workspace'] if attempt else plan["workspace"])
     if args.stage:
         require(not workspace.exists(), f"Refusing to overwrite {workspace}")
     records = plan["model_ready_partitions"] + plan["copy_inputs"]
@@ -56,7 +65,7 @@ def main():
     features = json.loads((ROOT / manifest_source).read_text())["features"]
     require(len(features) == len(set(features)) == plan["features"] == 81,
             "Invalid ordered feature manifest")
-    con = duckdb.connect(config={"threads": 2, "memory_limit": "1GB"})
+    con = duckdb.connect(config={"threads": 2, "memory_limit": "1GB", "pin_threads": "off"})
     temp = ROOT / ".local/r0c/duckdb-temp"
     temp.mkdir(parents=True, exist_ok=True)
     con.execute("SET temp_directory = ?", [str(temp)])
@@ -119,6 +128,7 @@ def main():
             baseline.append({"period": period, "rows": count, "key_label_mismatches": mismatches,
                              "invalid_probabilities": invalid, "column": "probability"})
     result = {"plan_id": plan["plan_id"], "plan_sha256": digest(plan_path),
+              "attempt_id": attempt['attempt_id'] if attempt else None,
               "status": "INPUT_PREFLIGHT_PASS", "training_executed": False,
               "training_dependencies_installed_by_this_script": False,
               "checked_sha256_files": len(records), "feature_count": len(features),

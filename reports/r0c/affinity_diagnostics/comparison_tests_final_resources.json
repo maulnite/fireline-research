@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "violation": null,
+  "returncode": 0,
+  "command": [
+    ".local/r0c/venv/bin/python",
+    "tests/test_r0c_staging_verification.py"
+  ],
+  "elapsed_seconds": 0.9258315837942064,
+  "peak_aggregate_rss_bytes": 37748736,
+  "peak_scratch_bytes": 3865669632,
+  "initial_scratch_bytes": 3865669632,
+  "peak_process_count_including_monitor": 2,
+  "observed_cpu_seconds": 0.83,
+  "cpu_affinity": [
+    0,
+    1
+  ],
+  "affinity_events": [],
+  "rss_limit_bytes": 8589934592,
+  "wall_limit_seconds": 60.0,
+  "scratch_limit_bytes": 42949672960,
+  "sample_seconds": 0.5,
+  "enforcement": "Inherited thread affinity; sampled aggregate RSS/scratch/wall; SIGKILL owned descendants; subreaper",
+  "sampling_limitation": "Not a kernel quota; transients between samples may be missed",
+  "child_maxrss_kib": 113632
+}

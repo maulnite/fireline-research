@@ -1,0 +1,31 @@
+{
+  "attempt_id": "R0-C-20261110-02-STAGING",
+  "preserved_failed_attempt_id": "R0-C-20261110-01",
+  "reference_plan": "configs/r0c/plan.json",
+  "reference_plan_sha256": "88315d9a6094a7682195c0e55016aa613574300f84f9991b9d9daff04baa7d15",
+  "workspace": ".local/r0c/runs/R0-C-20261110-02-STAGING",
+  "scope": "STAGING_AND_VERIFICATION_ONLY",
+  "training_authorized": false,
+  "optuna_authorized": false,
+  "limits": {
+    "cpu_cores": 2,
+    "aggregate_rss_bytes": 8589934592,
+    "wall_seconds_per_step": 1800,
+    "scratch_bytes": 42949672960,
+    "gpu_count": 0
+  },
+  "duckdb": {
+    "version": "1.4.3",
+    "threads": 2,
+    "memory_limit": "1GB",
+    "pin_threads": "off",
+    "bootstrap": "Configure _duckdb default connection before importing duckdb package"
+  },
+  "created_at_utc": "2026-11-10T12:38:53.957468+00:00",
+  "files_sha256": {
+    "scripts/r0c_resource_guard.py": "9ffb42c6a0efdb98e2900a96a7fb8c1daeaf0bd1e876b45d21c373be0fdffcf9",
+    "scripts/r0c_duckdb.py": "131ab510e4c94ac940fb9aa60b1386ec0db292946e8cca8bb284636919a376e1",
+    "scripts/r0c_prepare_inputs.py": "69b797c0ae555edbb8b52e2940f9171ad47532f3faca376b3414ecd208f0c1a8",
+    "configs/r0c/requirements.proposed.lock": "c4a967eb07e20e8e52bc7e41c5eb1ff815f33c8256fff5d2d72935530449f4c6"
+  }
+}

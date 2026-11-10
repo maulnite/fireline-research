@@ -1,0 +1,1923 @@
+{
+  "status": "FAIL",
+  "violation": "CPU_AFFINITY_ESCAPE",
+  "returncode": 0,
+  "command": [
+    "env",
+    "LD_PRELOAD=/home/nafisnaufal1426/or-fireline/.local/r0c/affinity_diagnostics/affinity_trace.so",
+    "R0C_AFFINITY_TRACE=/home/nafisnaufal1426/or-fireline/.local/r0c/affinity_diagnostics/native_affinity_calls.log",
+    ".local/r0c/venv/bin/python",
+    "scripts/r0c_affinity_probe.py",
+    "duckdb"
+  ],
+  "elapsed_seconds": 0.9073485881090164,
+  "peak_aggregate_rss_bytes": 27262976,
+  "peak_scratch_bytes": 2940772352,
+  "initial_scratch_bytes": 2940747776,
+  "peak_process_count_including_monitor": 2,
+  "observed_cpu_seconds": 0.76,
+  "cpu_affinity": [
+    0,
+    1
+  ],
+  "affinity_events": [
+    {
+      "pid": 1989631,
+      "tid": 1989634,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        2
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.384264+00:00",
+      "monotonic_seconds": 3460396.641484853,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039608,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039608,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989635,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        3
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.384475+00:00",
+      "monotonic_seconds": 3460396.641695413,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039608,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039608,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989636,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        4
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.384690+00:00",
+      "monotonic_seconds": 3460396.641911152,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039609,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039609,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989637,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        5
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.384912+00:00",
+      "monotonic_seconds": 3460396.642132531,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039610,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039610,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989638,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        6
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.385121+00:00",
+      "monotonic_seconds": 3460396.642341478,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039610,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039610,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989639,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        7
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.385330+00:00",
+      "monotonic_seconds": 3460396.642550624,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039611,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039611,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989640,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        8
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.385541+00:00",
+      "monotonic_seconds": 3460396.642761334,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039612,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039612,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989641,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        9
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.385747+00:00",
+      "monotonic_seconds": 3460396.642967315,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039612,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039612,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989642,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        10
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.385980+00:00",
+      "monotonic_seconds": 3460396.643200227,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039613,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039613,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989643,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        11
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.386190+00:00",
+      "monotonic_seconds": 3460396.643410235,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039614,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039614,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989644,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        12
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.386398+00:00",
+      "monotonic_seconds": 3460396.643617869,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039614,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039614,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989645,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        13
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.386605+00:00",
+      "monotonic_seconds": 3460396.643824911,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039615,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039615,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989646,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        14
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.386832+00:00",
+      "monotonic_seconds": 3460396.644051762,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039616,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039616,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989647,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        15
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.387042+00:00",
+      "monotonic_seconds": 3460396.64426178,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039617,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039617,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989648,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        16
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.387249+00:00",
+      "monotonic_seconds": 3460396.644468873,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039617,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039617,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989649,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        17
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.387459+00:00",
+      "monotonic_seconds": 3460396.644679422,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039618,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039618,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989650,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        18
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.387671+00:00",
+      "monotonic_seconds": 3460396.644890703,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039619,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039619,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989651,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        19
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.387895+00:00",
+      "monotonic_seconds": 3460396.645115269,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039619,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039619,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989652,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        20
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.388114+00:00",
+      "monotonic_seconds": 3460396.645334114,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039620,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039620,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989653,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        21
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.388317+00:00",
+      "monotonic_seconds": 3460396.645537159,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039621,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039621,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989654,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        22
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.388521+00:00",
+      "monotonic_seconds": 3460396.645740725,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039621,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039621,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989655,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        23
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.388724+00:00",
+      "monotonic_seconds": 3460396.645944251,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039622,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039622,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989656,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        24
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.388944+00:00",
+      "monotonic_seconds": 3460396.646164258,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039623,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039623,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989657,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        25
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.389151+00:00",
+      "monotonic_seconds": 3460396.6463709,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039624,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039624,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989659,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        26
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.389356+00:00",
+      "monotonic_seconds": 3460396.646575809,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039624,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039624,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989660,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        27
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.389564+00:00",
+      "monotonic_seconds": 3460396.646784405,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039625,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039625,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989663,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        28
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.389771+00:00",
+      "monotonic_seconds": 3460396.646991026,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039626,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039626,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989664,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        29
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.389991+00:00",
+      "monotonic_seconds": 3460396.647210823,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039626,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039626,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989665,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        30
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.390203+00:00",
+      "monotonic_seconds": 3460396.647423316,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039627,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039627,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989666,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        31
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.390411+00:00",
+      "monotonic_seconds": 3460396.64763098,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039628,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039628,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989667,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        32
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.390620+00:00",
+      "monotonic_seconds": 3460396.647839896,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039629,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039629,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989668,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        33
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.390837+00:00",
+      "monotonic_seconds": 3460396.648056698,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039629,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039629,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989669,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        34
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.391050+00:00",
+      "monotonic_seconds": 3460396.648270483,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039630,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039630,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989670,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        35
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.391264+00:00",
+      "monotonic_seconds": 3460396.648484038,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039631,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039631,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989671,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        36
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.391477+00:00",
+      "monotonic_seconds": 3460396.648696922,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039631,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039631,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989672,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        37
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.391691+00:00",
+      "monotonic_seconds": 3460396.648910637,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039632,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039632,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989673,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        38
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.391960+00:00",
+      "monotonic_seconds": 3460396.64918081,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039633,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039633,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989674,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        39
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.392176+00:00",
+      "monotonic_seconds": 3460396.649395607,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039633,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039633,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989675,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        40
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.392390+00:00",
+      "monotonic_seconds": 3460396.649610124,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039634,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039634,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989676,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        41
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.392598+00:00",
+      "monotonic_seconds": 3460396.649818018,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039635,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039635,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989677,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        42
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.392825+00:00",
+      "monotonic_seconds": 3460396.650044808,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039635,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039635,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989678,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        43
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.393034+00:00",
+      "monotonic_seconds": 3460396.650254315,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039636,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039636,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989679,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        44
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.393241+00:00",
+      "monotonic_seconds": 3460396.650461428,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039637,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039637,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989680,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        45
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.393454+00:00",
+      "monotonic_seconds": 3460396.650674112,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039638,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039638,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989681,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        46
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.393668+00:00",
+      "monotonic_seconds": 3460396.650887536,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039638,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039638,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989682,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        47
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.393890+00:00",
+      "monotonic_seconds": 3460396.651109918,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039639,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039639,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989683,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        48
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.394099+00:00",
+      "monotonic_seconds": 3460396.651319065,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039640,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039640,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989684,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        49
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.394305+00:00",
+      "monotonic_seconds": 3460396.651525025,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039640,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039640,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989685,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        50
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.394516+00:00",
+      "monotonic_seconds": 3460396.651736296,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039641,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039641,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989686,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        51
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.394731+00:00",
+      "monotonic_seconds": 3460396.651950372,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039642,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039642,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989687,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        52
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.394950+00:00",
+      "monotonic_seconds": 3460396.652170199,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039642,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039642,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989688,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        53
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.395157+00:00",
+      "monotonic_seconds": 3460396.652377102,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039643,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039643,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989689,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        54
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.395364+00:00",
+      "monotonic_seconds": 3460396.652584375,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039644,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039644,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989690,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        55
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.395573+00:00",
+      "monotonic_seconds": 3460396.65279303,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039644,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039644,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989691,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        56
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.395782+00:00",
+      "monotonic_seconds": 3460396.653009922,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039645,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039645,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989692,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        57
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.396003+00:00",
+      "monotonic_seconds": 3460396.653223427,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039646,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039646,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989693,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        58
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.396217+00:00",
+      "monotonic_seconds": 3460396.653437012,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039647,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039647,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989694,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        59
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.396431+00:00",
+      "monotonic_seconds": 3460396.653651148,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039647,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039647,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989695,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        60
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.396643+00:00",
+      "monotonic_seconds": 3460396.653862799,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039648,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039648,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989696,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        61
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.396859+00:00",
+      "monotonic_seconds": 3460396.65407934,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039649,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039649,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    },
+    {
+      "pid": 1989631,
+      "tid": 1989697,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        62
+      ],
+      "timestamp_utc": "2026-11-10T12:33:04.397066+00:00",
+      "monotonic_seconds": 3460396.654285301,
+      "snapshot_process_start": 346039589,
+      "identity_before": {
+        "process_start": 346039589,
+        "thread_start": 346039649,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346039589,
+        "thread_start": 346039649,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb"
+    }
+  ],
+  "rss_limit_bytes": 8589934592,
+  "wall_limit_seconds": 30.0,
+  "scratch_limit_bytes": 42949672960,
+  "sample_seconds": 0.02,
+  "enforcement": "Inherited thread affinity; sampled aggregate RSS/scratch/wall; SIGKILL owned descendants; subreaper",
+  "sampling_limitation": "Not a kernel quota; transients between samples may be missed",
+  "child_maxrss_kib": 53248
+}

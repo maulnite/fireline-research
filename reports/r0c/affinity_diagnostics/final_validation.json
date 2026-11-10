@@ -1,0 +1,21 @@
+{
+  "status": "DIAGNOSTICS_AND_STAGING_VERIFIED_STOP_FOR_REVIEW",
+  "attempt_id": "R0-C-20261110-02-STAGING",
+  "training_executed": false,
+  "fits": 0,
+  "optuna_trials": 0,
+  "watchdog_tests": 12,
+  "staging_comparison_tests": 7,
+  "failed_attempt01_reports_and_original_plan_lock_byte_preserved": true,
+  "all19_staged_hashes_and_readonly_modes_verified": true,
+  "stored_models_and39_source_hashes_preserved": true,
+  "staging_and_verification_affinity_events": 0,
+  "rows_verified": 8565766,
+  "cells_verified": 762353174,
+  "source_dtypes_order_nulls_values_targets": "EXACT_MATCH",
+  "code_AST_no_fit_optimize_predict_calls": true,
+  "local_links_and_documented_bash_syntax": "PASS",
+  "limits_weakened": false,
+  "large_artifacts_location": ".local/r0c/runs/R0-C-20261110-02-STAGING",
+  "no_training_output_directories": true
+}

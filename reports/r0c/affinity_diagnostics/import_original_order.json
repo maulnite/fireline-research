@@ -1,0 +1,1929 @@
+{
+  "status": "FAIL",
+  "violation": "CPU_AFFINITY_ESCAPE",
+  "returncode": -9,
+  "command": [
+    ".local/r0c/venv/bin/python",
+    "scripts/r0c_affinity_probe.py",
+    "duckdb",
+    "pyarrow",
+    "numpy",
+    "pandas",
+    "sklearn",
+    "xgboost",
+    "lightgbm",
+    "shap",
+    "optuna",
+    "--native-calls"
+  ],
+  "elapsed_seconds": 0.9837507982738316,
+  "peak_aggregate_rss_bytes": 27262976,
+  "peak_scratch_bytes": 2940592128,
+  "initial_scratch_bytes": 2940588032,
+  "peak_process_count_including_monitor": 2,
+  "observed_cpu_seconds": 0.76,
+  "cpu_affinity": [
+    0,
+    1
+  ],
+  "affinity_events": [
+    {
+      "pid": 1989264,
+      "tid": 1989267,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        2
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.382979+00:00",
+      "monotonic_seconds": 3460292.640199681,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989268,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        3
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.383192+00:00",
+      "monotonic_seconds": 3460292.640412174,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989269,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        4
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.383409+00:00",
+      "monotonic_seconds": 3460292.640628995,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989270,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        5
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.383622+00:00",
+      "monotonic_seconds": 3460292.64084247,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989271,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        6
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.383840+00:00",
+      "monotonic_seconds": 3460292.641060263,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989272,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        7
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.384048+00:00",
+      "monotonic_seconds": 3460292.641267726,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989273,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        8
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.384259+00:00",
+      "monotonic_seconds": 3460292.641479418,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989274,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        9
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.384464+00:00",
+      "monotonic_seconds": 3460292.641684387,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989275,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        10
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.384684+00:00",
+      "monotonic_seconds": 3460292.641904324,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989276,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        11
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.384903+00:00",
+      "monotonic_seconds": 3460292.642122839,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989277,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        12
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.385112+00:00",
+      "monotonic_seconds": 3460292.642332506,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989278,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        13
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.385321+00:00",
+      "monotonic_seconds": 3460292.642540892,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989279,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        14
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.385528+00:00",
+      "monotonic_seconds": 3460292.642748235,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989280,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        15
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.385740+00:00",
+      "monotonic_seconds": 3460292.642959455,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989281,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        16
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.385963+00:00",
+      "monotonic_seconds": 3460292.643183651,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989282,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        17
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.386176+00:00",
+      "monotonic_seconds": 3460292.643396063,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989283,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        18
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.386388+00:00",
+      "monotonic_seconds": 3460292.643608146,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989284,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        19
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.386598+00:00",
+      "monotonic_seconds": 3460292.643818344,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989285,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        20
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.386822+00:00",
+      "monotonic_seconds": 3460292.644041678,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989286,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        21
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.387028+00:00",
+      "monotonic_seconds": 3460292.644248079,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989287,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        22
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.387235+00:00",
+      "monotonic_seconds": 3460292.644455533,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989288,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        23
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.387446+00:00",
+      "monotonic_seconds": 3460292.644666293,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989289,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        24
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.387653+00:00",
+      "monotonic_seconds": 3460292.644873606,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989290,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        25
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.387877+00:00",
+      "monotonic_seconds": 3460292.64509734,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989291,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        26
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.388089+00:00",
+      "monotonic_seconds": 3460292.645308842,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989292,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        27
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.388299+00:00",
+      "monotonic_seconds": 3460292.64551893,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989293,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        28
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.388510+00:00",
+      "monotonic_seconds": 3460292.64572982,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989294,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        29
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.388711+00:00",
+      "monotonic_seconds": 3460292.645931132,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989295,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        30
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.388936+00:00",
+      "monotonic_seconds": 3460292.646155748,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989296,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        31
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.389141+00:00",
+      "monotonic_seconds": 3460292.646361318,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989297,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        32
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.389343+00:00",
+      "monotonic_seconds": 3460292.64656306,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989298,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        33
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.389558+00:00",
+      "monotonic_seconds": 3460292.646777778,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989299,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        34
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.389761+00:00",
+      "monotonic_seconds": 3460292.646980933,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989300,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        35
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.389986+00:00",
+      "monotonic_seconds": 3460292.647206621,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989301,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        36
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.390203+00:00",
+      "monotonic_seconds": 3460292.647423332,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989302,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        37
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.390414+00:00",
+      "monotonic_seconds": 3460292.647634032,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989303,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        38
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.390629+00:00",
+      "monotonic_seconds": 3460292.64784946,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989304,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        39
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.390854+00:00",
+      "monotonic_seconds": 3460292.648074577,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989305,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        40
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.391069+00:00",
+      "monotonic_seconds": 3460292.648288774,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989306,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        41
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.391275+00:00",
+      "monotonic_seconds": 3460292.648494654,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989307,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        42
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.391482+00:00",
+      "monotonic_seconds": 3460292.648701837,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989308,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        43
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.391692+00:00",
+      "monotonic_seconds": 3460292.648911424,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989309,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        44
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.391921+00:00",
+      "monotonic_seconds": 3460292.649141801,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989310,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        45
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.392131+00:00",
+      "monotonic_seconds": 3460292.649351239,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989311,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        46
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.392341+00:00",
+      "monotonic_seconds": 3460292.649560746,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989312,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        47
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.392557+00:00",
+      "monotonic_seconds": 3460292.649777487,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989313,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        48
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.392768+00:00",
+      "monotonic_seconds": 3460292.649988427,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989314,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        49
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.392986+00:00",
+      "monotonic_seconds": 3460292.650205549,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989315,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        50
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.393200+00:00",
+      "monotonic_seconds": 3460292.650419615,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989316,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        51
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.393407+00:00",
+      "monotonic_seconds": 3460292.65062749,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989317,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        52
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.393614+00:00",
+      "monotonic_seconds": 3460292.650833711,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989318,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        53
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.393831+00:00",
+      "monotonic_seconds": 3460292.651051163,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989319,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        54
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.394040+00:00",
+      "monotonic_seconds": 3460292.65126011,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989320,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        55
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.394249+00:00",
+      "monotonic_seconds": 3460292.651469206,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989321,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        56
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.394491+00:00",
+      "monotonic_seconds": 3460292.651712147,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989322,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        57
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.394714+00:00",
+      "monotonic_seconds": 3460292.651934518,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989323,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        58
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.394936+00:00",
+      "monotonic_seconds": 3460292.652156379,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989324,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        59
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.395155+00:00",
+      "monotonic_seconds": 3460292.652375034,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989325,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        60
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.395369+00:00",
+      "monotonic_seconds": 3460292.65258919,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989326,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        61
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.395575+00:00",
+      "monotonic_seconds": 3460292.652794921,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    {
+      "pid": 1989264,
+      "tid": 1989327,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        62
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.395781+00:00",
+      "monotonic_seconds": 3460292.65301093,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029204,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    }
+  ],
+  "rss_limit_bytes": 8589934592,
+  "wall_limit_seconds": 60.0,
+  "scratch_limit_bytes": 42949672960,
+  "sample_seconds": 0.02,
+  "enforcement": "Inherited thread affinity; sampled aggregate RSS/scratch/wall; SIGKILL owned descendants; subreaper",
+  "sampling_limitation": "Not a kernel quota; transients between samples may be missed",
+  "child_maxrss_kib": 124928
+}

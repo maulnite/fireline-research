@@ -29,3 +29,7 @@ Owner accepted R0-B technical reproduction. The final PASS condition now explici
 ## Execution update — R0-C blocked before training
 
 Owner subsequently authorized sequential merges and conditional historical training under the reviewed1.8.0 runtime/budget. PR #1/#2 are now merged with preserved history; PR #3 remains open against main. Isolated install/native smoke and guard tests passed; actual staging failed CPU-affinity enforcement and was stopped before workspace creation or any fitting. [Execution report](../reports/r0c/execution_report.md) records the blocker,39 unchanged source hashes and zero training/trials. B0 and new modeling remain outside scope.
+
+## Diagnostic update — staging verified, training still unexecuted
+
+Owner requested a separate diagnosis/staging-only task after accepting the blocked attempt. [RCA](../reports/r0c/affinity_diagnostics/README.md) traces the real escape to DuckDB1.4.3 default-connection pinning, corrects startup resource controls and separate monitor races, and records successful new attempt02 staging verification.12 guard tests,7 comparison tests and exhaustive8.565.766-row equality pass under unchanged limits. Failed attempt01 remains immutable. Stop for technical review; no training, Optuna, fitting, B0 or new modeling occurred.
