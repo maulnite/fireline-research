@@ -417,10 +417,13 @@ def evaluate(path, stage, output, report, config):
     passed = (keys['joined_rows']==config['expected_2025_rows'] and not keys['missing_keys']
               and not keys['label_mismatches'] and not differences['tolerance_violations']
               and not differences['invalid_scores'] and not differences['alert_mismatches']
+              and differences['float32_score_bit_value_mismatches']==0
               and base_difference['rows']==config['expected_2025_rows']
               and not base_difference['missing_keys'] and not base_difference['tolerance_violations']
+              and base_difference['float32_value_mismatches']==0
               and replay_metrics['positives']==config['expected_2025_positives']
-              and all(row['within_tolerance'] for row in comparisons.values()))
+              and all(row['within_tolerance'] for row in comparisons.values())
+              and all(row['daily_capture_mismatches']==0 for row in top_k))
     result = dict(experiment_id=config['experiment_id'], status='PASS' if passed else 'FAIL',
                   keys=keys, champion_comparison=differences, base_comparison=base_difference,
                   replay_float64_metrics=replay_metrics, replay_stored_float32_metrics=stored32_metrics,
