@@ -1,0 +1,19 @@
+{
+  "status": "BLOCKED_RESULT_VALIDATED",
+  "training_launched": false,
+  "guard_subprocess_tests": "6 PASS; see resource_guard_validation.json",
+  "native_import_checks": "PASS; see environment_smoke.json",
+  "actual_guarded_staging": "FAIL: CPU_AFFINITY_ESCAPE; no retry",
+  "python_compile": "PASS",
+  "reviewed_plan_dependency_lock_and_stager_byte_identical": true,
+  "accepted_r0b_reports_byte_identical": 15,
+  "post_stop_source_hashes_unchanged": 39,
+  "workspace_absent": true,
+  "report_links": "PASS",
+  "uncompleted": [
+    "annual staging/value/order/target audit",
+    "ready-to-train freeze",
+    "training/HPO",
+    "archived model/prediction/metric/subgroup comparison"
+  ]
+}

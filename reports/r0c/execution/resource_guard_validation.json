@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "tests_passed": 6,
+  "tests": [
+    "normal child inherits 2-CPU affinity",
+    "aggregate RSS includes grandchild and terminates owned tree",
+    "wall-time violation terminates owned tree",
+    "scratch violation terminates owned tree",
+    "CPU-affinity escape detected",
+    "detached orphan terminated and reaped"
+  ],
+  "guard_sha256": "6622d32bdd72d79033a95520d065331391c46a202fe6c46032a54e2faaec55fd",
+  "private_log": ".local/r0c/logs/resource_guard_tests.log",
+  "test_log_sha256": "a3b170218d70b06ef4b8c2e850df2b5288c686f0f9bb3aafaace5a03e36d0d0e",
+  "limits": "CPU inherited/check each thread; RSS/wall/scratch sampled at 0.5s for production, 0.02s in tests",
+  "limitation": "No writable cgroup; sampled enforcement cannot certify sub-sample transient maxima; conservative summed process RSS includes shared pages and monitor"
+}

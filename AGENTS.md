@@ -2,7 +2,7 @@
 
 Owner: Orie. Komunikasi utama bahasa Indonesia. Baca `docs/project-overview.md`, `docs/methodology.md`, `docs/data-lineage.md`, dan `docs/decisions.md` sebelum mengubah kode.
 
-- Phase 0 tetap immutable sebagai audit. Owner telah mengizinkan R0-B stored-model prediction replay: loading model, prediksi dan evaluasi saja, CPU bounded. Tidak training, tuning, calibration refit, optimasi, atau GPU jobs.
+- Phase 0 tetap immutable sebagai audit. R0-B prediction replay telah accepted. Owner kemudian mengizinkan R0-C historical training secara kondisional setelah seluruh readiness checks lulus, dengan kontrak dan batas yang disepakati di bawah; izin ini tidak mencakup B0/eksperimen baru atau GPU jobs.
 - Legacy immutable. Pertahankan nama checkpoint asli dalam provenance; jangan menamai eksperimen baru v3/v4/v5.
 - Setiap eksperimen punya ID unik, parameter immutable, seed, input/checksum, environment, command, split, metrics, dan artifact paths. Jangan menjalankan eksperimen saat fase belum disetujui.
 - Tidak boleh memakai future data. Split berdasarkan target_date bila relevan; audit issue time, weather publication/lead, lag/rolling, neighbors, climatology, dan observability label.
@@ -23,8 +23,14 @@ Stage independent read-only copies under `.local/r0b/staged/`; keep outputs/logs
 
 R0-B PR is stacked on the still-unmerged Phase 0 branch; do not merge either PR automatically. Stop after replay for owner/advisor review. No permission for historical retraining or new experiments.
 
-## Active phase: R0-C planning only
+## R0-C planning handoff (historical)
 
 Owner accepted R0-B technical reproduction and requested stricter PASS predicates, unchanged-evidence verification, sequential merge preparation for PR #1/#2, and an R0-C execution plan. See `reports/r0b/pass_gate_hardening.json`, `reports/review/sequential_merge.md`, and `reports/r0c/execution_plan.md`. PRs remain open; preparation is not merge authorization. Preserve original commits using merge commits when later authorized; retarget PR #2 to main only after PR #1 actually merges.
 
 Read the R0-C plan and `configs/r0c/plan.json` before further work. R0-C is **PLANNED_NOT_EXECUTED**. Read-only input preflight is permitted; isolated training dependency install, annual staging, all fitting and the legacy 12-trial search remain deferred to reviewed execution. Proposed runtime/version contract and compute/tolerances require review. Do not execute archived trainers, `.fit()`, optimization, or calibration refitting now. The verified processed-input 81-feature scope differs from raw-data reconstruction; keep historical limitations and temporal/spatial contracts explicit.
+
+## Active phase: R0-C execution attempt BLOCKED_PRETRAINING
+
+Owner explicitly approved the reviewed plan, Python3.12.12/sklearn1.8.0, original12-trial/31-tree/2-isotonic/1-logistic pipeline conditional on ALL preflights, and sequential merge commits for PR #1/#2. These merges are complete, history preserved; PR #3 remains open and retargeted to main. No further merge is authorized by this result-delivery step.
+
+Read `reports/r0c/execution_report.md` and `reports/r0c/execution/attempt_manifest.json`. Environment/native smoke and six guard tests passed, but actual staging triggered CPU_AFFINITY_ESCAPE before workspace creation. Following the owner's explicit Critical stop, no training, retry, scientific-contract workaround, or limit increase was attempted. Exact offending thread/mask/root cause remains unresolved. Do not treat this attempt as READY_TO_TRAIN or substitute old input preflight for missing annual staging verification. Resume only after resolving the blocker and passing all remaining gates; stop current work after the separate execution-result PR. Limits remain8CPU/64GiB aggregate RSS/4h training/40GiB scratch/0GPU. Keep2025 a historical development benchmark; no B0/new modeling.
