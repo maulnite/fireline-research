@@ -1,0 +1,32 @@
+{
+  "python_version": "3.12.12",
+  "python_executable": "/home/nafisnaufal1426/or-fireline/.local/r0b/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+  "python_binary_sha256": "3008abbb48c1e2b0fa3072ae72334b9b352e1346ea3a20d34126a455f0c7bc66",
+  "venv_config_sha256": "f59262deb6def1b3c7e48cec9cea98ccf9e9b119af7f92a7f8e469261159ffa3",
+  "include_system_site_packages": false,
+  "uv_version": "uv 0.13.6 (x86_64-unknown-linux-gnu)",
+  "shared_environment_modified": false,
+  "lockfile": "configs/r0b/requirements.lock",
+  "lockfile_sha256": "45d37df2ad8f9b116e90baf23e5fc3f353e7bb22043314f5831af8e039c73b79",
+  "dependencies": {
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "nvidia-nccl-cu12": "2.32.3",
+    "duckdb": "1.4.3",
+    "threadpoolctl": "3.6.0",
+    "pyarrow": "21.0.0",
+    "pytz": "2026.6",
+    "numpy": "2.3.5",
+    "xgboost": "3.0.5",
+    "joblib": "1.5.3",
+    "tzdata": "2026.6",
+    "scipy": "1.16.3",
+    "python-dateutil": "4.0.0",
+    "lightgbm": "4.6.0"
+  },
+  "isolation_paths": [
+    ".local/r0b/python",
+    ".local/r0b/venv",
+    ".local/r0b/uv-cache"
+  ]
+}

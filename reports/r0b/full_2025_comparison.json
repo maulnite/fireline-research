@@ -1,0 +1,214 @@
+{
+  "experiment_id": "R0-B-20261110-01",
+  "status": "PASS",
+  "keys": {
+    "joined_rows": 1712215,
+    "missing_keys": 0,
+    "label_mismatches": 0
+  },
+  "champion_comparison": {
+    "max_abs_score_difference": 2.9800792833434286e-08,
+    "mean_abs_score_difference": 1.6007820360714647e-10,
+    "tolerance_violations": 0,
+    "invalid_scores": 0,
+    "alert_mismatches": 0,
+    "float32_score_bit_value_mismatches": 0
+  },
+  "base_comparison": {
+    "rows": 1712215,
+    "missing_keys": 0,
+    "max_abs_score_difference": 0.0,
+    "tolerance_violations": 0,
+    "float32_value_mismatches": 0
+  },
+  "replay_float64_metrics": {
+    "n_rows": 1712215,
+    "positives": 12492,
+    "prevalence": 0.007295812733798033,
+    "brier": 0.006283348384510124,
+    "alerts": 30980,
+    "tp": 5869,
+    "fp": 25111,
+    "fn": 6623,
+    "precision": 0.1894448030987734,
+    "recall": 0.4698206852385527,
+    "pr_auc_ap": 0.226861553362262,
+    "roc_auc": 0.9348615691703874
+  },
+  "replay_stored_float32_metrics": {
+    "n_rows": 1712215,
+    "positives": 12492,
+    "prevalence": 0.007295812733798033,
+    "brier": 0.006283348384354419,
+    "alerts": 30980,
+    "tp": 5869,
+    "fp": 25111,
+    "fn": 6623,
+    "precision": 0.1894448030987734,
+    "recall": 0.4698206852385527,
+    "pr_auc_ap": 0.22686153940543521,
+    "roc_auc": 0.9348615693352257
+  },
+  "reference_stored_float32_metrics": {
+    "n_rows": 1712215,
+    "positives": 12492,
+    "prevalence": 0.007295812733798033,
+    "brier": 0.0062833483843546195,
+    "alerts": 30980,
+    "tp": 5869,
+    "fp": 25111,
+    "fn": 6623,
+    "precision": 0.1894448030987734,
+    "recall": 0.4698206852385527,
+    "pr_auc_ap": 0.22686153940543521,
+    "roc_auc": 0.9348615693352257
+  },
+  "base_raw_ranking_metrics": {
+    "pr_auc_ap": 0.2192936877098266,
+    "roc_auc": 0.9312766963021881,
+    "brier": 0.006318292145157963
+  },
+  "metric_comparisons": {
+    "pr_auc_ap": {
+      "replay": 0.226861553362262,
+      "archived_float64_report": 0.22686155336226144,
+      "stored_float32_reference": 0.22686153940543521,
+      "abs_delta_archived_report": 5.551115123125783e-16,
+      "abs_delta_stored_reference": 1.3956826777627995e-08,
+      "atol": 1e-07,
+      "within_tolerance": true
+    },
+    "roc_auc": {
+      "replay": 0.9348615691703874,
+      "archived_float64_report": 0.9348615691703874,
+      "stored_float32_reference": 0.9348615693352257,
+      "abs_delta_archived_report": 0.0,
+      "abs_delta_stored_reference": 1.6483825415747333e-10,
+      "atol": 1e-08,
+      "within_tolerance": true
+    },
+    "precision": {
+      "replay": 0.1894448030987734,
+      "archived_float64_report": 0.1894448030987734,
+      "stored_float32_reference": 0.1894448030987734,
+      "abs_delta_archived_report": 0.0,
+      "abs_delta_stored_reference": 0.0,
+      "atol": 1e-12,
+      "within_tolerance": true
+    },
+    "recall": {
+      "replay": 0.4698206852385527,
+      "archived_float64_report": 0.4698206852385527,
+      "stored_float32_reference": 0.4698206852385527,
+      "abs_delta_archived_report": 0.0,
+      "abs_delta_stored_reference": 0.0,
+      "atol": 1e-12,
+      "within_tolerance": true
+    },
+    "brier": {
+      "replay": 0.006283348384510124,
+      "archived_float64_report": 0.0062833483845100855,
+      "stored_float32_reference": 0.0062833483843546195,
+      "abs_delta_archived_report": 3.8163916471489756e-17,
+      "abs_delta_stored_reference": 1.5550408183351294e-13,
+      "atol": 1e-10,
+      "within_tolerance": true
+    }
+  },
+  "daily_top_k": [
+    {
+      "k": 1,
+      "days": 365,
+      "positive_days": 335,
+      "zero_positive_days": 30,
+      "alerts": 365,
+      "replay_captured": 109,
+      "reference_captured": 109,
+      "micro_recall": 0.008725584373999359,
+      "reference_micro_recall": 0.008725584373999359,
+      "macro_recall_on_positive_days": 0.032280383438132276,
+      "daily_capture_mismatches": 0
+    },
+    {
+      "k": 5,
+      "days": 365,
+      "positive_days": 335,
+      "zero_positive_days": 30,
+      "alerts": 1825,
+      "replay_captured": 339,
+      "reference_captured": 339,
+      "micro_recall": 0.027137367915465897,
+      "reference_micro_recall": 0.027137367915465897,
+      "macro_recall_on_positive_days": 0.09020791750804316,
+      "daily_capture_mismatches": 0
+    },
+    {
+      "k": 10,
+      "days": 365,
+      "positive_days": 335,
+      "zero_positive_days": 30,
+      "alerts": 3650,
+      "replay_captured": 532,
+      "reference_captured": 532,
+      "micro_recall": 0.04258725584373999,
+      "reference_micro_recall": 0.04258725584373999,
+      "macro_recall_on_positive_days": 0.1179771606547357,
+      "daily_capture_mismatches": 0
+    },
+    {
+      "k": 25,
+      "days": 365,
+      "positive_days": 335,
+      "zero_positive_days": 30,
+      "alerts": 9125,
+      "replay_captured": 977,
+      "reference_captured": 977,
+      "micro_recall": 0.07821005443483829,
+      "reference_micro_recall": 0.07821005443483829,
+      "macro_recall_on_positive_days": 0.15392353010268675,
+      "daily_capture_mismatches": 0
+    },
+    {
+      "k": 50,
+      "days": 365,
+      "positive_days": 335,
+      "zero_positive_days": 30,
+      "alerts": 18250,
+      "replay_captured": 1619,
+      "reference_captured": 1619,
+      "micro_recall": 0.12960294588536664,
+      "reference_micro_recall": 0.12960294588536664,
+      "macro_recall_on_positive_days": 0.2087508004098007,
+      "daily_capture_mismatches": 0
+    },
+    {
+      "k": 100,
+      "days": 365,
+      "positive_days": 335,
+      "zero_positive_days": 30,
+      "alerts": 36500,
+      "replay_captured": 2629,
+      "reference_captured": 2629,
+      "micro_recall": 0.21045469100224143,
+      "reference_micro_recall": 0.21045469100224143,
+      "macro_recall_on_positive_days": 0.281776973070866,
+      "daily_capture_mismatches": 0
+    },
+    {
+      "k": 235,
+      "days": 365,
+      "positive_days": 335,
+      "zero_positive_days": 30,
+      "alerts": 85775,
+      "replay_captured": 4591,
+      "reference_captured": 4591,
+      "micro_recall": 0.3675152097342299,
+      "reference_micro_recall": 0.3675152097342299,
+      "macro_recall_on_positive_days": 0.42367655009917676,
+      "daily_capture_mismatches": 0
+    }
+  ],
+  "tie_break": "score descending, grid_id ascending",
+  "seconds": 15.132773756049573,
+  "evaluation_scope": "2025 frozen historical development benchmark; not independent generalization"
+}

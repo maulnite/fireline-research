@@ -1,0 +1,8 @@
+{
+  "rows": 1712215,
+  "batch_rows": 65536,
+  "seconds": 41.800138166639954,
+  "output_path": ".local/r0b/outputs/full_2025_predictions.parquet",
+  "output_sha256": "66d9f4f9d797531fb225b4ddbaaf83160a93eda14899b242991a475ad6f896c7",
+  "arithmetic": "Original learner probabilities cast to float32 before legacy blend, then original temporal design() and stored logistic predict_proba; no fitting"
+}

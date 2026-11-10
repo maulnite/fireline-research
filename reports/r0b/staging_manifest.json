@@ -1,0 +1,196 @@
+{
+  "experiment_id": "R0-B-20261110-01",
+  "stage_root": ".local/r0b/staged",
+  "independent_copies": true,
+  "files": [
+    {
+      "path": "models/fireline_optimized_v3_base.joblib",
+      "source_path": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/models/fireline_optimized_v3_base.joblib",
+      "provenance": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip!FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/models/fireline_optimized_v3_base.joblib",
+      "sha256": "c5ef2ba3cb8d3f04848d9263b1a94042b230ceaad502f654cfcdbdcf81ee6e1f",
+      "bytes": 2301610,
+      "role": "stored model",
+      "mode": "0444"
+    },
+    {
+      "path": "models/context_recalibrator_v4.joblib",
+      "source_path": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/models/context_recalibrator_v4.joblib",
+      "provenance": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip!FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/models/context_recalibrator_v4.joblib",
+      "sha256": "91053247eb8b860f73b0cd0c89d380b9a07500b51281ac0b6ab1ecf0a6caabd8",
+      "bytes": 1743,
+      "role": "stored model",
+      "mode": "0444"
+    },
+    {
+      "path": "scripts/analyze_new_vs_recurrent.py",
+      "source_path": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/scripts/analyze_new_vs_recurrent.py",
+      "provenance": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip!FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/scripts/analyze_new_vs_recurrent.py",
+      "sha256": "8c4a47cf76e342374feab3ba748e469b4aad5dc736f2476b19ff6974d386ec74",
+      "bytes": 10779,
+      "role": "original history helper; AST function only",
+      "mode": "0444"
+    },
+    {
+      "path": "scripts/posthoc_context_recalibration.py",
+      "source_path": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/scripts/posthoc_context_recalibration.py",
+      "provenance": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip!FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/scripts/posthoc_context_recalibration.py",
+      "sha256": "9861439edfd581c95a6afe1d7d0117c89078fd87ae718e7fd9435160295da4d4",
+      "bytes": 8518,
+      "role": "original design helper; AST function only",
+      "mode": "0444"
+    },
+    {
+      "path": "references/champion_2025.parquet",
+      "source_path": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/predictions/test_context_recalibrated_predictions.parquet",
+      "provenance": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip!FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/predictions/test_context_recalibrated_predictions.parquet",
+      "sha256": "e1af909e2c1a247d9375257bc7429e00aa7bcf706f57951fc79e31ee4ba90192",
+      "bytes": 17641881,
+      "role": "reference only, never model input",
+      "mode": "0444"
+    },
+    {
+      "path": "scripts/fireline_v4_inference.py",
+      "source_path": ".local/phase0/sources/FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/scripts/fireline_v4_inference.py",
+      "provenance": "FIRELINE_v4_Deployment_and_v7_Starter.zip!FIRELINE_v4_Deployment_and_v7_Starter/scripts/fireline_v4_inference.py",
+      "sha256": "ba1b044639f5497d0ff538acd2c417e4effaad3b9b67ec4af3b07f9b17da7601",
+      "bytes": 6094,
+      "role": "unmodified original inference class",
+      "mode": "0444"
+    },
+    {
+      "path": "fixture/inference_input_2025-08-01.parquet",
+      "source_path": ".local/phase0/sources/FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/data/inference_input_2025-08-01.parquet",
+      "provenance": "FIRELINE_v4_Deployment_and_v7_Starter.zip!FIRELINE_v4_Deployment_and_v7_Starter/data/inference_input_2025-08-01.parquet",
+      "sha256": "d51b30c13bed221d1898e8a591a91d1bb73a2618b59bca5b04eff0dc761d6ecc",
+      "bytes": 872284,
+      "role": "archived fixture",
+      "mode": "0444"
+    },
+    {
+      "path": "fixture/expected_output_2025-08-01.parquet",
+      "source_path": ".local/phase0/sources/FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/data/expected_output_2025-08-01.parquet",
+      "provenance": "FIRELINE_v4_Deployment_and_v7_Starter.zip!FIRELINE_v4_Deployment_and_v7_Starter/data/expected_output_2025-08-01.parquet",
+      "sha256": "ea60e1dedab2becc61ba2359585d2bae4aff0621971c181c50a1e282b9cec9dd",
+      "bytes": 42530,
+      "role": "archived fixture",
+      "mode": "0444"
+    },
+    {
+      "path": "fixture/reproduced_output_2025-08-01.parquet",
+      "source_path": ".local/phase0/sources/FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/data/reproduced_output_2025-08-01.parquet",
+      "provenance": "FIRELINE_v4_Deployment_and_v7_Starter.zip!FIRELINE_v4_Deployment_and_v7_Starter/data/reproduced_output_2025-08-01.parquet",
+      "sha256": "ecde674e14a1f0bd1f2d2cc063a53e6234a913abd9c548f0d3a875a86744343d",
+      "bytes": 71717,
+      "role": "archived fixture",
+      "mode": "0444"
+    },
+    {
+      "path": "metadata/feature_manifest.json",
+      "source_path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/feature_manifest.json",
+      "provenance": "FIRELINE_Full_Domain_4691_Optimized_v3.zip!FIRELINE_Full_Domain_4691_Optimized_v3/reports/feature_manifest.json",
+      "sha256": "f01dc9c5dfcd455b5cef6353673a335a2e239aa2b189712019cf380deab7e3e7",
+      "bytes": 3703,
+      "role": "base ordered feature contract",
+      "mode": "0444"
+    },
+    {
+      "path": "metadata/temporal_metadata.json",
+      "source_path": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/posthoc_context_recalibration_metadata.json",
+      "provenance": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip!FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/posthoc_context_recalibration_metadata.json",
+      "sha256": "c7cd67f6d9c71bccec418ae7a3b796cc94260eee99b4fcc8a1171aa9906f0abe",
+      "bytes": 1039,
+      "role": "temporal ordered feature contract",
+      "mode": "0444"
+    },
+    {
+      "path": "metadata/archived_metrics.csv",
+      "source_path": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/posthoc_context_recalibration_test.csv",
+      "provenance": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip!FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/posthoc_context_recalibration_test.csv",
+      "sha256": "b863269017776a27df776523a3473b6aa5db956cc6030f43a493b1e2ffd4883c",
+      "bytes": 588,
+      "role": "archived metrics reference only",
+      "mode": "0444"
+    },
+    {
+      "path": "history/validation_predictions.parquet",
+      "source_path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/data/processed/predictions/validation_predictions.parquet",
+      "provenance": "FIRELINE_Full_Domain_4691_Optimized_v3.zip!FIRELINE_Full_Domain_4691_Optimized_v3/data/processed/predictions/validation_predictions.parquet",
+      "sha256": "6548ac364a2169e18714955af2942990da8c45f861cbc9dc6a25b59b5da097d6",
+      "bytes": 9489041,
+      "role": "history reads keys/labels only; test also raw-score reference, not input scores",
+      "mode": "0444"
+    },
+    {
+      "path": "history/test_predictions.parquet",
+      "source_path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/data/processed/predictions/test_predictions.parquet",
+      "provenance": "FIRELINE_Full_Domain_4691_Optimized_v3.zip!FIRELINE_Full_Domain_4691_Optimized_v3/data/processed/predictions/test_predictions.parquet",
+      "sha256": "ed130de1871eca9d9aa617d15197306e8f1e74b305c8c128def0d12a4cba5991",
+      "bytes": 9491646,
+      "role": "history reads keys/labels only; test also raw-score reference, not input scores",
+      "mode": "0444"
+    },
+    {
+      "path": "history/target_2023.parquet",
+      "source_path": ".local/phase0/sources/FIRELINE_Explainable_Modeling_250Grids_v1/data/processed/fireline_target_v1/grid_day_target/split=train/target_year=2023/part-000.parquet",
+      "provenance": "FIRELINE_Explainable_Modeling_250Grids_v1.zip!data/processed/fireline_target_v1/grid_day_target/split=train/target_year=2023/part-000.parquet",
+      "sha256": "de43f446e8c96a6c9956a1cffffe48efa32a341ffa5f88df4fcb30c7a52eb1b0",
+      "bytes": 4838302,
+      "role": "historical target labels, no model fitting",
+      "mode": "0444"
+    },
+    {
+      "path": "grid/kalimantan_grid_0p1deg.csv",
+      "source_path": ".local/phase0/raw_selected/kalimantan_grid_0p1deg.csv",
+      "provenance": "Phase 0 selected canonical master grid",
+      "sha256": "5e2b159bfcfd13ef9366cec1bc0add3238af42d5014f117c289fd4ba4dd4f747",
+      "bytes": 470464,
+      "role": "canonical spatial coordinates",
+      "mode": "0444"
+    },
+    {
+      "path": "model_ready/2025/modeling_2025_kalimantan_barat_81features.parquet",
+      "source_path": ".local/phase0/model_partitions/2025/modeling_2025_kalimantan_barat_81features.parquet",
+      "provenance": "2025/modeling_2025_kalimantan_barat_81features.parquet",
+      "sha256": "0a4cee9b1d0eba7381a0fa5a87c36d8d9771d941d082c5d795991d6aaf317280",
+      "bytes": 80405365,
+      "role": "canonical 2025 model-ready input; copied unchanged",
+      "mode": "0444"
+    },
+    {
+      "path": "model_ready/2025/modeling_2025_kalimantan_selatan_81features.parquet",
+      "source_path": ".local/phase0/model_partitions/2025/modeling_2025_kalimantan_selatan_81features.parquet",
+      "provenance": "2025/modeling_2025_kalimantan_selatan_81features.parquet",
+      "sha256": "98b019d20196ebd508d43608da31808f14354d1156269b3f6fad0553be8e96f3",
+      "bytes": 19546428,
+      "role": "canonical 2025 model-ready input; copied unchanged",
+      "mode": "0444"
+    },
+    {
+      "path": "model_ready/2025/modeling_2025_kalimantan_tengah_81features.parquet",
+      "source_path": ".local/phase0/model_partitions/2025/modeling_2025_kalimantan_tengah_81features.parquet",
+      "provenance": "2025/modeling_2025_kalimantan_tengah_81features.parquet",
+      "sha256": "ea87df9916530769cff17519a3f3c99e59e22544c8dadbd9fcef4f3a048f3233",
+      "bytes": 80891657,
+      "role": "canonical 2025 model-ready input; copied unchanged",
+      "mode": "0444"
+    },
+    {
+      "path": "model_ready/2025/modeling_2025_kalimantan_timur_81features.parquet",
+      "source_path": ".local/phase0/model_partitions/2025/modeling_2025_kalimantan_timur_81features.parquet",
+      "provenance": "2025/modeling_2025_kalimantan_timur_81features.parquet",
+      "sha256": "863be91eb5bf63d09fe70e53cfcef426de916cb8625d63342a5ba22db2cc7be5",
+      "bytes": 65788187,
+      "role": "canonical 2025 model-ready input; copied unchanged",
+      "mode": "0444"
+    },
+    {
+      "path": "model_ready/2025/modeling_2025_kalimantan_utara_81features.parquet",
+      "source_path": ".local/phase0/model_partitions/2025/modeling_2025_kalimantan_utara_81features.parquet",
+      "provenance": "2025/modeling_2025_kalimantan_utara_81features.parquet",
+      "sha256": "56ac12e7a0fbf1fd4bbca731b77a8b30ae8494ea30dbfe7f39f1e50649bb607a",
+      "bytes": 39101728,
+      "role": "canonical 2025 model-ready input; copied unchanged",
+      "mode": "0444"
+    }
+  ]
+}
