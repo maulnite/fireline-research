@@ -17,3 +17,7 @@ Misi saat ini hanya GitHub initialization dan Phase 0. Semua eksperimen baru dan
 ## Evidence update — Phase 0
 
 [Audit summary](../reports/phase0/phase0_summary.md) memisahkan handoff claims dari verified artifact/data/score evidence. Prediksi tersimpan mendukung metrik temporal historis sampai selisih float32; bukan model-inference reproduction. Spatial context contract berbeda dari temporal champion. Tidak ada training atau optimasi.
+
+## Active authorization — R0-B
+
+Owner conditionally accepted Phase 0 as an artifact/data integrity audit and authorized historical stored-model prediction replay, fixture first, followed by full 2025 only on fixture pass. Loading stored weights, inference and evaluation are permitted; training, calibration refitting and optimization remain prohibited. This does not certify scientific generalization.
