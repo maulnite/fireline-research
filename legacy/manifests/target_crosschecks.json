@@ -1,0 +1,204 @@
+{
+  "firms": {
+    "path": ".local/phase0/sources/FIRELINE_Explainable_Modeling_250Grids_v1/data/processed/fireline_target_v1/firms_noaa20_kalimantan_2018_2025.parquet",
+    "sha256": "8f47aa8b4c287387b298635b433b5409892bdb7b030e9fbb6dadc800a4e9eb26",
+    "catalog_sha256_match": true,
+    "checks": {
+      "n_rows": 453126,
+      "date_min": "2018-04-01 00:00:00",
+      "date_max": "2025-12-30 00:00:00",
+      "flag_mismatch": 0,
+      "primary_detections": 419598
+    }
+  },
+  "targets": [
+    {
+      "n_rows": 1712215,
+      "duplicate_keys": 0,
+      "misalignment": 0,
+      "ineligible_nonnull_label": 0,
+      "eligible_null_label": 0,
+      "positives": 7833,
+      "mask_status_mismatch": 0,
+      "year": 2021,
+      "sha256": "993810e2a6be97c03a6a345a3dad279cbfff76059009b570baf2226d3d5efda1",
+      "catalog_sha256_match": true,
+      "observation_status": [
+        {
+          "observation_status_target_day": "available",
+          "n_rows": 1712215,
+          "dates": 365
+        }
+      ],
+      "unavailable_dates": [],
+      "model_join": {
+        "joined_rows": 1712215,
+        "mask_mismatch": 0,
+        "eligible_label_mismatch": 0,
+        "placeholder_mismatch": 0
+      },
+      "firms_join": {
+        "n_rows": 1712215,
+        "mismatch": 0,
+        "positive_on_unavailable": 0
+      }
+    },
+    {
+      "n_rows": 1712215,
+      "duplicate_keys": 0,
+      "misalignment": 0,
+      "ineligible_nonnull_label": 0,
+      "eligible_null_label": 0,
+      "positives": 7498,
+      "mask_status_mismatch": 0,
+      "year": 2022,
+      "sha256": "becdd64e028157fb822719e2aaa8c38853c5637e9f9061f20672b4bab6ced1af",
+      "catalog_sha256_match": true,
+      "observation_status": [
+        {
+          "observation_status_target_day": "available",
+          "n_rows": 1712215,
+          "dates": 365
+        }
+      ],
+      "unavailable_dates": [],
+      "model_join": {
+        "joined_rows": 1712215,
+        "mask_mismatch": 0,
+        "eligible_label_mismatch": 0,
+        "placeholder_mismatch": 0
+      },
+      "firms_join": {
+        "n_rows": 1712215,
+        "mismatch": 0,
+        "positive_on_unavailable": 0
+      }
+    },
+    {
+      "n_rows": 1712215,
+      "duplicate_keys": 0,
+      "misalignment": 0,
+      "ineligible_nonnull_label": 0,
+      "eligible_null_label": 0,
+      "positives": 28717,
+      "mask_status_mismatch": 0,
+      "year": 2023,
+      "sha256": "de43f446e8c96a6c9956a1cffffe48efa32a341ffa5f88df4fcb30c7a52eb1b0",
+      "catalog_sha256_match": true,
+      "observation_status": [
+        {
+          "observation_status_target_day": "available",
+          "n_rows": 1688760,
+          "dates": 360
+        },
+        {
+          "observation_status_target_day": "unavailable",
+          "n_rows": 23455,
+          "dates": 5
+        }
+      ],
+      "unavailable_dates": [
+        {
+          "target_date": "2023-07-19 00:00:00"
+        },
+        {
+          "target_date": "2023-07-20 00:00:00"
+        },
+        {
+          "target_date": "2023-07-21 00:00:00"
+        },
+        {
+          "target_date": "2023-07-22 00:00:00"
+        },
+        {
+          "target_date": "2023-09-30 00:00:00"
+        }
+      ],
+      "model_join": {
+        "joined_rows": 1712215,
+        "mask_mismatch": 0,
+        "eligible_label_mismatch": 0,
+        "placeholder_mismatch": 0
+      },
+      "firms_join": {
+        "n_rows": 1712215,
+        "mismatch": 0,
+        "positive_on_unavailable": 0
+      }
+    },
+    {
+      "n_rows": 1716906,
+      "duplicate_keys": 0,
+      "misalignment": 0,
+      "ineligible_nonnull_label": 0,
+      "eligible_null_label": 0,
+      "positives": 15393,
+      "mask_status_mismatch": 0,
+      "year": 2024,
+      "sha256": "a9b72a82975a911437a86a7fd9190011361e1342bac10781b8ae14077f441113",
+      "catalog_sha256_match": true,
+      "observation_status": [
+        {
+          "observation_status_target_day": "available",
+          "n_rows": 1707524,
+          "dates": 364
+        },
+        {
+          "observation_status_target_day": "unavailable",
+          "n_rows": 9382,
+          "dates": 2
+        }
+      ],
+      "unavailable_dates": [
+        {
+          "target_date": "2024-02-04 00:00:00"
+        },
+        {
+          "target_date": "2024-02-05 00:00:00"
+        }
+      ],
+      "model_join": {
+        "joined_rows": 1716906,
+        "mask_mismatch": 0,
+        "eligible_label_mismatch": 0,
+        "placeholder_mismatch": 0
+      },
+      "firms_join": {
+        "n_rows": 1716906,
+        "mismatch": 0,
+        "positive_on_unavailable": 0
+      }
+    },
+    {
+      "n_rows": 1712215,
+      "duplicate_keys": 0,
+      "misalignment": 0,
+      "ineligible_nonnull_label": 0,
+      "eligible_null_label": 0,
+      "positives": 12492,
+      "mask_status_mismatch": 0,
+      "year": 2025,
+      "sha256": "4ea3fc5dfa91f3b03aad89683788135ceb799b17a5695ca3df701aae96e74f2f",
+      "catalog_sha256_match": true,
+      "observation_status": [
+        {
+          "observation_status_target_day": "available",
+          "n_rows": 1712215,
+          "dates": 365
+        }
+      ],
+      "unavailable_dates": [],
+      "model_join": {
+        "joined_rows": 1712215,
+        "mask_mismatch": 0,
+        "eligible_label_mismatch": 0,
+        "placeholder_mismatch": 0
+      },
+      "firms_join": {
+        "n_rows": 1712215,
+        "mismatch": 0,
+        "positive_on_unavailable": 0
+      }
+    }
+  ]
+}

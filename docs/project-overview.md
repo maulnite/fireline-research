@@ -13,3 +13,7 @@ Tugas supervised Orie: 4.691 grid Kalimantan resolusi 0,1°, satu baris grid × 
 Pelatihan full-domain historis umumnya 2021–2023, selection 2024, benchmark 2025. Catatan lama 110/370 grid dan usulan 2018–2023 tetap dibedakan dari full-domain 4.691. Tableau grid summary terpisah dari daily modeling table; handoff menyebut 59 kolom versus 58 pada laporan lama.
 
 Misi saat ini hanya GitHub initialization dan Phase 0. Semua eksperimen baru dan reproduction execution menunggu review owner/advisor.
+
+## Evidence update — Phase 0
+
+[Audit summary](../reports/phase0/phase0_summary.md) memisahkan handoff claims dari verified artifact/data/score evidence. Prediksi tersimpan mendukung metrik temporal historis sampai selisih float32; bukan model-inference reproduction. Spatial context contract berbeda dari temporal champion. Tidak ada training atau optimasi.

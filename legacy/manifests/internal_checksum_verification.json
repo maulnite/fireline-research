@@ -1,0 +1,1007 @@
+[
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "README.md",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "baseline_predictions/test_predictions.parquet",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "baseline_predictions/validation_predictions.parquet",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "data/DATA_MANIFEST.md",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "data/qa/modeling_annual_qa.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "data/qa/weather_annual_qa.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "data/reference/fireline_static_hazard_features.parquet",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "notebooks/FIRELINE_Target_Specific_v5_executed.ipynb",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "notebooks/FIRELINE_Target_Specific_v5_source.ipynb",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "reports/feature_manifest.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "reports/modeling_annual_qa.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "reports/promotion_decision.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "reports/weather_annual_qa.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "reports_challenger/feature_manifest.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "reports_challenger/feature_qa.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "scripts/build_challenger_features.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "scripts/build_delivery.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "scripts/build_v5_long_horizon_and_targets.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "scripts/evaluate_individual_subtype_models.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "scripts/execute_notebook_inprocess.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "scripts/finalize_delivery.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "scripts/prepare_full_domain.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "scripts/train_v5_target_specific.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "training_outputs/models/fireline_target_specific_v5.joblib",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "training_outputs/predictions/test_predictions_v5.parquet",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "training_outputs/reports/feature_importance_global_v5.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "training_outputs/reports/feature_importance_target_new_ignition_7d.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "training_outputs/reports/feature_importance_target_recurrent_nearby_7d.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "training_outputs/reports/feature_importance_target_recurrent_same_7d.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "training_outputs/reports/fit_runtime.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "training_outputs/reports/individual_subtype_model_metrics.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "training_outputs/reports/run_metadata.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "training_outputs/reports/test_alert_budget.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "training_outputs/reports/test_candidate_comparison.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "training_outputs/reports/test_metrics_by_province.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "training_outputs/reports/test_metrics_by_subtype.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "training_outputs/reports/validation_candidate_comparison.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "v5_reports/feature_manifest.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Target_Specific_LongHorizon_v5/FIRELINE_Target_Specific_LongHorizon_v5/CHECKSUMS.sha256",
+    "member": "v5_reports/feature_qa.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "README.md",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "data/processed/model_input_2025_schema_sample.parquet",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "data/processed/predictions/test_predictions.parquet",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "data/processed/predictions/validation_predictions.parquet",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "data/raw/README.md",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "explainability/permutation_importance.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "explainability/shap_global_importance.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "models/fireline_optimized_challenger.joblib",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "models/released_baseline_model.joblib",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "models/xgb_tuned_challenger.ubj",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "notebooks/09_FIRELINE_Full_Domain_Optimization.executed.ipynb",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "notebooks/09_FIRELINE_Full_Domain_Optimization.ipynb",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "reports/ablation_test.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "reports/baseline_reproduction_qa.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "reports/best_params.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "reports/champion_challenger_comparison.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "reports/feature_manifest.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "reports/feature_qa.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "reports/optuna_trials.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "reports/promotion_decision.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "reports/qa_report.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "reports/run_metadata.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "reports/spatial_holdout_comparison.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "reports/test_alert_budget.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "reports/test_metrics.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "reports/test_metrics_by_province.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "reports/validation_candidate_comparison.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "requirements_optimized.txt",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "scripts/build_challenger_features.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "scripts/create_optimization_notebook.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "scripts/execute_notebook_inprocess.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "scripts/finalize_optimization_release.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "scripts/prepare_full_domain.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/SHA256SUMS.txt",
+    "member": "scripts/train_optimized_challenger.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/SHA256SUMS.txt",
+    "member": "INFERENCE_CONTRACT.md",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/SHA256SUMS.txt",
+    "member": "README.md",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/SHA256SUMS.txt",
+    "member": "contracts/inference_input.schema.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/SHA256SUMS.txt",
+    "member": "contracts/inference_output.schema.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/SHA256SUMS.txt",
+    "member": "data/expected_output_2025-08-01.parquet",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/SHA256SUMS.txt",
+    "member": "data/inference_input_2025-08-01.parquet",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/SHA256SUMS.txt",
+    "member": "data/portable_output_2025-08-01.parquet",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/SHA256SUMS.txt",
+    "member": "data/reproduced_output_2025-08-01.parquet",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/SHA256SUMS.txt",
+    "member": "models/context_recalibrator_v4.joblib",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/SHA256SUMS.txt",
+    "member": "models/fireline_optimized_v3_base.joblib",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/SHA256SUMS.txt",
+    "member": "models/portable/lightgbm_challenger.txt",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/SHA256SUMS.txt",
+    "member": "models/portable/model_metadata.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/SHA256SUMS.txt",
+    "member": "models/portable/xgb_tuned_challenger.ubj",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/SHA256SUMS.txt",
+    "member": "reports/inference_reproduction_qa.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/SHA256SUMS.txt",
+    "member": "reports/portable_inference_reproduction_qa.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/SHA256SUMS.txt",
+    "member": "reports/release_qa.json",
+    "status": "mismatch"
+  },
+  {
+    "manifest": "FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/SHA256SUMS.txt",
+    "member": "requirements.txt",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/SHA256SUMS.txt",
+    "member": "scripts/fireline_v4_inference.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/SHA256SUMS.txt",
+    "member": "scripts/fireline_v4_inference_portable.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/SHA256SUMS.txt",
+    "member": "tests/test_inference_contract.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/SHA256SUMS.txt",
+    "member": "v7/V7_EXTERNAL_FEATURE_PLAN.md",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/SHA256SUMS.txt",
+    "member": "v7/gee_extract_v7_features.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./README.md",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./data/context/target_2023.parquet",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./data/raw/master_grid/kalimantan_grid_0p1deg.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./data/source_predictions/test_predictions.parquet",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./data/source_predictions/validation_predictions.parquet",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./models/context_recalibrator_v4.joblib",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./notebooks/10_FIRELINE_New_vs_Recurrent_Error_Analysis.executed.ipynb",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./notebooks/10_FIRELINE_New_vs_Recurrent_Error_Analysis.ipynb",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./predictions/test_context_recalibrated_predictions.parquet",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./reports/EXPERIMENT_CONCLUSION.md",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./reports/RELEASE_QA.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./reports/metrics_by_2024_grid_activity.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./reports/metrics_by_month.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./reports/metrics_by_province.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./reports/new_vs_recurrent_sensitivity.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./reports/overall_metrics.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./reports/positive_and_alert_error_audit.parquet",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./reports/posthoc_context_recalibration_metadata.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./reports/posthoc_context_recalibration_test.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./reports/qa_report.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./reports/subtype_one_vs_all_ranking.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./reports/threshold_errors_by_history_context.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./reports/v3_v4_recall_by_subtype.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./requirements.txt",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./scripts/analyze_new_vs_recurrent.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./scripts/create_experiment_notebook.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4/FIRELINE_Error_Analysis_v4/SHA256SUMS.txt",
+    "member": "./scripts/posthoc_context_recalibration.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "README.md",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "data/DATA_MANIFEST.md",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "experiments/v6/evaluate_v4_spatial_holdout.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "experiments/v6/fold_metrics.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "experiments/v6/oof_candidate_summary.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "experiments/v6/prepare_v6_meta_features.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "experiments/v6/promotion_decision.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "experiments/v6/run_metadata.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "experiments/v6/test_comparison.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "experiments/v6/train_v6_temporal_stacker.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "experiments/v6/v6_metrics_by_province.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "experiments/v6/v6_metrics_by_subtype.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "models/context_recalibrator_v4.joblib",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "models/fireline_optimized_v3_base.joblib",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "models/spatial_validation_models.joblib",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "notebooks/FIRELINE_v4_Spatial_Verification.executed.ipynb",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "notebooks/FIRELINE_v4_Spatial_Verification.ipynb",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "predictions/test_context_recalibrated_predictions.parquet",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "reports/EXPERIMENT_CONCLUSION.md",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "reports/FINAL_PROMOTION_DECISION.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "reports/RELEASE_QA.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "reports/metrics_by_2024_grid_activity.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "reports/metrics_by_month.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "reports/metrics_by_province.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "reports/new_vs_recurrent_sensitivity.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "reports/overall_metrics.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "reports/positive_and_alert_error_audit.parquet",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "reports/posthoc_context_recalibration_metadata.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "reports/posthoc_context_recalibration_test.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "reports/qa_report.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "reports/spatial_holdout_comparison.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "reports/spatial_holdout_metadata.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "reports/spatial_v4_by_province.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "reports/subtype_one_vs_all_ranking.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "reports/threshold_errors_by_history_context.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "reports/v3_v4_recall_by_subtype.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "scripts/analyze_new_vs_recurrent.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/SHA256SUMS.txt",
+    "member": "scripts/posthoc_context_recalibration.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "PRESENTATION_SUMMARY.md",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "README.md",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "data/processed/safe_external_features_by_grid.parquet",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "data/processed/test_v7_predictions.parquet",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "data/raw_external_audit/fireline_v7_forest_2021.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "data/raw_external_audit/fireline_v7_forest_2022.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "data/raw_external_audit/fireline_v7_forest_2023.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "data/raw_external_audit/fireline_v7_forest_2024.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "data/raw_external_audit/fireline_v7_forest_2025.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "data/raw_external_audit/fireline_v7_static_human.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "data/raw_master_grid/kalimantan_grid_0p1deg.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "metadata/champion_reference.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "metadata/release_qa.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "models/fireline_safe_external_v7.joblib",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "models/spatial_v7_models.joblib",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "notebooks/FIRELINE_Safe_External_v7_Executed.ipynb",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "notebooks/FIRELINE_Safe_External_v7_Source.ipynb",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "reports/base_feature_manifest.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "reports/base_modeling_annual_qa.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "reports/base_weather_annual_qa.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "reports/external_join_qa.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "reports/external_source_qa.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "reports/feature_engineering_feature_manifest.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "reports/feature_engineering_feature_qa.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "reports/promotion_decision.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "reports/spatial_holdout_comparison.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "reports/spatial_v7_by_province.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "reports/temporal_test_comparison.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "reports/v7_explainability_qa.json",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "reports/v7_external_feature_importance.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "reports/v7_feature_importance.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "reports/v7_metrics_by_province.csv",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "requirements.txt",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "scripts/attach_safe_external_features.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "scripts/build_challenger_features.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "scripts/build_release.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "scripts/build_result_notebook.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "scripts/explain_v7.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "scripts/prepare_full_domain.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "scripts/repair_temporal_comparison.py",
+    "status": "match"
+  },
+  {
+    "manifest": "FIRELINE_Safe_External_v7_Experiment/FIRELINE_Safe_External_v7_Experiment/SHA256SUMS.txt",
+    "member": "scripts/train_v7_safe_external.py",
+    "status": "match"
+  }
+]

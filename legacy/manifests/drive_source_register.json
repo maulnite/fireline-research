@@ -1,5 +1,117 @@
 [
   {
+    "id": "1_NEQr0XcGTqnGtPrnwdk6JyFiri8aTQV",
+    "name": "FIRELINE_Safe_External_v7_Experiment.zip",
+    "url": "https://drive.google.com/file/d/1_NEQr0XcGTqnGtPrnwdk6JyFiri8aTQV/view?usp=drivesdk",
+    "size_bytes": "23133047",
+    "mime_type": "application/zip",
+    "scope": "drive_legacy"
+  },
+  {
+    "id": "1V-lrKajtoCpuSqPjO0L3hIN3xsm_MwPs",
+    "name": "FIRELINE_v4_Deployment_and_v7_Starter.zip",
+    "url": "https://drive.google.com/file/d/1V-lrKajtoCpuSqPjO0L3hIN3xsm_MwPs/view?usp=drivesdk",
+    "size_bytes": "5036978",
+    "mime_type": "application/zip",
+    "scope": "drive_legacy"
+  },
+  {
+    "id": "19LeqK1qkyDinNfpsxxJ9xL7vLlHUK_tB",
+    "name": "FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion.zip",
+    "url": "https://drive.google.com/file/d/19LeqK1qkyDinNfpsxxJ9xL7vLlHUK_tB/view?usp=drivesdk",
+    "size_bytes": "22078100",
+    "mime_type": "application/zip",
+    "scope": "drive_legacy"
+  },
+  {
+    "id": "1lguWUxP-1blS7sREf5aV902oKUIVB1Eo",
+    "name": "FIRELINE_Target_Specific_LongHorizon_v5.zip",
+    "url": "https://drive.google.com/file/d/1lguWUxP-1blS7sREf5aV902oKUIVB1Eo/view?usp=drivesdk",
+    "size_bytes": "46923585",
+    "mime_type": "application/zip",
+    "scope": "drive_legacy"
+  },
+  {
+    "id": "1Y4OmUO7zE1JeKX2Vbu6ep-PXtalVhP82",
+    "name": "FIRELINE_Error_Analysis_New_vs_Recurrent_v4.zip",
+    "url": "https://drive.google.com/file/d/1Y4OmUO7zE1JeKX2Vbu6ep-PXtalVhP82/view?usp=drivesdk",
+    "size_bytes": "41397265",
+    "mime_type": "application/zip",
+    "scope": "drive_legacy"
+  },
+  {
+    "id": "16Cj6OsgI0zL_Oubw7Njt0lcgBCcI3_CP",
+    "name": "FIRELINE_Full_Domain_4691_Optimized_v3.zip",
+    "url": "https://drive.google.com/file/d/16Cj6OsgI0zL_Oubw7Njt0lcgBCcI3_CP/view?usp=drivesdk",
+    "size_bytes": "26160018",
+    "mime_type": "application/zip",
+    "scope": "drive_legacy"
+  },
+  {
+    "id": "1or7ok3IpYmK3tvnzngludfjmZwhoI1lt",
+    "name": "FIRELINE_Full_Domain_4691_Model_v1.zip",
+    "url": "https://drive.google.com/file/d/1or7ok3IpYmK3tvnzngludfjmZwhoI1lt/view?usp=drivesdk",
+    "size_bytes": "15309758",
+    "mime_type": "application/zip",
+    "scope": "drive_legacy"
+  },
+  {
+    "id": "1oossUxKAVM9nObGujWv8QwVAJXYLFOny",
+    "name": "FIRELINE_Explainable_Modeling_460Grids_v1.zip",
+    "url": "https://drive.google.com/file/d/1oossUxKAVM9nObGujWv8QwVAJXYLFOny/view?usp=drivesdk",
+    "size_bytes": "63942737",
+    "mime_type": "application/zip",
+    "scope": "drive_legacy"
+  },
+  {
+    "id": "1U1_LecyC_1W6439CEfGAOIfyL-7n6ZBJ",
+    "name": "FIRELINE_Explainable_Modeling_370Grids_v1.zip",
+    "url": "https://drive.google.com/file/d/1U1_LecyC_1W6439CEfGAOIfyL-7n6ZBJ/view?usp=drivesdk",
+    "size_bytes": "56988313",
+    "mime_type": "application/zip",
+    "scope": "drive_legacy"
+  },
+  {
+    "id": "1u7ZbHXpMbVB_5c42ZyFVuKgBxEL6h-ss",
+    "name": "FIRELINE_Explainable_Modeling_250Grids_v1.zip",
+    "url": "https://drive.google.com/file/d/1u7ZbHXpMbVB_5c42ZyFVuKgBxEL6h-ss/view?usp=drivesdk",
+    "size_bytes": "49958268",
+    "mime_type": "application/zip",
+    "scope": "drive_legacy"
+  },
+  {
+    "id": "13Kq_e8fiTOS6PvGLtovIS61AS1B4VI7-",
+    "name": "README_FIRELINE_COMPLETE_JOURNEY.md",
+    "url": "https://drive.google.com/file/d/13Kq_e8fiTOS6PvGLtovIS61AS1B4VI7-/view?usp=drivesdk",
+    "size_bytes": "2502",
+    "mime_type": "text/markdown",
+    "scope": "drive_primary"
+  },
+  {
+    "id": "1ZFWJuoBiTc-I06EGCGjZpKGOoZxRD32B",
+    "name": "03_Raw_Datasets",
+    "url": "https://drive.google.com/drive/folders/1ZFWJuoBiTc-I06EGCGjZpKGOoZxRD32B",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "drive_primary"
+  },
+  {
+    "id": "1W30AJZEn_1Cf5K5w0cjPyh_sQHdjtxfW",
+    "name": "02_Processed_Datasets",
+    "url": "https://drive.google.com/drive/folders/1W30AJZEn_1Cf5K5w0cjPyh_sQHdjtxfW",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "drive_primary"
+  },
+  {
+    "id": "1kmmoNBVFx_U1UeOuI04F-Uzk1KsdkliT",
+    "name": "01_Experiments_AS_IS_CORRECTED",
+    "url": "https://drive.google.com/drive/folders/1kmmoNBVFx_U1UeOuI04F-Uzk1KsdkliT",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "drive_primary"
+  },
+  {
     "id": "1dZGSX8x3HXJt_n_ZS7H96K53FVjRwslO",
     "name": "DATASET_CATALOG.csv",
     "url": "https://drive.google.com/file/d/1dZGSX8x3HXJt_n_ZS7H96K53FVjRwslO/view",
@@ -574,6 +686,42 @@
     "scope": "listing_weather_zip"
   },
   {
+    "id": "14StJAWbVXqr-TwlzAETMMy0NwEGfxDOE6YePfOsG8bY",
+    "name": "FIRELINE-SIGAP Dokumen Konsep Strategis",
+    "url": "https://docs.google.com/document/d/14StJAWbVXqr-TwlzAETMMy0NwEGfxDOE6YePfOsG8bY/edit?usp=drivesdk",
+    "scope": "meta_concept"
+  },
+  {
+    "id": "1DmjnDQjnJn_oLlL5uX6Gi_3_TdmC99tjA-0hcaNJWRQ",
+    "name": "Docs Analisis Orie",
+    "url": "https://docs.google.com/document/d/1DmjnDQjnJn_oLlL5uX6Gi_3_TdmC99tjA-0hcaNJWRQ/edit?usp=drivesdk",
+    "scope": "meta_old_orie"
+  },
+  {
+    "id": "1rtr8hCibXqV-QY-MjWIgf1rcEMVC4Osm",
+    "name": "Recap Dokumen Epsilon",
+    "url": "https://drive.google.com/drive/folders/1rtr8hCibXqV-QY-MjWIgf1rcEMVC4Osm",
+    "scope": "meta_pm"
+  },
+  {
+    "id": "1E2TieN8u6VpAHkuYkkn9iweRQ9MERu4KcwyHhzyxYkA",
+    "name": "pembagian",
+    "url": "https://docs.google.com/document/d/1E2TieN8u6VpAHkuYkkn9iweRQ9MERu4KcwyHhzyxYkA/edit?usp=drivesdk",
+    "scope": "meta_responsibilities"
+  },
+  {
+    "id": "1Iprc4mySv9Iir4sjewRTmCfs4CIjDfq3",
+    "name": "COMPFEST-DSA",
+    "url": "https://drive.google.com/drive/folders/1Iprc4mySv9Iir4sjewRTmCfs4CIjDfq3",
+    "scope": "meta_team"
+  },
+  {
+    "id": "1qBsLCI3IZmpXBWGtljs1T_8CJjdlmZfj",
+    "name": "Integrasi Hasil Tim DSA.pdf",
+    "url": "https://drive.google.com/file/d/1qBsLCI3IZmpXBWGtljs1T_8CJjdlmZfj/view?usp=drivesdk",
+    "scope": "meta_team_integration"
+  },
+  {
     "id": "1AvRKJ9Ti41tIOd2W6pcmGoPwQTGYVhyH",
     "name": "modeling_2021_kalimantan_barat_81features.parquet",
     "url": "https://drive.google.com/file/d/1AvRKJ9Ti41tIOd2W6pcmGoPwQTGYVhyH/view?usp=drivesdk",
@@ -772,5 +920,61 @@
     "size_bytes": "39101728",
     "mime_type": "application/vnd.apache.parquet",
     "scope": "partitions_2025"
+  },
+  {
+    "id": "1ule-XbSin5XgL-IhYKXX8U-Mdf2BNpnI",
+    "name": "grid_day_target",
+    "url": "https://drive.google.com/drive/folders/1ule-XbSin5XgL-IhYKXX8U-Mdf2BNpnI",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "listing_legacy_target_folder"
+  },
+  {
+    "id": "1SRxhOOYF9-3Wgfk-71LuGf8gxrhJPkIu",
+    "name": "firms_noaa20_kalimantan_2018_2025.parquet",
+    "url": "https://drive.google.com/file/d/1SRxhOOYF9-3Wgfk-71LuGf8gxrhJPkIu/view?usp=drivesdk",
+    "size_bytes": "10129734",
+    "mime_type": "application/octet-stream",
+    "scope": "listing_legacy_target_folder"
+  },
+  {
+    "id": "18pZGdg-3JiT3rTYvWrC_Ip2mfPCWN554",
+    "name": "kalimantan_grid_0p1deg.csv",
+    "url": "https://drive.google.com/file/d/18pZGdg-3JiT3rTYvWrC_Ip2mfPCWN554/view?usp=drivesdk",
+    "size_bytes": "470464",
+    "mime_type": "text/csv",
+    "scope": "listing_legacy_target_folder"
+  },
+  {
+    "id": "1NNlYVCOvwYup8VGyn-Xa0H2DPYMXeZUM",
+    "name": "fireline_static_hazard_features.parquet",
+    "url": "https://drive.google.com/file/d/1NNlYVCOvwYup8VGyn-Xa0H2DPYMXeZUM/view?usp=drivesdk",
+    "size_bytes": "134092",
+    "mime_type": "application/octet-stream",
+    "scope": "listing_legacy_static_folder"
+  },
+  {
+    "id": "1IAjrZIFvOFG0IRpmnGQ_pJsIX5mmU9N-",
+    "name": "fireline_static_features_v1",
+    "url": "https://drive.google.com/drive/folders/1IAjrZIFvOFG0IRpmnGQ_pJsIX5mmU9N-",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "listing_older_project_parent"
+  },
+  {
+    "id": "1g4rPPM4D-j4VPxVgM3vohwI7rOJSPGQX",
+    "name": "fireline_modeling_latest_grids_explainable_v1",
+    "url": "https://drive.google.com/drive/folders/1g4rPPM4D-j4VPxVgM3vohwI7rOJSPGQX",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "listing_older_project_parent"
+  },
+  {
+    "id": "1XBy6act4l-4Zy1bzluTyP_dFG7XP5CRZ",
+    "name": "fireline_target_v1",
+    "url": "https://drive.google.com/drive/folders/1XBy6act4l-4Zy1bzluTyP_dFG7XP5CRZ",
+    "size_bytes": null,
+    "mime_type": "application/vnd.google-apps.folder",
+    "scope": "listing_older_project_parent"
   }
 ]

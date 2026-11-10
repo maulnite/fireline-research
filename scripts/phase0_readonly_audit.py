@@ -11,6 +11,7 @@ import io
 import json
 from pathlib import Path
 import zipfile
+import re
 import duckdb
 import pyarrow as pa
 import pyarrow.parquet as pq
@@ -59,13 +60,26 @@ dump('archive_verification.json',archives)
 dump('archive_members.json',members)
 dump('embedded_parquet_checks.json',checks)
 
+# Verify archive-internal manifests without changing any archived member.
+internal=[]
+for manifest_file in (BASE/'sources').rglob('*'):
+ if manifest_file.name not in ['SHA256SUMS.txt','CHECKSUMS.sha256']: continue
+ for line in manifest_file.read_text().splitlines():
+  match=re.match(r'^([0-9a-f]{64})\s+\*?(.+)$',line)
+  if not match: continue
+  expected_hash,name=match.groups(); member=manifest_file.parent/name
+  status='match' if member.is_file() and sha(member)==expected_hash else 'missing' if not member.exists() else 'mismatch'
+  internal.append(dict(manifest=str(manifest_file.relative_to(BASE/'sources')),member=name,status=status))
+dump('internal_checksum_verification.json',internal)
+
+
 expected=list(csv.DictReader(io.StringIO(fetch_content('partition_manifest'))))
 con=duckdb.connect()
 con.execute("SET threads=2")
 con.execute("SET memory_limit='2GB'")
 con.execute("SET temp_directory='.local/phase0/duckdb_temp'")
 partitions=[]; schemas={}; grid_by_year={}; features=None
-manifest=BASE/'extracted/FIRELINE_Full_Domain_4691_Optimized_v3/reports/feature_manifest.json'
+manifest=BASE/'sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/feature_manifest.json'
 # The release manifest contains the actual 81-model-feature contract.
 features=json.loads(manifest.read_text())['features']
 for e in expected:
@@ -92,8 +106,9 @@ for e in expected:
  count(*) FILTER(WHERE feature_day_observation_available=0) feature_observation_unavailable,
  count(*) FILTER(WHERE month(feature_date)=12 AND day(feature_date)=31) dec31_feature_rows
  FROM panel'''))[0]
- metrics.update(file=e['file'],sha256=sha(p),bytes=p.stat().st_size,row_groups=pf.num_row_groups,
- checksum_match=sha(p)==e['sha256'],rows_match=metrics['rows']==int(e['rows']),grids_match=metrics['grids']==int(e['grids']),
+ observed_hash=sha(p)
+ metrics.update(file=e['file'],sha256=observed_hash,bytes=p.stat().st_size,row_groups=pf.num_row_groups,
+ checksum_match=observed_hash==e['sha256'],rows_match=metrics['rows']==int(e['rows']),grids_match=metrics['grids']==int(e['grids']),
  eligible_prevalence=metrics['eligible_positives']/metrics['eligible_rows'],
  feature_contract_missing=[f for f in features if f not in pf.schema_arrow.names])
  metrics['splits']=rows_dict(con.execute('SELECT split, target_year, count(*) AS "rows" FROM panel GROUP BY ALL ORDER BY 1,2'))

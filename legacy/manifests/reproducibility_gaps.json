@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-10",
+  "archive_members_searched": 405,
+  "missing_from_downloaded_archives": [
+    "build_fireline_grid_day_target.py",
+    "build_fireline_static_features.py",
+    "firms_national_observation_quality_daily.csv",
+    "FIRELINE_GRID_DAY_METADATA.json"
+  ],
+  "training_script_requires": [
+    "challenger_parquet/modeling_2021.parquet through modeling_2025.parquet",
+    "reports_challenger/feature_manifest.json",
+    "data/processed/predictions/validation_predictions.parquet with probability column",
+    "data/processed/predictions/test_predictions.parquet with probability column"
+  ],
+  "packaged_optimized_prediction_columns": [
+    "grid_id",
+    "province_primary",
+    "feature_date",
+    "target_date",
+    "hotspot_detected_next_day",
+    "raw_score",
+    "calibrated_probability",
+    "alert_f2"
+  ],
+  "baseline_probability_source": "FIRELINE_Full_Domain_4691_Model_v1.zip!predictions/{validation,test}_predictions.parquet",
+  "scope_limit": "Missing means absent from retrieved canonical experiment artifacts and listings; it does not assert the owner has no other copy."
+}

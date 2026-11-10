@@ -1,0 +1,17 @@
+{
+  "grid": {
+    "n_rows": 4691,
+    "unique_grids": 4691,
+    "sha256": "5e2b159bfcfd13ef9366cec1bc0add3238af42d5014f117c289fd4ba4dd4f747",
+    "catalog_sha256_match": true,
+    "domain_symmetric_difference": 0
+  },
+  "standalone_raw": {
+    "n_rows": 61583,
+    "date_min": "2024-08-01",
+    "date_max": "2026-05-31",
+    "sha256": "c1661c7b6652b111e5652e172e7d8ad21a3f7b45eb018acdd97786d13c484a5d",
+    "scope": "Bounded lineage check only; not replacement targets",
+    "dec31_2025_detections_inside_any_canonical_cell": 0
+  }
+}

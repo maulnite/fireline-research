@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-10",
+  "url": "https://docs.google.com/spreadsheets/d/1AG6zsHip6RY3udPhKeN42kuEaEaNIAIecBZ0x_erkfM/edit",
+  "tab": "FIRELINE_Data_Master",
+  "sheet_id": 1065828615,
+  "metadata_columns": 59,
+  "header_count": 59,
+  "nonempty_grid_ids": 4691,
+  "unique_grid_ids": 4691,
+  "required_model_fields_present": true,
+  "ranges_read": [
+    "A1:BG2",
+    "A2:A4692"
+  ],
+  "limitation": "Model scope/version field presence checked; values across all rows were not audited."
+}
