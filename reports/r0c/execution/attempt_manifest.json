@@ -1,0 +1,76 @@
+{
+  "experiment_id": "R0-C-20261110-01",
+  "status": "BLOCKED_PRETRAINING",
+  "captured_at_utc": "2026-11-10T11:13:51.408269+00:00",
+  "owner_authorization": "Explicit R0-C execution instruction: original 12 trials, 31 tree fits, 2 isotonic fits, 1 temporal logistic fit after ALL preflights; stop on any readiness failure",
+  "reviewed_plan_commit": "d0824fd8c621fa3e6ed217566beda279fc3eb774",
+  "main_after_authorized_parent_merges": "9a9c766b2ca953153fa4b1a5a04d2dc911e6f6c9",
+  "runtime_contract": "Python 3.12.12 / scikit-learn 1.8.0; mixed historical 1.9.0 serialization provenance retained",
+  "approved_training_limits": {
+    "cpu_cores": 8,
+    "aggregate_rss_bytes": 68719476736,
+    "wall_seconds": 14400,
+    "scratch_bytes": 42949672960,
+    "gpu_count": 0
+  },
+  "actual_preparation_limits": {
+    "cpu_affinity": [
+      0,
+      1
+    ],
+    "aggregate_rss_bytes": 8589934592,
+    "wall_seconds": 1800,
+    "scratch_bytes": 42949672960,
+    "sample_seconds": 0.5
+  },
+  "stage_command": [
+    ".local/r0c/venv/bin/python",
+    "scripts/r0c_prepare_inputs.py",
+    "--stage",
+    "--report",
+    "reports/r0c/execution/staging_preflight.json"
+  ],
+  "training_launched": false,
+  "optuna_trials_executed": 0,
+  "tree_fits_executed": 0,
+  "isotonic_fits_executed": 0,
+  "temporal_logistic_fits_executed": 0,
+  "training_runtime_seconds": null,
+  "training_metrics": null,
+  "stage_workspace_created": false,
+  "post_stop_source_hashes_verified": 39,
+  "source_hash_mismatches": 0,
+  "annual_row_value_order_target_hash_verification": "NOT_EXECUTED: stage interrupted before workspace creation",
+  "blocker": "Resource watchdog reported CPU_AFFINITY_ESCAPE during staging native startup; child killed before staging/training. Exact offending TID/mask/root cause not captured by current report and unresolved. No retry/workaround or limit increase.",
+  "scientific_contract_changes": [],
+  "guard_testing": "6 controlled subprocess tests PASS; actual native staging affinity compliance FAIL",
+  "file_sha256": {
+    "configs/r0c/plan.json": "88315d9a6094a7682195c0e55016aa613574300f84f9991b9d9daff04baa7d15",
+    "configs/r0c/requirements.proposed.lock": "c4a967eb07e20e8e52bc7e41c5eb1ff815f33c8256fff5d2d72935530449f4c6",
+    "scripts/r0c_prepare_inputs.py": "0052165a82125198b4d55b2f85086cfd58f4a332a75bbccaa462facad0e853bd",
+    "scripts/r0c_resource_guard.py": "6622d32bdd72d79033a95520d065331391c46a202fe6c46032a54e2faaec55fd",
+    "tests/test_r0c_resource_guard.py": "0db2d1ca19f6297a65aaf38fcf4ac154487e2eabdee26898c408bd960596442d"
+  },
+  "server_snapshot": {
+    "logical_cpus": 256,
+    "available_memory_kib": 1795141704,
+    "disk_free_gib": 4652.966651916504,
+    "load_average": [
+      65.24,
+      63.18,
+      66.97
+    ],
+    "writable_cgroup": false
+  },
+  "checks_not_completed": [
+    "annual staging and full logical-value/order/target verification",
+    "production 8-CPU native compatibility under effective process-tree enforcement",
+    "READY_TO_TRAIN frozen manifest",
+    "historical training and all archived comparisons"
+  ],
+  "notes": [
+    "This is a frozen blocked-attempt manifest, not an executable READY_TO_TRAIN manifest.",
+    "2025 remains historically reused development benchmark.",
+    "No B0/new modeling started."
+  ]
+}

@@ -1,5 +1,7 @@
 # R0-C planning artifacts
 
+Execution update: owner approved controlled execution, but actual staging failed CPU-affinity enforcement. **[Execution report](execution_report.md): BLOCKED_PRETRAINING**, zero fits/trials; no automatic retry. The plan artifacts below retain their original planning status/provenance.
+
 **Plan only; no training/HPO authorization.**
 
 - [Execution plan](execution_plan.md): original behavior, future commands, dependencies, artifact contract, proposed compute/tolerances, methodological limitations and blockers.

@@ -25,3 +25,7 @@ Owner conditionally accepted Phase 0 as an artifact/data integrity audit and aut
 ## Review update — R0-B accepted; R0-C planning
 
 Owner accepted R0-B technical reproduction. The final PASS condition now explicitly requires exact float32 base/champion agreement and zero daily Top-K capture mismatches; accepted evidence remains unchanged. PR #1/#2 are [prepared for sequential merge](../reports/review/sequential_merge.md), with no merge executed. [R0-C execution plan](../reports/r0c/execution_plan.md) covers historical training on verified model-ready 81-feature data. Its runtime, compute and execution approval prerequisites remain open; no training or optimization has started.
+
+## Execution update — R0-C blocked before training
+
+Owner subsequently authorized sequential merges and conditional historical training under the reviewed1.8.0 runtime/budget. PR #1/#2 are now merged with preserved history; PR #3 remains open against main. Isolated install/native smoke and guard tests passed; actual staging failed CPU-affinity enforcement and was stopped before workspace creation or any fitting. [Execution report](../reports/r0c/execution_report.md) records the blocker,39 unchanged source hashes and zero training/trials. B0 and new modeling remain outside scope.

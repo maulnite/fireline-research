@@ -1,0 +1,957 @@
+{
+  "integration_before": {
+    "1": {
+      "baseRefName": "main",
+      "commits": [
+        {
+          "authoredDate": "2026-11-10T09:33:07Z",
+          "authors": [
+            {
+              "email": "189347611+maulnite@users.noreply.github.com",
+              "id": "U_kgDOC0k3Gw",
+              "login": "maulnite",
+              "name": "Orie"
+            }
+          ],
+          "committedDate": "2026-11-10T09:33:07Z",
+          "messageBody": "",
+          "messageHeadline": "audit: record verified legacy archives and Drive source inventory",
+          "oid": "f3e5ba961e7130b9ed208c7d6e37e55cdc15d6c7"
+        },
+        {
+          "authoredDate": "2026-11-10T09:47:06Z",
+          "authors": [
+            {
+              "email": "189347611+maulnite@users.noreply.github.com",
+              "id": "U_kgDOC0k3Gw",
+              "login": "maulnite",
+              "name": "Orie"
+            }
+          ],
+          "committedDate": "2026-11-10T09:47:06Z",
+          "messageBody": "\u2026ction plan",
+          "messageHeadline": "audit: complete Phase 0 data checks, methodology findings and reprodu\u2026",
+          "oid": "0a56230e3792b9275b2c858b27186fb68afb8ae5"
+        }
+      ],
+      "files": [
+        {
+          "path": ".gitignore",
+          "additions": 4,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "docs/data-lineage.md",
+          "additions": 6,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "docs/decisions.md",
+          "additions": 9,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "docs/legacy-experiment-registry.md",
+          "additions": 6,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "docs/project-overview.md",
+          "additions": 4,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "legacy/manifests/archive_members.json",
+          "additions": 2432,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "legacy/manifests/archive_verification.json",
+          "additions": 112,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "legacy/manifests/drive_source_register.json",
+          "additions": 980,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "legacy/manifests/early_artifact_verification.json",
+          "additions": 76,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "legacy/manifests/embedded_parquet_checks.json",
+          "additions": 415,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "legacy/manifests/grid_and_raw_lineage_checks.json",
+          "additions": 17,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "legacy/manifests/internal_checksum_verification.json",
+          "additions": 1007,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "legacy/manifests/missing_source_searches.json",
+          "additions": 248,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "legacy/manifests/partition_audit.json",
+          "additions": 5181,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "legacy/manifests/partition_schemas.json",
+          "additions": 8952,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "legacy/manifests/reproducibility_gaps.json",
+          "additions": 28,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "legacy/manifests/stored_prediction_metrics.json",
+          "additions": 41,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "legacy/manifests/tableau_master_check.json",
+          "additions": 16,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "legacy/manifests/target_crosschecks.json",
+          "additions": 204,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/phase0/README.md",
+          "additions": 2,
+          "deletions": 2,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "reports/phase0/artifact_inventory.md",
+          "additions": 57,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/phase0/dataset_integrity.md",
+          "additions": 87,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/phase0/leakage_audit.md",
+          "additions": 36,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/phase0/phase0_summary.md",
+          "additions": 47,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/phase0/reproduction_plan.md",
+          "additions": 86,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "scripts/phase0_crosschecks.py",
+          "additions": 120,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "scripts/phase0_readonly_audit.py",
+          "additions": 136,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefOid": "0a56230e3792b9275b2c858b27186fb68afb8ae5",
+      "mergeStateStatus": "CLEAN",
+      "mergeable": "MERGEABLE",
+      "number": 1,
+      "state": "OPEN",
+      "reviewed_diff_sha256": "ea9ef178f64565c3060d0c89987258e1bea40e83a929befedd11178e63309138"
+    },
+    "2": {
+      "baseRefName": "phase0/artifact-and-data-audit",
+      "commits": [
+        {
+          "authoredDate": "2026-11-10T10:18:30Z",
+          "authors": [
+            {
+              "email": "189347611+maulnite@users.noreply.github.com",
+              "id": "U_kgDOC0k3Gw",
+              "login": "maulnite",
+              "name": "Orie"
+            }
+          ],
+          "committedDate": "2026-11-10T10:18:30Z",
+          "messageBody": "",
+          "messageHeadline": "replay: add isolated prediction-only R0-B runner and frozen contracts",
+          "oid": "154e68768002c80e50a25e8b90c8b7b2ec8e1654"
+        },
+        {
+          "authoredDate": "2026-11-10T10:18:30Z",
+          "authors": [
+            {
+              "email": "189347611+maulnite@users.noreply.github.com",
+              "id": "U_kgDOC0k3Gw",
+              "login": "maulnite",
+              "name": "Orie"
+            }
+          ],
+          "committedDate": "2026-11-10T10:18:30Z",
+          "messageBody": "",
+          "messageHeadline": "docs: record R0-B fixture and full 2025 stored-model prediction parity",
+          "oid": "797c958b75e4942dec5fcb34485efc3db6c95717"
+        },
+        {
+          "authoredDate": "2026-11-10T10:30:52Z",
+          "authors": [
+            {
+              "email": "189347611+maulnite@users.noreply.github.com",
+              "id": "U_kgDOC0k3Gw",
+              "login": "maulnite",
+              "name": "Orie"
+            }
+          ],
+          "committedDate": "2026-11-10T10:30:52Z",
+          "messageBody": "",
+          "messageHeadline": "fix: require exact float32 and daily Top-K parity for R0-B PASS",
+          "oid": "0efb34fa4ebf2e25e6f933bfaf5f4608f502cea5"
+        }
+      ],
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "additions": 9,
+          "deletions": 1,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "README.md",
+          "additions": 2,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "configs/r0b/replay.json",
+          "additions": 40,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "configs/r0b/requirements.in",
+          "additions": 13,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "configs/r0b/requirements.lock",
+          "additions": 370,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "docs/data-lineage.md",
+          "additions": 4,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "docs/decisions.md",
+          "additions": 8,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "docs/legacy-experiment-registry.md",
+          "additions": 6,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "docs/project-overview.md",
+          "additions": 4,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "docs/research-roadmap.md",
+          "additions": 4,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "experiments/R0-historical-reproduction/R0-B-20261110-01.md",
+          "additions": 9,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0b/README.md",
+          "additions": 3,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0b/context_verification.json",
+          "additions": 23,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0b/daily_top_k.json",
+          "additions": 25552,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0b/environment.json",
+          "additions": 32,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0b/fixture_comparison.json",
+          "additions": 49,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0b/full_2025_comparison.json",
+          "additions": 214,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0b/output_manifest.json",
+          "additions": 26,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0b/pass_gate_hardening.json",
+          "additions": 62,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0b/prediction_run.json",
+          "additions": 8,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0b/replay_report.md",
+          "additions": 107,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0b/reproduction_repeat_check.json",
+          "additions": 9,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0b/runtime_all.json",
+          "additions": 182,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0b/runtime_fixture.json",
+          "additions": 182,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0b/setup_attempts.json",
+          "additions": 21,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0b/staging_manifest.json",
+          "additions": 196,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0b/validation.json",
+          "additions": 12,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "scripts/r0b_environment.sh",
+          "additions": 25,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "scripts/r0b_replay.py",
+          "additions": 496,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "scripts/r0b_stage.py",
+          "additions": 103,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "scripts/r0b_summarize.py",
+          "additions": 199,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "scripts/run_r0b.sh",
+          "additions": 15,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "tests/test_r0b_replay.py",
+          "additions": 69,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefOid": "0efb34fa4ebf2e25e6f933bfaf5f4608f502cea5",
+      "mergeStateStatus": "CLEAN",
+      "mergeable": "MERGEABLE",
+      "number": 2,
+      "state": "OPEN",
+      "reviewed_diff_sha256": "a02d985f5d642f361643d68cd4c79032c12e33f10f81992ecf9f2e310f130921"
+    },
+    "3": {
+      "baseRefName": "r0/stored-model-inference-replay",
+      "commits": [
+        {
+          "authoredDate": "2026-11-10T10:42:37Z",
+          "authors": [
+            {
+              "email": "189347611+maulnite@users.noreply.github.com",
+              "id": "U_kgDOC0k3Gw",
+              "login": "maulnite",
+              "name": "Orie"
+            }
+          ],
+          "committedDate": "2026-11-10T10:42:37Z",
+          "messageBody": "\u2026n plan",
+          "messageHeadline": "docs: prepare sequential merges and R0-C historical training executio\u2026",
+          "oid": "d0824fd8c621fa3e6ed217566beda279fc3eb774"
+        }
+      ],
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "additions": 7,
+          "deletions": 1,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "configs/r0c/plan.json",
+          "additions": 432,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "configs/r0c/requirements.in",
+          "additions": 15,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "configs/r0c/requirements.proposed.lock",
+          "additions": 1026,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "docs/decisions.md",
+          "additions": 7,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "docs/project-overview.md",
+          "additions": 4,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "docs/research-roadmap.md",
+          "additions": 2,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "reports/r0c/README.md",
+          "additions": 11,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/execution_plan.md",
+          "additions": 165,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/planning_validation.json",
+          "additions": 35,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/preflight.json",
+          "additions": 78,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/review/sequential_merge.md",
+          "additions": 49,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/review/stack_readiness.json",
+          "additions": 137,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "scripts/r0c_prepare_inputs.py",
+          "additions": 164,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefOid": "d0824fd8c621fa3e6ed217566beda279fc3eb774",
+      "mergeStateStatus": "CLEAN",
+      "mergeable": "MERGEABLE",
+      "number": 3,
+      "state": "OPEN",
+      "reviewed_diff_sha256": "5b143f48c389dd9ce3fce6f7e7e7e21b6f56e27a294913ce683e1007242d5a1b"
+    },
+    "initial_main": "0e079d5606e75260103c5d007cd6c0f110e29725"
+  },
+  "pr1_merged": {
+    "mergeCommit": {
+      "oid": "a2f9fd7c34d2f58224ff250d85a79ed9f671796d"
+    },
+    "state": "MERGED"
+  },
+  "pr2_retarget_verified": {
+    "baseRefName": "main",
+    "commits": [
+      {
+        "authoredDate": "2026-11-10T10:18:30Z",
+        "authors": [
+          {
+            "email": "189347611+maulnite@users.noreply.github.com",
+            "id": "U_kgDOC0k3Gw",
+            "login": "maulnite",
+            "name": "Orie"
+          }
+        ],
+        "committedDate": "2026-11-10T10:18:30Z",
+        "messageBody": "",
+        "messageHeadline": "replay: add isolated prediction-only R0-B runner and frozen contracts",
+        "oid": "154e68768002c80e50a25e8b90c8b7b2ec8e1654"
+      },
+      {
+        "authoredDate": "2026-11-10T10:18:30Z",
+        "authors": [
+          {
+            "email": "189347611+maulnite@users.noreply.github.com",
+            "id": "U_kgDOC0k3Gw",
+            "login": "maulnite",
+            "name": "Orie"
+          }
+        ],
+        "committedDate": "2026-11-10T10:18:30Z",
+        "messageBody": "",
+        "messageHeadline": "docs: record R0-B fixture and full 2025 stored-model prediction parity",
+        "oid": "797c958b75e4942dec5fcb34485efc3db6c95717"
+      },
+      {
+        "authoredDate": "2026-11-10T10:30:52Z",
+        "authors": [
+          {
+            "email": "189347611+maulnite@users.noreply.github.com",
+            "id": "U_kgDOC0k3Gw",
+            "login": "maulnite",
+            "name": "Orie"
+          }
+        ],
+        "committedDate": "2026-11-10T10:30:52Z",
+        "messageBody": "",
+        "messageHeadline": "fix: require exact float32 and daily Top-K parity for R0-B PASS",
+        "oid": "0efb34fa4ebf2e25e6f933bfaf5f4608f502cea5"
+      }
+    ],
+    "files": [
+      {
+        "path": "AGENTS.md",
+        "additions": 9,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "README.md",
+        "additions": 2,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "configs/r0b/replay.json",
+        "additions": 40,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "configs/r0b/requirements.in",
+        "additions": 13,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "configs/r0b/requirements.lock",
+        "additions": 370,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "docs/data-lineage.md",
+        "additions": 4,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "docs/decisions.md",
+        "additions": 8,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "docs/legacy-experiment-registry.md",
+        "additions": 6,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "docs/project-overview.md",
+        "additions": 4,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "docs/research-roadmap.md",
+        "additions": 4,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "experiments/R0-historical-reproduction/R0-B-20261110-01.md",
+        "additions": 9,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0b/README.md",
+        "additions": 3,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0b/context_verification.json",
+        "additions": 23,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0b/daily_top_k.json",
+        "additions": 25552,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0b/environment.json",
+        "additions": 32,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0b/fixture_comparison.json",
+        "additions": 49,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0b/full_2025_comparison.json",
+        "additions": 214,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0b/output_manifest.json",
+        "additions": 26,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0b/pass_gate_hardening.json",
+        "additions": 62,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0b/prediction_run.json",
+        "additions": 8,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0b/replay_report.md",
+        "additions": 107,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0b/reproduction_repeat_check.json",
+        "additions": 9,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0b/runtime_all.json",
+        "additions": 182,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0b/runtime_fixture.json",
+        "additions": 182,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0b/setup_attempts.json",
+        "additions": 21,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0b/staging_manifest.json",
+        "additions": 196,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0b/validation.json",
+        "additions": 12,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "scripts/r0b_environment.sh",
+        "additions": 25,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "scripts/r0b_replay.py",
+        "additions": 496,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "scripts/r0b_stage.py",
+        "additions": 103,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "scripts/r0b_summarize.py",
+        "additions": 199,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "scripts/run_r0b.sh",
+        "additions": 15,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "tests/test_r0b_replay.py",
+        "additions": 69,
+        "deletions": 0,
+        "changeType": "ADDED"
+      }
+    ],
+    "headRefOid": "0efb34fa4ebf2e25e6f933bfaf5f4608f502cea5",
+    "mergeStateStatus": "CLEAN",
+    "mergeable": "MERGEABLE",
+    "state": "OPEN"
+  },
+  "pr2_merged": {
+    "mergeCommit": {
+      "oid": "9a9c766b2ca953153fa4b1a5a04d2dc911e6f6c9"
+    },
+    "state": "MERGED"
+  },
+  "pr3_retarget_verified": {
+    "baseRefName": "main",
+    "commits": [
+      {
+        "authoredDate": "2026-11-10T10:42:37Z",
+        "authors": [
+          {
+            "email": "189347611+maulnite@users.noreply.github.com",
+            "id": "U_kgDOC0k3Gw",
+            "login": "maulnite",
+            "name": "Orie"
+          }
+        ],
+        "committedDate": "2026-11-10T10:42:37Z",
+        "messageBody": "\u2026n plan",
+        "messageHeadline": "docs: prepare sequential merges and R0-C historical training executio\u2026",
+        "oid": "d0824fd8c621fa3e6ed217566beda279fc3eb774"
+      }
+    ],
+    "files": [
+      {
+        "path": "AGENTS.md",
+        "additions": 7,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "configs/r0c/plan.json",
+        "additions": 432,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "configs/r0c/requirements.in",
+        "additions": 15,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "configs/r0c/requirements.proposed.lock",
+        "additions": 1026,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "docs/decisions.md",
+        "additions": 7,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "docs/project-overview.md",
+        "additions": 4,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "docs/research-roadmap.md",
+        "additions": 2,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "reports/r0c/README.md",
+        "additions": 11,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/execution_plan.md",
+        "additions": 165,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/planning_validation.json",
+        "additions": 35,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/preflight.json",
+        "additions": 78,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/review/sequential_merge.md",
+        "additions": 49,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/review/stack_readiness.json",
+        "additions": 137,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "scripts/r0c_prepare_inputs.py",
+        "additions": 164,
+        "deletions": 0,
+        "changeType": "ADDED"
+      }
+    ],
+    "headRefOid": "d0824fd8c621fa3e6ed217566beda279fc3eb774",
+    "mergeStateStatus": "CLEAN",
+    "mergeable": "MERGEABLE",
+    "state": "OPEN"
+  },
+  "status": "PR1_PR2_MERGED_SEQUENTIALLY; PR3_OPEN_RETARGETED_MAIN",
+  "all_five_reviewed_commits_retained_as_main_ancestors": true,
+  "force_push_squash_or_rebase_used": false
+}
