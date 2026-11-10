@@ -18,3 +18,5 @@ Tidak ada arsitektur diprioritaskan karena GPU. Sebelum optimasi: rolling/OOF de
 ## R0 progress — 2026-11-10
 
 R0-B historical stored-model prediction replay completed under explicit owner authorization; fixture and full-2025 fixed-weight prediction parity passed. See [replay report](../reports/r0b/replay_report.md). Historical retraining, B0 and E01–E06 remain unexecuted and require review; original Phase 0 limitations remain.
+
+R0-B has passed owner technical review; [PASS-gate hardening](../reports/r0b/pass_gate_hardening.json) preserves accepted evidence. R0-C is now [planned for review](../reports/r0c/execution_plan.md), using verified processed 81-feature inputs and preserving original search, calibration and methodological limitations. Input preflight passed; training dependencies have not been installed and no training/HPO has run. Runtime contract, proposed budget/tolerances, staging and effective resource enforcement are prerequisites to execution.

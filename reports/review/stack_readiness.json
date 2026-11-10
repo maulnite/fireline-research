@@ -1,0 +1,137 @@
+{
+  "captured_at_utc": "2026-11-10T10:37:32.193307+00:00",
+  "status": "PREPARED_NOT_MERGED",
+  "repository": {
+    "defaultBranchRef": {
+      "name": "main"
+    },
+    "isPrivate": true,
+    "url": "https://github.com/maulnite/fireline-research"
+  },
+  "main_head": "0e079d5606e75260103c5d007cd6c0f110e29725",
+  "pull_requests": [
+    {
+      "baseRefName": "main",
+      "commits": [
+        {
+          "authoredDate": "2026-11-10T09:33:07Z",
+          "authors": [
+            {
+              "email": "189347611+maulnite@users.noreply.github.com",
+              "id": "U_kgDOC0k3Gw",
+              "login": "maulnite",
+              "name": "Orie"
+            }
+          ],
+          "committedDate": "2026-11-10T09:33:07Z",
+          "messageBody": "",
+          "messageHeadline": "audit: record verified legacy archives and Drive source inventory",
+          "oid": "f3e5ba961e7130b9ed208c7d6e37e55cdc15d6c7"
+        },
+        {
+          "authoredDate": "2026-11-10T09:47:06Z",
+          "authors": [
+            {
+              "email": "189347611+maulnite@users.noreply.github.com",
+              "id": "U_kgDOC0k3Gw",
+              "login": "maulnite",
+              "name": "Orie"
+            }
+          ],
+          "committedDate": "2026-11-10T09:47:06Z",
+          "messageBody": "\u2026ction plan",
+          "messageHeadline": "audit: complete Phase 0 data checks, methodology findings and reprodu\u2026",
+          "oid": "0a56230e3792b9275b2c858b27186fb68afb8ae5"
+        }
+      ],
+      "headRefName": "phase0/artifact-and-data-audit",
+      "headRefOid": "0a56230e3792b9275b2c858b27186fb68afb8ae5",
+      "mergeStateStatus": "CLEAN",
+      "mergeable": "MERGEABLE",
+      "number": 1,
+      "reviewDecision": "",
+      "state": "OPEN",
+      "statusCheckRollup": [],
+      "url": "https://github.com/maulnite/fireline-research/pull/1"
+    },
+    {
+      "baseRefName": "phase0/artifact-and-data-audit",
+      "commits": [
+        {
+          "authoredDate": "2026-11-10T10:18:30Z",
+          "authors": [
+            {
+              "email": "189347611+maulnite@users.noreply.github.com",
+              "id": "U_kgDOC0k3Gw",
+              "login": "maulnite",
+              "name": "Orie"
+            }
+          ],
+          "committedDate": "2026-11-10T10:18:30Z",
+          "messageBody": "",
+          "messageHeadline": "replay: add isolated prediction-only R0-B runner and frozen contracts",
+          "oid": "154e68768002c80e50a25e8b90c8b7b2ec8e1654"
+        },
+        {
+          "authoredDate": "2026-11-10T10:18:30Z",
+          "authors": [
+            {
+              "email": "189347611+maulnite@users.noreply.github.com",
+              "id": "U_kgDOC0k3Gw",
+              "login": "maulnite",
+              "name": "Orie"
+            }
+          ],
+          "committedDate": "2026-11-10T10:18:30Z",
+          "messageBody": "",
+          "messageHeadline": "docs: record R0-B fixture and full 2025 stored-model prediction parity",
+          "oid": "797c958b75e4942dec5fcb34485efc3db6c95717"
+        },
+        {
+          "authoredDate": "2026-11-10T10:30:52Z",
+          "authors": [
+            {
+              "email": "189347611+maulnite@users.noreply.github.com",
+              "id": "U_kgDOC0k3Gw",
+              "login": "maulnite",
+              "name": "Orie"
+            }
+          ],
+          "committedDate": "2026-11-10T10:30:52Z",
+          "messageBody": "",
+          "messageHeadline": "fix: require exact float32 and daily Top-K parity for R0-B PASS",
+          "oid": "0efb34fa4ebf2e25e6f933bfaf5f4608f502cea5"
+        }
+      ],
+      "headRefName": "r0/stored-model-inference-replay",
+      "headRefOid": "0efb34fa4ebf2e25e6f933bfaf5f4608f502cea5",
+      "mergeStateStatus": "CLEAN",
+      "mergeable": "MERGEABLE",
+      "number": 2,
+      "reviewDecision": "",
+      "state": "OPEN",
+      "statusCheckRollup": [],
+      "url": "https://github.com/maulnite/fireline-research/pull/2"
+    }
+  ],
+  "history_ancestry_verified": true,
+  "merge_strategy": "merge commit; never squash/rebase/force-push",
+  "sequence": [
+    {
+      "pr": 1,
+      "base": "main",
+      "head": "0a56230e3792b9275b2c858b27186fb68afb8ae5"
+    },
+    {
+      "after": "PR 1 is MERGED and main equals its merge commit",
+      "action": "retarget PR 2 base to main; recheck commit/diff scope"
+    },
+    {
+      "pr": 2,
+      "base_after_retarget": "main",
+      "head": "0efb34fa4ebf2e25e6f933bfaf5f4608f502cea5"
+    }
+  ],
+  "training_launched": false,
+  "permission_note": "Owner requested preparation; default-branch merges have not been executed. Review decisions are conversational owner acceptance, not GitHub approval records."
+}

@@ -1,0 +1,35 @@
+{
+  "status": "PLAN_PREPARATION_VALIDATED_NOT_EXECUTED",
+  "training_executed": false,
+  "optimization_executed": false,
+  "training_dependencies_installed": false,
+  "r0c_staging_executed": false,
+  "checks": {
+    "existing_r0b_tests": "4 passed",
+    "accepted_r0b_reports_byte_identical": 15,
+    "accepted_replay_outputs": "all 3 identical SHA-256; see reports/r0b/pass_gate_hardening.json",
+    "r0c_source_hashes": 39,
+    "r0c_input_preflight": "PASS",
+    "python_compile": "PASS",
+    "documented_future_bash_blocks": "3 syntax checked with bash -n; not executed",
+    "local_report_links": "PASS",
+    "preparation_AST_has_no_fit_optimize_or_prediction_calls": true
+  },
+  "dependency_resolution": {
+    "status": "metadata resolution only; no install/import compatibility certification",
+    "command": "UV_CACHE_DIR=\"$PWD/.local/r0c/uv-cache\" uv pip compile --python .local/r0b/venv/bin/python --constraint configs/r0b/requirements.lock --generate-hashes configs/r0c/requirements.in -o configs/r0c/requirements.proposed.lock",
+    "uv_version": "uv 0.13.6 (x86_64-unknown-linux-gnu)"
+  },
+  "sha256": {
+    "configs/r0c/plan.json": "88315d9a6094a7682195c0e55016aa613574300f84f9991b9d9daff04baa7d15",
+    "configs/r0c/requirements.in": "681588d70ea34fd8e19bf33f3ef7db6c42077b2a4cdec3461534f4727eb8da43",
+    "configs/r0c/requirements.proposed.lock": "c4a967eb07e20e8e52bc7e41c5eb1ff815f33c8256fff5d2d72935530449f4c6",
+    "scripts/r0c_prepare_inputs.py": "0052165a82125198b4d55b2f85086cfd58f4a332a75bbccaa462facad0e853bd"
+  },
+  "unexecuted_checks": [
+    "fresh R0-C environment installation/import compatibility",
+    "annual derivative staging/order/value audit",
+    "effective aggregate resource monitor/enforcement",
+    "historical fitting/search and numerical reproduction comparison"
+  ]
+}

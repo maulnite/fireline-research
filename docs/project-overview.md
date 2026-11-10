@@ -21,3 +21,7 @@ Misi saat ini hanya GitHub initialization dan Phase 0. Semua eksperimen baru dan
 ## Active authorization — R0-B
 
 Owner conditionally accepted Phase 0 as an artifact/data integrity audit and authorized historical stored-model prediction replay, fixture first, followed by full 2025 only on fixture pass. Loading stored weights, inference and evaluation are permitted; training, calibration refitting and optimization remain prohibited. This does not certify scientific generalization.
+
+## Review update — R0-B accepted; R0-C planning
+
+Owner accepted R0-B technical reproduction. The final PASS condition now explicitly requires exact float32 base/champion agreement and zero daily Top-K capture mismatches; accepted evidence remains unchanged. PR #1/#2 are [prepared for sequential merge](../reports/review/sequential_merge.md), with no merge executed. [R0-C execution plan](../reports/r0c/execution_plan.md) covers historical training on verified model-ready 81-feature data. Its runtime, compute and execution approval prerequisites remain open; no training or optimization has started.
