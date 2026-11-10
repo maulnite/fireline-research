@@ -1,0 +1,44 @@
+{
+  "investigation_id": "R0-C-20261110-04-FORENSICS",
+  "parent_training_id": "R0-C-20261110-03-TRAIN",
+  "status": "CLOSED_WITH_RETAINED_UNRESOLVED_NUMERICAL_DISCREPANCIES",
+  "procedural_reproduction": "ACCEPTED_BY_OWNER",
+  "full_numerical_parity": false,
+  "fit_calls": {},
+  "optuna_executed": false,
+  "immutable_files_verified_before_and_after": 165,
+  "versions": {
+    "scikit-learn": "1.8.0",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "pandas": "2.2.3",
+    "xgboost": "3.0.5",
+    "lightgbm": "4.6.0",
+    "joblib": "1.5.3"
+  },
+  "local_prediction_implementation": {
+    "sklearn_isotonic": {
+      "path": "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/sklearn/isotonic.py",
+      "sha256": "390e57fb1771dfb04d46c7f4f4db5662bb453065a44f59b1960b95c49c102ca5"
+    },
+    "scipy_interpolate": {
+      "path": "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy/interpolate/__init__.py",
+      "sha256": "8b499c4165efd0a6c09f8e2f95df30fbd36b472fb3ff0d317f9fe4427053b4af"
+    }
+  },
+  "warnings": [
+    "Trying to unpickle estimator LabelEncoder from version 1.9.0 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+    "Trying to unpickle estimator IsotonicRegression from version 1.9.0 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+    "Trying to unpickle estimator IsotonicRegression from version 1.9.0 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations"
+  ],
+  "elapsed_seconds": 65.80175826419145,
+  "thresholds_or_tolerances_changed": false,
+  "code_sha256": {
+    "scripts/r0c_forensics.py": "fa28e155adfe042fd60879323cc11429ea8ea3e40a0c579293a1b12dfc581800",
+    "scripts/r0c_compare_training.py": "8706a8a681c3ed954a37c2a926d9d4181043511559068b9101229fc41c9fa2a4",
+    "scripts/r0c_observe_entrypoint.py": "96ff0753446f6a51ae3552ebe1dce89661bf0d9a04dd8bd07fa99b84503b10e8",
+    "scripts/r0c_resource_guard.py": "9ffb42c6a0efdb98e2900a96a7fb8c1daeaf0bd1e876b45d21c373be0fdffcf9",
+    "tests/test_r0c_forensics.py": "7399a05ad4c1567881c2c0ae8e9f333ae23d5230978a8ae2b9d5e2f7c7d34e88"
+  },
+  "stop_after": "Review forensic closure and proposed B0 protocol; no B0 execution"
+}

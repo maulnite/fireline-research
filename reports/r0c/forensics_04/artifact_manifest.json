@@ -1,0 +1,49 @@
+{
+  "investigation_id": "R0-C-20261110-04-FORENSICS",
+  "files": [
+    {
+      "path": ".local/r0c/forensics_04/banner_preview.png",
+      "bytes": 59540,
+      "sha256": "76b69697a358468eac4895aadcdfda13dd69728f05d0f2c6e0e608c31a9db9fd",
+      "mode": "0444"
+    },
+    {
+      "path": ".local/r0c/forensics_04/convex_fit_observations.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0444"
+    },
+    {
+      "path": ".local/r0c/forensics_04/fit_observations.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0444"
+    },
+    {
+      "path": ".local/r0c/forensics_04/upstream_isotonic_1.9.0.py",
+      "bytes": 17388,
+      "sha256": "63c11c7d79b11111837aaefa567def999dfea05f9db5b70e2dad7cfe83814191",
+      "mode": "0444"
+    },
+    {
+      "path": ".local/r0c/forensics_04/validation_components.parquet",
+      "bytes": 29778065,
+      "sha256": "155719809723e25d953dbe1d96678054c6f3c1b7ba92cc99c026107c3c124ed9",
+      "mode": "0444"
+    },
+    {
+      "path": ".local/r0c/forensics_04_convex_samples.jsonl",
+      "bytes": 2140,
+      "sha256": "ab65d036aa53f1042148dc5dd64a78762cf70b6a5ec14df3c9462b7a27cf2d34",
+      "mode": "0444"
+    },
+    {
+      "path": ".local/r0c/forensics_04_resources_samples.jsonl",
+      "bytes": 6726,
+      "sha256": "b3ec8cb3b30d146d9afc358e7d0a49e3566e9522b0810b97264c6d38ba0d859b",
+      "mode": "0444"
+    }
+  ],
+  "all_private": true,
+  "data_models_raw_logs_or_upstream_source_committed": false
+}
