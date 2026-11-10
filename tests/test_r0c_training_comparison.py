@@ -8,7 +8,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from r0c_compare_training import (align, metrics, score_difference,
-                                  daily_top_k, compare_top_k, LABEL)
+                                  daily_top_k, compare_top_k, fit_accounting, LABEL)
 
 
 class TrainingComparisonTest(unittest.TestCase):
@@ -67,6 +67,17 @@ class TrainingComparisonTest(unittest.TestCase):
         result = compare_top_k(daily, reference)[0]
         self.assertEqual(result['reproduced_captured'], result['archived_captured'])
         self.assertEqual(result['daily_capture_mismatches'], 2)
+
+    def test_auxiliary_label_utilities_remain_visible_and_unknown_fits_fail(self):
+        counts = {'XGBClassifier': 29, 'LabelBinarizer': 235, 'LabelEncoder': 3}
+        result = fit_accounting([dict(outer_fits_started=counts, outer_fit_returns=counts)],
+                                {'XGBClassifier': 29})
+        self.assertTrue(result['expected_fit_counts_match'])
+        self.assertEqual(result['observed_outer_fits'], counts)
+        self.assertEqual(result['auxiliary_label_utility_fits']['LabelBinarizer'], 235)
+        counts['UnexpectedRegressor'] = 1
+        self.assertFalse(fit_accounting([dict(outer_fits_started=counts,
+            outer_fit_returns=counts)], {'XGBClassifier': 29})['expected_fit_counts_match'])
 
 
 if __name__ == '__main__':

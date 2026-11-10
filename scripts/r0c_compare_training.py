@@ -16,6 +16,21 @@ LABEL = 'hotspot_detected_next_day'
 KS = [1, 5, 10, 25, 50, 100, 235]
 
 
+def fit_accounting(observations, expected):
+    """Keep label utilities visible without calling them additional trained models."""
+    started, returned = Counter(), Counter()
+    for observation in observations:
+        started.update(observation['outer_fits_started'])
+        returned.update(observation['outer_fit_returns'])
+    auxiliary = {name: count for name, count in started.items()
+                 if name in {'LabelEncoder', 'LabelBinarizer'}}
+    recipe = {name: count for name, count in started.items() if name not in auxiliary}
+    return dict(observed_outer_fits=dict(started), observed_outer_fit_returns=dict(returned),
+                observed_recipe_fits=recipe, auxiliary_label_utility_fits=auxiliary,
+                expected_fit_counts_match=recipe == expected and started == returned,
+                auxiliary_note='Observed label utilities inside metrics/preprocessing; never additional tree/calibration fits')
+
+
 def clean(value):
     import numpy as np
     if isinstance(value, dict):
@@ -314,14 +329,14 @@ def main():
         and models['base']['ensemble_reproduced'] == models['base']['ensemble_archived']
         and trial_parameter_changes == 0 and trial_table['rows_reproduced']==trial_table['rows_archived']==12
         and not trial_table['missing_reproduced_keys'] and not trial_table['missing_archive_keys'])
-    observed = Counter()
-    for name in ['base','temporal']:
-        observed.update(json.loads((workspace/f'logs/{name}_observation.json').read_text())['outer_fits_started'])
-    fits_match = dict(observed) == manifest['original_recipe']['expected_outer_fits']
+    accounting = fit_accounting([
+        json.loads((workspace/f'logs/{name}_observation.json').read_text())
+        for name in ['base','temporal']], manifest['original_recipe']['expected_outer_fits'])
+    fits_match = accounting['expected_fit_counts_match']
     result = dict(experiment_id=manifest['experiment_id'],
         status='PREDICTION_AND_SELECTION_PARITY' if prediction_pass and selection_pass and fits_match else 'PROCEDURAL_REPLAY_WITH_UNRESOLVED_NUMERICAL_DISCREPANCIES',
         prediction_tolerance_and_alert_daily_pass=prediction_pass, selection_parameter_trial_parity=selection_pass,
-        observed_outer_fits=dict(observed), expected_fit_counts_match=fits_match,
+        **accounting,
         archived_best_params=original_params, reproduced_best_params=new_params,
         trial_parameter_or_state_changes=trial_parameter_changes,
         trial_objective_value_difference=trial_table['columns'].get('value'),
