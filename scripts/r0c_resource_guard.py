@@ -7,6 +7,7 @@ The monitor is a child subreaper so orphaned/detached descendants remain tracked
 """
 import argparse
 import ctypes
+import datetime
 import json
 import os
 from pathlib import Path
@@ -14,6 +15,54 @@ import resource
 import signal
 import subprocess
 import time
+
+
+def affinity_observation(pid, tid, expected, process_info):
+    """Record identity on both sides of the syscall; PID/TID reuse is observable."""
+    process = Path('/proc') / str(pid)
+    thread = process / 'task' / str(tid)
+
+    def identity():
+        raw = (thread / 'stat').read_text()
+        fields = raw[raw.rfind(')') + 2:].split()
+        leader_raw = (process / 'stat').read_text()
+        leader_fields = leader_raw[leader_raw.rfind(')') + 2:].split()
+        return dict(process_start=int(leader_fields[19]), thread_start=int(fields[19]),
+                    process_comm=leader_raw[leader_raw.find('(') + 1:leader_raw.rfind(')')],
+                    thread_comm=raw[raw.find('(') + 1:raw.rfind(')')])
+
+    event = dict(pid=pid, tid=tid, expected_cpu_affinity=list(expected),
+                 observed_cpu_affinity=None,
+                 timestamp_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                 monotonic_seconds=time.monotonic(), snapshot_process_start=process_info['start'])
+    try:
+        event['identity_before'] = identity()
+        event['observed_cpu_affinity'] = sorted(os.sched_getaffinity(tid))
+        event['identity_after'] = identity()
+        event['stable_identity'] = (all(event['identity_before'][key] == event['identity_after'][key]
+                                       for key in ('process_start', 'thread_start'))
+            and event['identity_after']['process_start'] == process_info['start'])
+        event['outside_expected'] = not set(event['observed_cpu_affinity']).issubset(expected)
+        event['classification'] = ('STABLE_OBSERVATION' if event['stable_identity']
+                                   else 'IDENTITY_CHANGED_DURING_OBSERVATION')
+    except (FileNotFoundError, ProcessLookupError):
+        event['classification'] = 'TASK_DISAPPEARED_DURING_OBSERVATION'
+    # Optional descriptive fields can disappear after a valid affinity reading.
+    try:
+        event['executable'] = os.readlink(process / 'exe')
+        event['command_line'] = (process / 'cmdline').read_bytes().replace(b'\0', b' ').decode(errors='replace').strip()
+    except (FileNotFoundError, ProcessLookupError):
+        event['process_exited_before_description'] = True
+    return event
+
+
+def surviving_descendants(monitor_pid):
+    """Re-snapshot AFTER poll/reap: a pre-poll snapshot may show the exited child."""
+    snapshot = process_snapshot()
+    owned = descendants(snapshot, monitor_pid)
+    live = {pid: info for pid, info in owned.items()
+            if pid != monitor_pid and info['state'] != 'Z'}
+    return snapshot, live
 
 
 def process_snapshot():
@@ -108,6 +157,7 @@ def main():
     start = time.monotonic()
     peak_rss = peak_scratch = peak_processes = 0
     cpu_totals = {}
+    affinity_events = []
     child = None
     violation = None
     returncode = None
@@ -132,11 +182,11 @@ def main():
                     except FileNotFoundError:
                         continue
                     for thread in threads:
-                        try:
-                            if not os.sched_getaffinity(int(thread.name)).issubset(cpus):
-                                violation = 'CPU_AFFINITY_ESCAPE'
-                        except ProcessLookupError:
-                            pass
+                        event = affinity_observation(pid, int(thread.name), cpus, info)
+                        if event.get('outside_expected') or event['classification'] != 'STABLE_OBSERVATION':
+                            affinity_events.append(event)
+                        if event.get('outside_expected') and event.get('stable_identity'):
+                            violation = 'CPU_AFFINITY_ESCAPE'
                 if rss > args.rss_bytes:
                     violation = 'AGGREGATE_RSS_LIMIT'
                 if scratch > args.scratch_bytes:
@@ -146,15 +196,15 @@ def main():
                 if interrupted:
                     violation = 'INTERRUPTED'
                 stream.write(json.dumps(dict(seconds=elapsed, rss_bytes=rss,
-                    scratch_bytes=scratch, processes=len(owned), violation=violation)) + '\n')
+                    scratch_bytes=scratch, processes=len(owned), violation=violation,
+                    affinity_events=affinity_events[-20:] if violation else [])) + '\n')
                 stream.flush()
                 returncode = child.poll()
-                live_children = [pid for pid, info in owned.items()
-                                 if pid != monitor_pid and info['state'] != 'Z']
                 if violation:
                     kill_owned(snapshot, monitor_pid)
                     break
                 if returncode is not None:
+                    snapshot, live_children = surviving_descendants(monitor_pid)
                     if live_children:
                         violation = 'UNEXPECTED_SURVIVING_DESCENDANTS'
                         kill_owned(snapshot, monitor_pid)
@@ -183,6 +233,7 @@ def main():
             peak_scratch_bytes=peak_scratch, initial_scratch_bytes=initial_scratch,
             peak_process_count_including_monitor=peak_processes,
             observed_cpu_seconds=sum(cpu_totals.values()), cpu_affinity=cpus,
+            affinity_events=affinity_events,
             rss_limit_bytes=args.rss_bytes, wall_limit_seconds=args.wall_seconds,
             scratch_limit_bytes=args.scratch_bytes, sample_seconds=args.sample_seconds,
             enforcement='Inherited thread affinity; sampled aggregate RSS/scratch/wall; SIGKILL owned descendants; subreaper',
