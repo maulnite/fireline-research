@@ -1,0 +1,60 @@
+{
+  "status": "FAIL",
+  "violation": "UNEXPECTED_SURVIVING_DESCENDANTS",
+  "returncode": 0,
+  "command": [
+    ".local/r0c/venv/bin/python",
+    "scripts/r0c_affinity_probe.py",
+    "numpy",
+    "duckdb"
+  ],
+  "elapsed_seconds": 0.9746636128984392,
+  "peak_aggregate_rss_bytes": 27262976,
+  "peak_scratch_bytes": 2940715008,
+  "initial_scratch_bytes": 2940710912,
+  "peak_process_count_including_monitor": 2,
+  "observed_cpu_seconds": 0.81,
+  "cpu_affinity": [
+    0,
+    1
+  ],
+  "affinity_events": [
+    {
+      "pid": 1989518,
+      "tid": 1989518,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        0,
+        1
+      ],
+      "timestamp_utc": "2026-11-10T12:32:38.224255+00:00",
+      "monotonic_seconds": 3460370.481476906,
+      "snapshot_process_start": 346036965,
+      "identity_before": {
+        "process_start": 346036965,
+        "thread_start": 346036965,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346036965,
+        "thread_start": 346036965,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": false,
+      "classification": "TASK_DISAPPEARED_DURING_OBSERVATION"
+    }
+  ],
+  "rss_limit_bytes": 8589934592,
+  "wall_limit_seconds": 30.0,
+  "scratch_limit_bytes": 42949672960,
+  "sample_seconds": 0.02,
+  "enforcement": "Inherited thread affinity; sampled aggregate RSS/scratch/wall; SIGKILL owned descendants; subreaper",
+  "sampling_limitation": "Not a kernel quota; transients between samples may be missed",
+  "child_maxrss_kib": 61440
+}

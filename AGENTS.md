@@ -29,8 +29,16 @@ Owner accepted R0-B technical reproduction and requested stricter PASS predicate
 
 Read the R0-C plan and `configs/r0c/plan.json` before further work. R0-C is **PLANNED_NOT_EXECUTED**. Read-only input preflight is permitted; isolated training dependency install, annual staging, all fitting and the legacy 12-trial search remain deferred to reviewed execution. Proposed runtime/version contract and compute/tolerances require review. Do not execute archived trainers, `.fit()`, optimization, or calibration refitting now. The verified processed-input 81-feature scope differs from raw-data reconstruction; keep historical limitations and temporal/spatial contracts explicit.
 
-## Active phase: R0-C execution attempt BLOCKED_PRETRAINING
+## R0-C execution attempt BLOCKED_PRETRAINING (historical)
 
 Owner explicitly approved the reviewed plan, Python3.12.12/sklearn1.8.0, original12-trial/31-tree/2-isotonic/1-logistic pipeline conditional on ALL preflights, and sequential merge commits for PR #1/#2. These merges are complete, history preserved; PR #3 remains open and retargeted to main. No further merge is authorized by this result-delivery step.
 
 Read `reports/r0c/execution_report.md` and `reports/r0c/execution/attempt_manifest.json`. Environment/native smoke and six guard tests passed, but actual staging triggered CPU_AFFINITY_ESCAPE before workspace creation. Following the owner's explicit Critical stop, no training, retry, scientific-contract workaround, or limit increase was attempted. Exact offending thread/mask/root cause remains unresolved. Do not treat this attempt as READY_TO_TRAIN or substitute old input preflight for missing annual staging verification. Resume only after resolving the blocker and passing all remaining gates; stop current work after the separate execution-result PR. Limits remain8CPU/64GiB aggregate RSS/4h training/40GiB scratch/0GPU. Keep2025 a historical development benchmark; no B0/new modeling.
+
+## Active phase: affinity diagnostics/staging only — stop for review
+
+Owner accepted PR #4's blocked status and explicitly authorized diagnosis, the smallest justified resource correction, tests and guarded staging retry, **without training, Optuna or fitting**. This latest restriction governs the current task regardless of earlier conditional training authorization. No merges authorized in this diagnostic task.
+
+Read `reports/r0c/affinity_diagnostics/README.md`. Actual stable escapes were traced to DuckDB1.4.3 default-connection TaskScheduler pinning during package import, not an assumed OpenMP cause. Use `scripts/r0c_duckdb.py` before package import for bounded preparation: threads2/memory1GB/pin_threads off, inherited CPU mask remains enforced. Guard logs exact PID/TID/masks/identities/timestamps and rechecks descendants after poll; real escapes remain fatal. Sampled RSS/scratch limitations persist.
+
+Failed attempt R0-C-20261110-01 and its reports remain immutable. New attempt R0-C-20261110-02-STAGING has verified19 read-only staged files and exhaustive annual equality, with zero affinity events.12 guard and7 comparison tests pass. Stop after separate PR for technical review; no training command or READY_TO_TRAIN claim. Keep datasets/weights/raw diagnostic logs outside Git,2025 a development benchmark, and source feature dtypes intact (2022–2025 contain mixed float64/float32; original trainer casts later).

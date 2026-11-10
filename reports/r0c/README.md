@@ -2,6 +2,8 @@
 
 Execution update: owner approved controlled execution, but actual staging failed CPU-affinity enforcement. **[Execution report](execution_report.md): BLOCKED_PRETRAINING**, zero fits/trials; no automatic retry. The plan artifacts below retain their original planning status/provenance.
 
+Subsequent diagnostic-only assignment: **[Affinity RCA and new staging attempt](affinity_diagnostics/README.md)** resolved the startup blocker and exhaustively verified staging under unchanged limits. Attempt01 remains unchanged; attempt02 is STAGING_VERIFIED_NO_TRAINING and stops for technical review.
+
 **Plan only; no training/HPO authorization.**
 
 - [Execution plan](execution_plan.md): original behavior, future commands, dependencies, artifact contract, proposed compute/tolerances, methodological limitations and blockers.

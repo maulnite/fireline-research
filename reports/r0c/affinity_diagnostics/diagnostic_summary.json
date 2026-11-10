@@ -1,0 +1,3119 @@
+{
+  "attempt_id": "R0-C-20261110-02-STAGING",
+  "preserved_failed_attempt_id": "R0-C-20261110-01",
+  "status": "AFFINITY_BLOCKER_RESOLVED_STAGING_VERIFIED_NO_TRAINING",
+  "code_commit": "df899b0418723d59e850df48da678e653eab63ff",
+  "captured_at_utc": "2026-11-10T12:46:59.769315+00:00",
+  "training_executed": false,
+  "optuna_trials": 0,
+  "model_fits": 0,
+  "dependency_versions_changed": false,
+  "diagnostic_cases": [
+    {
+      "case": "comparison_tests_final_resources",
+      "report": "comparison_tests_final_resources.json",
+      "status": "PASS",
+      "violation": null,
+      "returncode": 0,
+      "seconds": 0.9258315837942064,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "affinity_event_count": 0,
+      "stable_affinity_escapes": 0,
+      "phase_summaries": [],
+      "private_stdout_log": ".local/r0c/affinity_diagnostics/comparison_tests_final.log",
+      "private_stdout_sha256": "abb5a1c7a7e1d1938f259dfb932ced8f80ea2a2f81ca0a523996f1dc14d599d7"
+    },
+    {
+      "case": "comparison_tests_resources",
+      "report": "comparison_tests_resources.json",
+      "status": "PASS",
+      "violation": null,
+      "returncode": 0,
+      "seconds": 0.9355871761217713,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "affinity_event_count": 0,
+      "stable_affinity_escapes": 0,
+      "phase_summaries": [],
+      "private_stdout_log": ".local/r0c/affinity_diagnostics/comparison_tests.log",
+      "private_stdout_sha256": "0a1fb28ac32e7ec48f7450a997fb4d3827107f16bb12819b2409171065736db0"
+    },
+    {
+      "case": "configured_lowlevel",
+      "report": "configured_lowlevel.json",
+      "status": "PASS",
+      "violation": null,
+      "returncode": 0,
+      "seconds": 0.8571636863052845,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "affinity_event_count": 0,
+      "stable_affinity_escapes": 0,
+      "phase_summaries": [],
+      "private_stdout_log": ".local/r0c/affinity_diagnostics/configured_lowlevel.log",
+      "private_stdout_sha256": "5ce4adf65540aad6cef602b40bf96791fe6c5dfface0189ce8fa8dee22ca868e"
+    },
+    {
+      "case": "corrected_full_native",
+      "report": "corrected_full_native.json",
+      "status": "FAIL",
+      "violation": null,
+      "returncode": 1,
+      "seconds": 3.263231654651463,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "affinity_event_count": 0,
+      "stable_affinity_escapes": 0,
+      "phase_summaries": [
+        {
+          "phase": "baseline",
+          "pid": 1990023,
+          "monotonic": 3460664.162537026,
+          "thread_count": 1,
+          "distinct_thread_affinities": {
+            "[0, 1]": 1
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": false,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": []
+        },
+        {
+          "phase": "after_bounded_bootstrap",
+          "pid": 1990023,
+          "monotonic": 3460664.342737253,
+          "thread_count": 2,
+          "distinct_thread_affinities": {
+            "[0, 1]": 2
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so"
+          ]
+        },
+        {
+          "phase": "before_import:duckdb",
+          "pid": 1990023,
+          "monotonic": 3460664.343239816,
+          "thread_count": 2,
+          "distinct_thread_affinities": {
+            "[0, 1]": 2
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so"
+          ]
+        },
+        {
+          "phase": "after_import:duckdb",
+          "pid": 1990023,
+          "monotonic": 3460664.34374777,
+          "thread_count": 2,
+          "distinct_thread_affinities": {
+            "[0, 1]": 2
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so"
+          ]
+        },
+        {
+          "phase": "before_import:pyarrow",
+          "pid": 1990023,
+          "monotonic": 3460664.444396253,
+          "thread_count": 2,
+          "distinct_thread_affinities": {
+            "[0, 1]": 2
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so"
+          ]
+        },
+        {
+          "phase": "after_import:pyarrow",
+          "pid": 1990023,
+          "monotonic": 3460664.583213159,
+          "thread_count": 4,
+          "distinct_thread_affinities": {
+            "[0, 1]": 4
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so"
+          ]
+        },
+        {
+          "phase": "before_import:numpy",
+          "pid": 1990023,
+          "monotonic": 3460664.68436646,
+          "thread_count": 4,
+          "distinct_thread_affinities": {
+            "[0, 1]": 4
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so"
+          ]
+        },
+        {
+          "phase": "after_import:numpy",
+          "pid": 1990023,
+          "monotonic": 3460664.68538944,
+          "thread_count": 4,
+          "distinct_thread_affinities": {
+            "[0, 1]": 4
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so"
+          ]
+        },
+        {
+          "phase": "before_import:pandas",
+          "pid": 1990023,
+          "monotonic": 3460664.786469341,
+          "thread_count": 4,
+          "distinct_thread_affinities": {
+            "[0, 1]": 4
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so"
+          ]
+        },
+        {
+          "phase": "after_import:pandas",
+          "pid": 1990023,
+          "monotonic": 3460665.050570401,
+          "thread_count": 4,
+          "distinct_thread_affinities": {
+            "[0, 1]": 4
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so"
+          ]
+        },
+        {
+          "phase": "before_import:sklearn",
+          "pid": 1990023,
+          "monotonic": 3460665.153558781,
+          "thread_count": 4,
+          "distinct_thread_affinities": {
+            "[0, 1]": 4
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so"
+          ]
+        },
+        {
+          "phase": "after_import:sklearn",
+          "pid": 1990023,
+          "monotonic": 3460665.692320786,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[0, 1]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so"
+          ]
+        },
+        {
+          "phase": "before_import:xgboost",
+          "pid": 1990023,
+          "monotonic": 3460665.799353296,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[0, 1]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so"
+          ]
+        },
+        {
+          "phase": "after_import:xgboost",
+          "pid": 1990023,
+          "monotonic": 3460665.858627395,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[0, 1]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so"
+          ]
+        },
+        {
+          "phase": "before_import:lightgbm",
+          "pid": 1990023,
+          "monotonic": 3460665.964893181,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[0, 1]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so"
+          ]
+        },
+        {
+          "phase": "after_import:lightgbm",
+          "pid": 1990023,
+          "monotonic": 3460665.98864772,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[0, 1]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": true
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so",
+            "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0"
+          ]
+        },
+        {
+          "phase": "before_import:shap",
+          "pid": 1990023,
+          "monotonic": 3460666.094818636,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[0, 1]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": true
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so",
+            "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0"
+          ]
+        },
+        {
+          "phase": "after_import:shap",
+          "pid": 1990023,
+          "monotonic": 3460666.394728885,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[0, 1]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": true
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so",
+            "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0"
+          ]
+        },
+        {
+          "phase": "before_import:optuna",
+          "pid": 1990023,
+          "monotonic": 3460666.502815053,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[0, 1]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": true
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so",
+            "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0"
+          ]
+        },
+        {
+          "phase": "after_import:optuna",
+          "pid": 1990023,
+          "monotonic": 3460666.628288154,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[0, 1]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": true
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so",
+            "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0"
+          ]
+        },
+        {
+          "phase": "before_native_calls",
+          "pid": 1990023,
+          "monotonic": 3460666.737777573,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[0, 1]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": true
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so",
+            "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0"
+          ]
+        }
+      ],
+      "private_stdout_log": ".local/r0c/affinity_diagnostics/corrected_full_native.log",
+      "private_stdout_sha256": "704732d9c80ad7c39b7ce4b948fb2b728e7e1168745cc7b69962ca47d8358c1e"
+    },
+    {
+      "case": "corrected_full_native_v2",
+      "report": "corrected_full_native_v2.json",
+      "status": "PASS",
+      "violation": null,
+      "returncode": 0,
+      "seconds": 3.299705745652318,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "affinity_event_count": 0,
+      "stable_affinity_escapes": 0,
+      "phase_summaries": [
+        {
+          "phase": "baseline",
+          "pid": 1990164,
+          "monotonic": 3460716.530241558,
+          "thread_count": 1,
+          "distinct_thread_affinities": {
+            "[0, 1]": 1
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": false,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": []
+        },
+        {
+          "phase": "after_bounded_bootstrap",
+          "pid": 1990164,
+          "monotonic": 3460716.704070318,
+          "thread_count": 2,
+          "distinct_thread_affinities": {
+            "[0, 1]": 2
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so"
+          ]
+        },
+        {
+          "phase": "before_import:duckdb",
+          "pid": 1990164,
+          "monotonic": 3460716.704546521,
+          "thread_count": 2,
+          "distinct_thread_affinities": {
+            "[0, 1]": 2
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so"
+          ]
+        },
+        {
+          "phase": "after_import:duckdb",
+          "pid": 1990164,
+          "monotonic": 3460716.704929016,
+          "thread_count": 2,
+          "distinct_thread_affinities": {
+            "[0, 1]": 2
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so"
+          ]
+        },
+        {
+          "phase": "before_import:pyarrow",
+          "pid": 1990164,
+          "monotonic": 3460716.805540867,
+          "thread_count": 2,
+          "distinct_thread_affinities": {
+            "[0, 1]": 2
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so"
+          ]
+        },
+        {
+          "phase": "after_import:pyarrow",
+          "pid": 1990164,
+          "monotonic": 3460716.932610552,
+          "thread_count": 4,
+          "distinct_thread_affinities": {
+            "[0, 1]": 4
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so"
+          ]
+        },
+        {
+          "phase": "before_import:numpy",
+          "pid": 1990164,
+          "monotonic": 3460717.036180643,
+          "thread_count": 4,
+          "distinct_thread_affinities": {
+            "[0, 1]": 4
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so"
+          ]
+        },
+        {
+          "phase": "after_import:numpy",
+          "pid": 1990164,
+          "monotonic": 3460717.037176872,
+          "thread_count": 4,
+          "distinct_thread_affinities": {
+            "[0, 1]": 4
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so"
+          ]
+        },
+        {
+          "phase": "before_import:pandas",
+          "pid": 1990164,
+          "monotonic": 3460717.138324449,
+          "thread_count": 4,
+          "distinct_thread_affinities": {
+            "[0, 1]": 4
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so"
+          ]
+        },
+        {
+          "phase": "after_import:pandas",
+          "pid": 1990164,
+          "monotonic": 3460717.388899341,
+          "thread_count": 4,
+          "distinct_thread_affinities": {
+            "[0, 1]": 4
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so"
+          ]
+        },
+        {
+          "phase": "before_import:sklearn",
+          "pid": 1990164,
+          "monotonic": 3460717.492349785,
+          "thread_count": 4,
+          "distinct_thread_affinities": {
+            "[0, 1]": 4
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so"
+          ]
+        },
+        {
+          "phase": "after_import:sklearn",
+          "pid": 1990164,
+          "monotonic": 3460718.049483616,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[0, 1]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so"
+          ]
+        },
+        {
+          "phase": "before_import:xgboost",
+          "pid": 1990164,
+          "monotonic": 3460718.154956706,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[0, 1]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so"
+          ]
+        },
+        {
+          "phase": "after_import:xgboost",
+          "pid": 1990164,
+          "monotonic": 3460718.218838301,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[0, 1]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so"
+          ]
+        },
+        {
+          "phase": "before_import:lightgbm",
+          "pid": 1990164,
+          "monotonic": 3460718.325179146,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[0, 1]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so"
+          ]
+        },
+        {
+          "phase": "after_import:lightgbm",
+          "pid": 1990164,
+          "monotonic": 3460718.346873928,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[0, 1]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": true
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so",
+            "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0"
+          ]
+        },
+        {
+          "phase": "before_import:shap",
+          "pid": 1990164,
+          "monotonic": 3460718.453112049,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[0, 1]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": true
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so",
+            "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0"
+          ]
+        },
+        {
+          "phase": "after_import:shap",
+          "pid": 1990164,
+          "monotonic": 3460718.745503501,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[0, 1]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": true
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so",
+            "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0"
+          ]
+        },
+        {
+          "phase": "before_import:optuna",
+          "pid": 1990164,
+          "monotonic": 3460718.853463838,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[0, 1]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": true
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so",
+            "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0"
+          ]
+        },
+        {
+          "phase": "after_import:optuna",
+          "pid": 1990164,
+          "monotonic": 3460718.960568631,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[0, 1]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": true
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so",
+            "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0"
+          ]
+        },
+        {
+          "phase": "before_native_calls",
+          "pid": 1990164,
+          "monotonic": 3460719.075793254,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[0, 1]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": true
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so",
+            "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0"
+          ]
+        },
+        {
+          "phase": "after_native_calls",
+          "pid": 1990164,
+          "monotonic": 3460719.160542753,
+          "thread_count": 7,
+          "distinct_thread_affinities": {
+            "[0, 1]": 7
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": true
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so",
+            "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0"
+          ]
+        },
+        {
+          "phase": "complete",
+          "pid": 1990164,
+          "monotonic": 3460719.199937101,
+          "thread_count": 7,
+          "distinct_thread_affinities": {
+            "[0, 1]": 7
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": true
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so",
+            "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0"
+          ]
+        }
+      ],
+      "private_stdout_log": ".local/r0c/affinity_diagnostics/corrected_full_native_v2.log",
+      "private_stdout_sha256": "c1288c067d991aa5e1387a3c9b2568b82a39af1465588aeeb34ebd02a9b8780e"
+    },
+    {
+      "case": "corrected_nonzero_cpus",
+      "report": "corrected_nonzero_cpus.json",
+      "status": "PASS",
+      "violation": null,
+      "returncode": 0,
+      "seconds": 3.5479131820611656,
+      "cpu_affinity": [
+        2,
+        3
+      ],
+      "affinity_event_count": 0,
+      "stable_affinity_escapes": 0,
+      "phase_summaries": [
+        {
+          "phase": "baseline",
+          "pid": 1990198,
+          "monotonic": 3460720.626033164,
+          "thread_count": 1,
+          "distinct_thread_affinities": {
+            "[2, 3]": 1
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": false,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": []
+        },
+        {
+          "phase": "after_bounded_bootstrap",
+          "pid": 1990198,
+          "monotonic": 3460720.802059241,
+          "thread_count": 2,
+          "distinct_thread_affinities": {
+            "[2, 3]": 2
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so"
+          ]
+        },
+        {
+          "phase": "before_import:duckdb",
+          "pid": 1990198,
+          "monotonic": 3460720.802769488,
+          "thread_count": 2,
+          "distinct_thread_affinities": {
+            "[2, 3]": 2
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so"
+          ]
+        },
+        {
+          "phase": "after_import:duckdb",
+          "pid": 1990198,
+          "monotonic": 3460720.803438426,
+          "thread_count": 2,
+          "distinct_thread_affinities": {
+            "[2, 3]": 2
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so"
+          ]
+        },
+        {
+          "phase": "before_import:pyarrow",
+          "pid": 1990198,
+          "monotonic": 3460720.904453381,
+          "thread_count": 2,
+          "distinct_thread_affinities": {
+            "[2, 3]": 2
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so"
+          ]
+        },
+        {
+          "phase": "after_import:pyarrow",
+          "pid": 1990198,
+          "monotonic": 3460721.039465469,
+          "thread_count": 4,
+          "distinct_thread_affinities": {
+            "[2, 3]": 4
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so"
+          ]
+        },
+        {
+          "phase": "before_import:numpy",
+          "pid": 1990198,
+          "monotonic": 3460721.145654757,
+          "thread_count": 4,
+          "distinct_thread_affinities": {
+            "[2, 3]": 4
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so"
+          ]
+        },
+        {
+          "phase": "after_import:numpy",
+          "pid": 1990198,
+          "monotonic": 3460721.146695801,
+          "thread_count": 4,
+          "distinct_thread_affinities": {
+            "[2, 3]": 4
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so"
+          ]
+        },
+        {
+          "phase": "before_import:pandas",
+          "pid": 1990198,
+          "monotonic": 3460721.247752856,
+          "thread_count": 4,
+          "distinct_thread_affinities": {
+            "[2, 3]": 4
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so"
+          ]
+        },
+        {
+          "phase": "after_import:pandas",
+          "pid": 1990198,
+          "monotonic": 3460721.538620698,
+          "thread_count": 4,
+          "distinct_thread_affinities": {
+            "[2, 3]": 4
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so"
+          ]
+        },
+        {
+          "phase": "before_import:sklearn",
+          "pid": 1990198,
+          "monotonic": 3460721.641486393,
+          "thread_count": 4,
+          "distinct_thread_affinities": {
+            "[2, 3]": 4
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so"
+          ]
+        },
+        {
+          "phase": "after_import:sklearn",
+          "pid": 1990198,
+          "monotonic": 3460722.259744059,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[2, 3]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so"
+          ]
+        },
+        {
+          "phase": "before_import:xgboost",
+          "pid": 1990198,
+          "monotonic": 3460722.365996185,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[2, 3]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so"
+          ]
+        },
+        {
+          "phase": "after_import:xgboost",
+          "pid": 1990198,
+          "monotonic": 3460722.423970378,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[2, 3]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so"
+          ]
+        },
+        {
+          "phase": "before_import:lightgbm",
+          "pid": 1990198,
+          "monotonic": 3460722.530792966,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[2, 3]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so"
+          ]
+        },
+        {
+          "phase": "after_import:lightgbm",
+          "pid": 1990198,
+          "monotonic": 3460722.549829497,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[2, 3]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": true
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so",
+            "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0"
+          ]
+        },
+        {
+          "phase": "before_import:shap",
+          "pid": 1990198,
+          "monotonic": 3460722.655907514,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[2, 3]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": true
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so",
+            "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0"
+          ]
+        },
+        {
+          "phase": "after_import:shap",
+          "pid": 1990198,
+          "monotonic": 3460722.953367938,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[2, 3]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": true
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so",
+            "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0"
+          ]
+        },
+        {
+          "phase": "before_import:optuna",
+          "pid": 1990198,
+          "monotonic": 3460723.061381716,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[2, 3]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": true
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so",
+            "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0"
+          ]
+        },
+        {
+          "phase": "after_import:optuna",
+          "pid": 1990198,
+          "monotonic": 3460723.163119181,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[2, 3]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": true
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so",
+            "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0"
+          ]
+        },
+        {
+          "phase": "before_native_calls",
+          "pid": 1990198,
+          "monotonic": 3460723.275105472,
+          "thread_count": 5,
+          "distinct_thread_affinities": {
+            "[2, 3]": 5
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": true
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so",
+            "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0"
+          ]
+        },
+        {
+          "phase": "after_native_calls",
+          "pid": 1990198,
+          "monotonic": 3460723.442187066,
+          "thread_count": 7,
+          "distinct_thread_affinities": {
+            "[2, 3]": 7
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": true
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so",
+            "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0"
+          ]
+        },
+        {
+          "phase": "complete",
+          "pid": 1990198,
+          "monotonic": 3460723.478133024,
+          "thread_count": 7,
+          "distinct_thread_affinities": {
+            "[2, 3]": 7
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": true,
+            "duckdb": true,
+            "pyarrow": true,
+            "sklearn": true,
+            "xgboost": true,
+            "lightgbm": true
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so",
+            "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0"
+          ]
+        }
+      ],
+      "private_stdout_log": ".local/r0c/affinity_diagnostics/corrected_nonzero_cpus.log",
+      "private_stdout_sha256": "998169424c74679b8cebb5e6e316933f9c6f6746cb1b48509d14b653faddd89d"
+    },
+    {
+      "case": "duckdb_call_trace",
+      "report": "duckdb_call_trace.json",
+      "status": "FAIL",
+      "violation": "CPU_AFFINITY_ESCAPE",
+      "returncode": 0,
+      "seconds": 0.9073485881090164,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "affinity_event_count": 61,
+      "stable_affinity_escapes": 61,
+      "phase_summaries": [
+        {
+          "phase": "baseline",
+          "pid": 1989631,
+          "monotonic": 3460395.931464292,
+          "thread_count": 1,
+          "distinct_thread_affinities": {
+            "[0, 1]": 1
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": false,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": []
+        },
+        {
+          "phase": "before_import:duckdb",
+          "pid": 1989631,
+          "monotonic": 3460396.032466766,
+          "thread_count": 1,
+          "distinct_thread_affinities": {
+            "[0, 1]": 1
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": false,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": []
+        },
+        {
+          "phase": "after_import:duckdb",
+          "pid": 1989631,
+          "monotonic": 3460396.545957374,
+          "thread_count": 64,
+          "distinct_thread_affinities": {
+            "[0, 1]": 1,
+            "[0]": 1,
+            "[1]": 1,
+            "[2]": 1,
+            "[3]": 1,
+            "[4]": 1,
+            "[5]": 1,
+            "[6]": 1,
+            "[7]": 1,
+            "[8]": 1,
+            "[9]": 1,
+            "[10]": 1,
+            "[11]": 1,
+            "[12]": 1,
+            "[13]": 1,
+            "[14]": 1,
+            "[15]": 1,
+            "[16]": 1,
+            "[17]": 1,
+            "[18]": 1,
+            "[19]": 1,
+            "[20]": 1,
+            "[21]": 1,
+            "[22]": 1,
+            "[23]": 1,
+            "[24]": 1,
+            "[25]": 1,
+            "[26]": 1,
+            "[27]": 1,
+            "[28]": 1,
+            "[29]": 1,
+            "[30]": 1,
+            "[31]": 1,
+            "[32]": 1,
+            "[33]": 1,
+            "[34]": 1,
+            "[35]": 1,
+            "[36]": 1,
+            "[37]": 1,
+            "[38]": 1,
+            "[39]": 1,
+            "[40]": 1,
+            "[41]": 1,
+            "[42]": 1,
+            "[43]": 1,
+            "[44]": 1,
+            "[45]": 1,
+            "[46]": 1,
+            "[47]": 1,
+            "[48]": 1,
+            "[49]": 1,
+            "[50]": 1,
+            "[51]": 1,
+            "[52]": 1,
+            "[53]": 1,
+            "[54]": 1,
+            "[55]": 1,
+            "[56]": 1,
+            "[57]": 1,
+            "[58]": 1,
+            "[59]": 1,
+            "[60]": 1,
+            "[61]": 1,
+            "[62]": 1
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so"
+          ]
+        },
+        {
+          "phase": "complete",
+          "pid": 1989631,
+          "monotonic": 3460396.674511081,
+          "thread_count": 64,
+          "distinct_thread_affinities": {
+            "[0, 1]": 1,
+            "[0]": 1,
+            "[1]": 1,
+            "[2]": 1,
+            "[3]": 1,
+            "[4]": 1,
+            "[5]": 1,
+            "[6]": 1,
+            "[7]": 1,
+            "[8]": 1,
+            "[9]": 1,
+            "[10]": 1,
+            "[11]": 1,
+            "[12]": 1,
+            "[13]": 1,
+            "[14]": 1,
+            "[15]": 1,
+            "[16]": 1,
+            "[17]": 1,
+            "[18]": 1,
+            "[19]": 1,
+            "[20]": 1,
+            "[21]": 1,
+            "[22]": 1,
+            "[23]": 1,
+            "[24]": 1,
+            "[25]": 1,
+            "[26]": 1,
+            "[27]": 1,
+            "[28]": 1,
+            "[29]": 1,
+            "[30]": 1,
+            "[31]": 1,
+            "[32]": 1,
+            "[33]": 1,
+            "[34]": 1,
+            "[35]": 1,
+            "[36]": 1,
+            "[37]": 1,
+            "[38]": 1,
+            "[39]": 1,
+            "[40]": 1,
+            "[41]": 1,
+            "[42]": 1,
+            "[43]": 1,
+            "[44]": 1,
+            "[45]": 1,
+            "[46]": 1,
+            "[47]": 1,
+            "[48]": 1,
+            "[49]": 1,
+            "[50]": 1,
+            "[51]": 1,
+            "[52]": 1,
+            "[53]": 1,
+            "[54]": 1,
+            "[55]": 1,
+            "[56]": 1,
+            "[57]": 1,
+            "[58]": 1,
+            "[59]": 1,
+            "[60]": 1,
+            "[61]": 1,
+            "[62]": 1
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so"
+          ]
+        }
+      ],
+      "private_stdout_log": ".local/r0c/affinity_diagnostics/duckdb_call_trace.log",
+      "private_stdout_sha256": "34b74545fea35c5439eeb93ab52f1218f3cb82bb98c3810564c666d01860df06"
+    },
+    {
+      "case": "duckdb_only",
+      "report": "duckdb_only.json",
+      "status": "FAIL",
+      "violation": "UNEXPECTED_SURVIVING_DESCENDANTS",
+      "returncode": 0,
+      "seconds": 1.0086330231279135,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "affinity_event_count": 1,
+      "stable_affinity_escapes": 0,
+      "phase_summaries": [
+        {
+          "phase": "baseline",
+          "pid": 1989430,
+          "monotonic": 3460367.912742692,
+          "thread_count": 1,
+          "distinct_thread_affinities": {
+            "[0, 1]": 1
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": false,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": []
+        },
+        {
+          "phase": "before_import:duckdb",
+          "pid": 1989430,
+          "monotonic": 3460368.013610313,
+          "thread_count": 1,
+          "distinct_thread_affinities": {
+            "[0, 1]": 1
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": false,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": []
+        },
+        {
+          "phase": "after_import:duckdb",
+          "pid": 1989430,
+          "monotonic": 3460368.103634758,
+          "thread_count": 64,
+          "distinct_thread_affinities": {
+            "[0, 1]": 1,
+            "[0]": 1,
+            "[1]": 1,
+            "[2]": 1,
+            "[3]": 1,
+            "[4]": 1,
+            "[5]": 1,
+            "[6]": 1,
+            "[7]": 1,
+            "[8]": 1,
+            "[9]": 1,
+            "[10]": 1,
+            "[11]": 1,
+            "[12]": 1,
+            "[13]": 1,
+            "[14]": 1,
+            "[15]": 1,
+            "[16]": 1,
+            "[17]": 1,
+            "[18]": 1,
+            "[19]": 1,
+            "[20]": 1,
+            "[21]": 1,
+            "[22]": 1,
+            "[23]": 1,
+            "[24]": 1,
+            "[25]": 1,
+            "[26]": 1,
+            "[27]": 1,
+            "[28]": 1,
+            "[29]": 1,
+            "[30]": 1,
+            "[31]": 1,
+            "[32]": 1,
+            "[33]": 1,
+            "[34]": 1,
+            "[35]": 1,
+            "[36]": 1,
+            "[37]": 1,
+            "[38]": 1,
+            "[39]": 1,
+            "[40]": 1,
+            "[41]": 1,
+            "[42]": 1,
+            "[43]": 1,
+            "[44]": 1,
+            "[45]": 1,
+            "[46]": 1,
+            "[47]": 1,
+            "[48]": 1,
+            "[49]": 1,
+            "[50]": 1,
+            "[51]": 1,
+            "[52]": 1,
+            "[53]": 1,
+            "[54]": 1,
+            "[55]": 1,
+            "[56]": 1,
+            "[57]": 1,
+            "[58]": 1,
+            "[59]": 1,
+            "[60]": 1,
+            "[61]": 1,
+            "[62]": 1
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so"
+          ]
+        },
+        {
+          "phase": "complete",
+          "pid": 1989430,
+          "monotonic": 3460368.233377434,
+          "thread_count": 64,
+          "distinct_thread_affinities": {
+            "[0, 1]": 1,
+            "[0]": 1,
+            "[1]": 1,
+            "[2]": 1,
+            "[3]": 1,
+            "[4]": 1,
+            "[5]": 1,
+            "[6]": 1,
+            "[7]": 1,
+            "[8]": 1,
+            "[9]": 1,
+            "[10]": 1,
+            "[11]": 1,
+            "[12]": 1,
+            "[13]": 1,
+            "[14]": 1,
+            "[15]": 1,
+            "[16]": 1,
+            "[17]": 1,
+            "[18]": 1,
+            "[19]": 1,
+            "[20]": 1,
+            "[21]": 1,
+            "[22]": 1,
+            "[23]": 1,
+            "[24]": 1,
+            "[25]": 1,
+            "[26]": 1,
+            "[27]": 1,
+            "[28]": 1,
+            "[29]": 1,
+            "[30]": 1,
+            "[31]": 1,
+            "[32]": 1,
+            "[33]": 1,
+            "[34]": 1,
+            "[35]": 1,
+            "[36]": 1,
+            "[37]": 1,
+            "[38]": 1,
+            "[39]": 1,
+            "[40]": 1,
+            "[41]": 1,
+            "[42]": 1,
+            "[43]": 1,
+            "[44]": 1,
+            "[45]": 1,
+            "[46]": 1,
+            "[47]": 1,
+            "[48]": 1,
+            "[49]": 1,
+            "[50]": 1,
+            "[51]": 1,
+            "[52]": 1,
+            "[53]": 1,
+            "[54]": 1,
+            "[55]": 1,
+            "[56]": 1,
+            "[57]": 1,
+            "[58]": 1,
+            "[59]": 1,
+            "[60]": 1,
+            "[61]": 1,
+            "[62]": 1
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so"
+          ]
+        }
+      ],
+      "private_stdout_log": ".local/r0c/affinity_diagnostics/duckdb_only.log",
+      "private_stdout_sha256": "aa68b82e7fba0c0da68908a4e8eb6138303a3351fe1d2950be8d5731d43de214"
+    },
+    {
+      "case": "import_original_order",
+      "report": "import_original_order.json",
+      "status": "FAIL",
+      "violation": "CPU_AFFINITY_ESCAPE",
+      "returncode": -9,
+      "seconds": 0.9837507982738316,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "affinity_event_count": 61,
+      "stable_affinity_escapes": 61,
+      "phase_summaries": [
+        {
+          "phase": "baseline",
+          "pid": 1989264,
+          "monotonic": 3460291.890451792,
+          "thread_count": 1,
+          "distinct_thread_affinities": {
+            "[0, 1]": 1
+          },
+          "loaded_modules": {},
+          "native_mappings": []
+        },
+        {
+          "phase": "before_import:duckdb",
+          "pid": 1989264,
+          "monotonic": 3460291.990903622,
+          "thread_count": 1,
+          "distinct_thread_affinities": {
+            "[0, 1]": 1
+          },
+          "loaded_modules": {},
+          "native_mappings": []
+        },
+        {
+          "phase": "after_import:duckdb",
+          "pid": 1989264,
+          "monotonic": 3460292.084008517,
+          "thread_count": 64,
+          "distinct_thread_affinities": {
+            "[0, 1]": 1,
+            "[0]": 1,
+            "[1]": 1,
+            "[2]": 1,
+            "[3]": 1,
+            "[4]": 1,
+            "[5]": 1,
+            "[6]": 1,
+            "[7]": 1,
+            "[8]": 1,
+            "[9]": 1,
+            "[10]": 1,
+            "[11]": 1,
+            "[12]": 1,
+            "[13]": 1,
+            "[14]": 1,
+            "[15]": 1,
+            "[16]": 1,
+            "[17]": 1,
+            "[18]": 1,
+            "[19]": 1,
+            "[20]": 1,
+            "[21]": 1,
+            "[22]": 1,
+            "[23]": 1,
+            "[24]": 1,
+            "[25]": 1,
+            "[26]": 1,
+            "[27]": 1,
+            "[28]": 1,
+            "[29]": 1,
+            "[30]": 1,
+            "[31]": 1,
+            "[32]": 1,
+            "[33]": 1,
+            "[34]": 1,
+            "[35]": 1,
+            "[36]": 1,
+            "[37]": 1,
+            "[38]": 1,
+            "[39]": 1,
+            "[40]": 1,
+            "[41]": 1,
+            "[42]": 1,
+            "[43]": 1,
+            "[44]": 1,
+            "[45]": 1,
+            "[46]": 1,
+            "[47]": 1,
+            "[48]": 1,
+            "[49]": 1,
+            "[50]": 1,
+            "[51]": 1,
+            "[52]": 1,
+            "[53]": 1,
+            "[54]": 1,
+            "[55]": 1,
+            "[56]": 1,
+            "[57]": 1,
+            "[58]": 1,
+            "[59]": 1,
+            "[60]": 1,
+            "[61]": 1,
+            "[62]": 1
+          },
+          "loaded_modules": {},
+          "native_mappings": []
+        },
+        {
+          "phase": "before_import:pyarrow",
+          "pid": 1989264,
+          "monotonic": 3460292.186846333,
+          "thread_count": 64,
+          "distinct_thread_affinities": {
+            "[0, 1]": 1,
+            "[0]": 1,
+            "[1]": 1,
+            "[2]": 1,
+            "[3]": 1,
+            "[4]": 1,
+            "[5]": 1,
+            "[6]": 1,
+            "[7]": 1,
+            "[8]": 1,
+            "[9]": 1,
+            "[10]": 1,
+            "[11]": 1,
+            "[12]": 1,
+            "[13]": 1,
+            "[14]": 1,
+            "[15]": 1,
+            "[16]": 1,
+            "[17]": 1,
+            "[18]": 1,
+            "[19]": 1,
+            "[20]": 1,
+            "[21]": 1,
+            "[22]": 1,
+            "[23]": 1,
+            "[24]": 1,
+            "[25]": 1,
+            "[26]": 1,
+            "[27]": 1,
+            "[28]": 1,
+            "[29]": 1,
+            "[30]": 1,
+            "[31]": 1,
+            "[32]": 1,
+            "[33]": 1,
+            "[34]": 1,
+            "[35]": 1,
+            "[36]": 1,
+            "[37]": 1,
+            "[38]": 1,
+            "[39]": 1,
+            "[40]": 1,
+            "[41]": 1,
+            "[42]": 1,
+            "[43]": 1,
+            "[44]": 1,
+            "[45]": 1,
+            "[46]": 1,
+            "[47]": 1,
+            "[48]": 1,
+            "[49]": 1,
+            "[50]": 1,
+            "[51]": 1,
+            "[52]": 1,
+            "[53]": 1,
+            "[54]": 1,
+            "[55]": 1,
+            "[56]": 1,
+            "[57]": 1,
+            "[58]": 1,
+            "[59]": 1,
+            "[60]": 1,
+            "[61]": 1,
+            "[62]": 1
+          },
+          "loaded_modules": {},
+          "native_mappings": []
+        },
+        {
+          "phase": "after_import:pyarrow",
+          "pid": 1989264,
+          "monotonic": 3460292.316828925,
+          "thread_count": 66,
+          "distinct_thread_affinities": {
+            "[0, 1]": 3,
+            "[0]": 1,
+            "[1]": 1,
+            "[2]": 1,
+            "[3]": 1,
+            "[4]": 1,
+            "[5]": 1,
+            "[6]": 1,
+            "[7]": 1,
+            "[8]": 1,
+            "[9]": 1,
+            "[10]": 1,
+            "[11]": 1,
+            "[12]": 1,
+            "[13]": 1,
+            "[14]": 1,
+            "[15]": 1,
+            "[16]": 1,
+            "[17]": 1,
+            "[18]": 1,
+            "[19]": 1,
+            "[20]": 1,
+            "[21]": 1,
+            "[22]": 1,
+            "[23]": 1,
+            "[24]": 1,
+            "[25]": 1,
+            "[26]": 1,
+            "[27]": 1,
+            "[28]": 1,
+            "[29]": 1,
+            "[30]": 1,
+            "[31]": 1,
+            "[32]": 1,
+            "[33]": 1,
+            "[34]": 1,
+            "[35]": 1,
+            "[36]": 1,
+            "[37]": 1,
+            "[38]": 1,
+            "[39]": 1,
+            "[40]": 1,
+            "[41]": 1,
+            "[42]": 1,
+            "[43]": 1,
+            "[44]": 1,
+            "[45]": 1,
+            "[46]": 1,
+            "[47]": 1,
+            "[48]": 1,
+            "[49]": 1,
+            "[50]": 1,
+            "[51]": 1,
+            "[52]": 1,
+            "[53]": 1,
+            "[54]": 1,
+            "[55]": 1,
+            "[56]": 1,
+            "[57]": 1,
+            "[58]": 1,
+            "[59]": 1,
+            "[60]": 1,
+            "[61]": 1,
+            "[62]": 1
+          },
+          "loaded_modules": {},
+          "native_mappings": []
+        },
+        {
+          "phase": "before_import:numpy",
+          "pid": 1989264,
+          "monotonic": 3460292.419680215,
+          "thread_count": 66,
+          "distinct_thread_affinities": {
+            "[0, 1]": 3,
+            "[0]": 1,
+            "[1]": 1,
+            "[2]": 1,
+            "[3]": 1,
+            "[4]": 1,
+            "[5]": 1,
+            "[6]": 1,
+            "[7]": 1,
+            "[8]": 1,
+            "[9]": 1,
+            "[10]": 1,
+            "[11]": 1,
+            "[12]": 1,
+            "[13]": 1,
+            "[14]": 1,
+            "[15]": 1,
+            "[16]": 1,
+            "[17]": 1,
+            "[18]": 1,
+            "[19]": 1,
+            "[20]": 1,
+            "[21]": 1,
+            "[22]": 1,
+            "[23]": 1,
+            "[24]": 1,
+            "[25]": 1,
+            "[26]": 1,
+            "[27]": 1,
+            "[28]": 1,
+            "[29]": 1,
+            "[30]": 1,
+            "[31]": 1,
+            "[32]": 1,
+            "[33]": 1,
+            "[34]": 1,
+            "[35]": 1,
+            "[36]": 1,
+            "[37]": 1,
+            "[38]": 1,
+            "[39]": 1,
+            "[40]": 1,
+            "[41]": 1,
+            "[42]": 1,
+            "[43]": 1,
+            "[44]": 1,
+            "[45]": 1,
+            "[46]": 1,
+            "[47]": 1,
+            "[48]": 1,
+            "[49]": 1,
+            "[50]": 1,
+            "[51]": 1,
+            "[52]": 1,
+            "[53]": 1,
+            "[54]": 1,
+            "[55]": 1,
+            "[56]": 1,
+            "[57]": 1,
+            "[58]": 1,
+            "[59]": 1,
+            "[60]": 1,
+            "[61]": 1,
+            "[62]": 1
+          },
+          "loaded_modules": {},
+          "native_mappings": []
+        },
+        {
+          "phase": "after_import:numpy",
+          "pid": 1989264,
+          "monotonic": 3460292.424576012,
+          "thread_count": 66,
+          "distinct_thread_affinities": {
+            "[0, 1]": 3,
+            "[0]": 1,
+            "[1]": 1,
+            "[2]": 1,
+            "[3]": 1,
+            "[4]": 1,
+            "[5]": 1,
+            "[6]": 1,
+            "[7]": 1,
+            "[8]": 1,
+            "[9]": 1,
+            "[10]": 1,
+            "[11]": 1,
+            "[12]": 1,
+            "[13]": 1,
+            "[14]": 1,
+            "[15]": 1,
+            "[16]": 1,
+            "[17]": 1,
+            "[18]": 1,
+            "[19]": 1,
+            "[20]": 1,
+            "[21]": 1,
+            "[22]": 1,
+            "[23]": 1,
+            "[24]": 1,
+            "[25]": 1,
+            "[26]": 1,
+            "[27]": 1,
+            "[28]": 1,
+            "[29]": 1,
+            "[30]": 1,
+            "[31]": 1,
+            "[32]": 1,
+            "[33]": 1,
+            "[34]": 1,
+            "[35]": 1,
+            "[36]": 1,
+            "[37]": 1,
+            "[38]": 1,
+            "[39]": 1,
+            "[40]": 1,
+            "[41]": 1,
+            "[42]": 1,
+            "[43]": 1,
+            "[44]": 1,
+            "[45]": 1,
+            "[46]": 1,
+            "[47]": 1,
+            "[48]": 1,
+            "[49]": 1,
+            "[50]": 1,
+            "[51]": 1,
+            "[52]": 1,
+            "[53]": 1,
+            "[54]": 1,
+            "[55]": 1,
+            "[56]": 1,
+            "[57]": 1,
+            "[58]": 1,
+            "[59]": 1,
+            "[60]": 1,
+            "[61]": 1,
+            "[62]": 1
+          },
+          "loaded_modules": {},
+          "native_mappings": []
+        },
+        {
+          "phase": "before_import:pandas",
+          "pid": 1989264,
+          "monotonic": 3460292.532922705,
+          "thread_count": 66,
+          "distinct_thread_affinities": {
+            "[0, 1]": 3,
+            "[0]": 1,
+            "[1]": 1,
+            "[2]": 1,
+            "[3]": 1,
+            "[4]": 1,
+            "[5]": 1,
+            "[6]": 1,
+            "[7]": 1,
+            "[8]": 1,
+            "[9]": 1,
+            "[10]": 1,
+            "[11]": 1,
+            "[12]": 1,
+            "[13]": 1,
+            "[14]": 1,
+            "[15]": 1,
+            "[16]": 1,
+            "[17]": 1,
+            "[18]": 1,
+            "[19]": 1,
+            "[20]": 1,
+            "[21]": 1,
+            "[22]": 1,
+            "[23]": 1,
+            "[24]": 1,
+            "[25]": 1,
+            "[26]": 1,
+            "[27]": 1,
+            "[28]": 1,
+            "[29]": 1,
+            "[30]": 1,
+            "[31]": 1,
+            "[32]": 1,
+            "[33]": 1,
+            "[34]": 1,
+            "[35]": 1,
+            "[36]": 1,
+            "[37]": 1,
+            "[38]": 1,
+            "[39]": 1,
+            "[40]": 1,
+            "[41]": 1,
+            "[42]": 1,
+            "[43]": 1,
+            "[44]": 1,
+            "[45]": 1,
+            "[46]": 1,
+            "[47]": 1,
+            "[48]": 1,
+            "[49]": 1,
+            "[50]": 1,
+            "[51]": 1,
+            "[52]": 1,
+            "[53]": 1,
+            "[54]": 1,
+            "[55]": 1,
+            "[56]": 1,
+            "[57]": 1,
+            "[58]": 1,
+            "[59]": 1,
+            "[60]": 1,
+            "[61]": 1,
+            "[62]": 1
+          },
+          "loaded_modules": {},
+          "native_mappings": []
+        }
+      ],
+      "private_stdout_log": ".local/r0c/affinity_diagnostics/import_original_order.log",
+      "private_stdout_sha256": "da82e64f67e4db487d725380728c5b7db55ae53b9bbd9d4e980e39f6518b60dc"
+    },
+    {
+      "case": "lowlevel_only",
+      "report": "lowlevel_only.json",
+      "status": "PASS",
+      "violation": null,
+      "returncode": 0,
+      "seconds": 0.8899863548576832,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "affinity_event_count": 0,
+      "stable_affinity_escapes": 0,
+      "phase_summaries": [],
+      "private_stdout_log": ".local/r0c/affinity_diagnostics/lowlevel_only.log",
+      "private_stdout_sha256": "dc465b5e5ad6050e43eee4d4b8d137a48f094e44f9ead4b98e0dfb75356d6d60"
+    },
+    {
+      "case": "numpy_only",
+      "report": "numpy_only.json",
+      "status": "FAIL",
+      "violation": "UNEXPECTED_SURVIVING_DESCENDANTS",
+      "returncode": 0,
+      "seconds": 1.0078608389012516,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "affinity_event_count": 1,
+      "stable_affinity_escapes": 0,
+      "phase_summaries": [
+        {
+          "phase": "baseline",
+          "pid": 1989405,
+          "monotonic": 3460366.11473451,
+          "thread_count": 1,
+          "distinct_thread_affinities": {
+            "[0, 1]": 1
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": false,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": []
+        },
+        {
+          "phase": "before_import:numpy",
+          "pid": 1989405,
+          "monotonic": 3460366.215519464,
+          "thread_count": 1,
+          "distinct_thread_affinities": {
+            "[0, 1]": 1
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": false,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": []
+        },
+        {
+          "phase": "after_import:numpy",
+          "pid": 1989405,
+          "monotonic": 3460366.305078817,
+          "thread_count": 2,
+          "distinct_thread_affinities": {
+            "[0, 1]": 2
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": false,
+            "duckdb": false,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so"
+          ]
+        },
+        {
+          "phase": "complete",
+          "pid": 1989405,
+          "monotonic": 3460366.434954075,
+          "thread_count": 2,
+          "distinct_thread_affinities": {
+            "[0, 1]": 2
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": false,
+            "duckdb": false,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so"
+          ]
+        }
+      ],
+      "private_stdout_log": ".local/r0c/affinity_diagnostics/numpy_only.log",
+      "private_stdout_sha256": "fa64bd486feccd55daba4be267d69aaff867a888c7332c52fcb1e3d5a925854d"
+    },
+    {
+      "case": "numpy_then_duckdb",
+      "report": "numpy_then_duckdb.json",
+      "status": "FAIL",
+      "violation": "UNEXPECTED_SURVIVING_DESCENDANTS",
+      "returncode": 0,
+      "seconds": 0.9746636128984392,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "affinity_event_count": 1,
+      "stable_affinity_escapes": 0,
+      "phase_summaries": [
+        {
+          "phase": "baseline",
+          "pid": 1989518,
+          "monotonic": 3460369.692260571,
+          "thread_count": 1,
+          "distinct_thread_affinities": {
+            "[0, 1]": 1
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": false,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": []
+        },
+        {
+          "phase": "before_import:numpy",
+          "pid": 1989518,
+          "monotonic": 3460369.792886804,
+          "thread_count": 1,
+          "distinct_thread_affinities": {
+            "[0, 1]": 1
+          },
+          "loaded_modules": {
+            "numpy": false,
+            "pandas": false,
+            "duckdb": false,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": []
+        },
+        {
+          "phase": "after_import:numpy",
+          "pid": 1989518,
+          "monotonic": 3460369.878465416,
+          "thread_count": 2,
+          "distinct_thread_affinities": {
+            "[0, 1]": 2
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": false,
+            "duckdb": false,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so"
+          ]
+        },
+        {
+          "phase": "before_import:duckdb",
+          "pid": 1989518,
+          "monotonic": 3460369.979302699,
+          "thread_count": 2,
+          "distinct_thread_affinities": {
+            "[0, 1]": 2
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": false,
+            "duckdb": false,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so"
+          ]
+        },
+        {
+          "phase": "after_import:duckdb",
+          "pid": 1989518,
+          "monotonic": 3460370.049964961,
+          "thread_count": 65,
+          "distinct_thread_affinities": {
+            "[0, 1]": 2,
+            "[0]": 1,
+            "[1]": 1,
+            "[2]": 1,
+            "[3]": 1,
+            "[4]": 1,
+            "[5]": 1,
+            "[6]": 1,
+            "[7]": 1,
+            "[8]": 1,
+            "[9]": 1,
+            "[10]": 1,
+            "[11]": 1,
+            "[12]": 1,
+            "[13]": 1,
+            "[14]": 1,
+            "[15]": 1,
+            "[16]": 1,
+            "[17]": 1,
+            "[18]": 1,
+            "[19]": 1,
+            "[20]": 1,
+            "[21]": 1,
+            "[22]": 1,
+            "[23]": 1,
+            "[24]": 1,
+            "[25]": 1,
+            "[26]": 1,
+            "[27]": 1,
+            "[28]": 1,
+            "[29]": 1,
+            "[30]": 1,
+            "[31]": 1,
+            "[32]": 1,
+            "[33]": 1,
+            "[34]": 1,
+            "[35]": 1,
+            "[36]": 1,
+            "[37]": 1,
+            "[38]": 1,
+            "[39]": 1,
+            "[40]": 1,
+            "[41]": 1,
+            "[42]": 1,
+            "[43]": 1,
+            "[44]": 1,
+            "[45]": 1,
+            "[46]": 1,
+            "[47]": 1,
+            "[48]": 1,
+            "[49]": 1,
+            "[50]": 1,
+            "[51]": 1,
+            "[52]": 1,
+            "[53]": 1,
+            "[54]": 1,
+            "[55]": 1,
+            "[56]": 1,
+            "[57]": 1,
+            "[58]": 1,
+            "[59]": 1,
+            "[60]": 1,
+            "[61]": 1,
+            "[62]": 1
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so"
+          ]
+        },
+        {
+          "phase": "complete",
+          "pid": 1989518,
+          "monotonic": 3460370.177839644,
+          "thread_count": 65,
+          "distinct_thread_affinities": {
+            "[0, 1]": 2,
+            "[0]": 1,
+            "[1]": 1,
+            "[2]": 1,
+            "[3]": 1,
+            "[4]": 1,
+            "[5]": 1,
+            "[6]": 1,
+            "[7]": 1,
+            "[8]": 1,
+            "[9]": 1,
+            "[10]": 1,
+            "[11]": 1,
+            "[12]": 1,
+            "[13]": 1,
+            "[14]": 1,
+            "[15]": 1,
+            "[16]": 1,
+            "[17]": 1,
+            "[18]": 1,
+            "[19]": 1,
+            "[20]": 1,
+            "[21]": 1,
+            "[22]": 1,
+            "[23]": 1,
+            "[24]": 1,
+            "[25]": 1,
+            "[26]": 1,
+            "[27]": 1,
+            "[28]": 1,
+            "[29]": 1,
+            "[30]": 1,
+            "[31]": 1,
+            "[32]": 1,
+            "[33]": 1,
+            "[34]": 1,
+            "[35]": 1,
+            "[36]": 1,
+            "[37]": 1,
+            "[38]": 1,
+            "[39]": 1,
+            "[40]": 1,
+            "[41]": 1,
+            "[42]": 1,
+            "[43]": 1,
+            "[44]": 1,
+            "[45]": 1,
+            "[46]": 1,
+            "[47]": 1,
+            "[48]": 1,
+            "[49]": 1,
+            "[50]": 1,
+            "[51]": 1,
+            "[52]": 1,
+            "[53]": 1,
+            "[54]": 1,
+            "[55]": 1,
+            "[56]": 1,
+            "[57]": 1,
+            "[58]": 1,
+            "[59]": 1,
+            "[60]": 1,
+            "[61]": 1,
+            "[62]": 1
+          },
+          "loaded_modules": {
+            "numpy": true,
+            "pandas": false,
+            "duckdb": true,
+            "pyarrow": false,
+            "sklearn": false,
+            "xgboost": false,
+            "lightgbm": false
+          },
+          "native_mappings": [
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/_duckdb.cpython-312-x86_64-linux-gnu.so",
+            "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so"
+          ]
+        }
+      ],
+      "private_stdout_log": ".local/r0c/affinity_diagnostics/numpy_then_duckdb.log",
+      "private_stdout_sha256": "2eb210efd6ab27204a951b41a40faf8436a8b06173fb72f3857de7d2b66db1a8"
+    },
+    {
+      "case": "staging_02_resources",
+      "report": "staging_02_resources.json",
+      "status": "PASS",
+      "violation": null,
+      "returncode": 0,
+      "seconds": 67.79350450681522,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "affinity_event_count": 0,
+      "stable_affinity_escapes": 0,
+      "phase_summaries": [],
+      "private_stdout_log": ".local/r0c/affinity_diagnostics/staging_02.log",
+      "private_stdout_sha256": "a8b653a87041069ac357d2f68099ed151262ccb4ede1cb27bb93ab24fad14001"
+    },
+    {
+      "case": "verification_02_final_resources",
+      "report": "verification_02_final_resources.json",
+      "status": "PASS",
+      "violation": null,
+      "returncode": 0,
+      "seconds": 40.923315652646124,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "affinity_event_count": 0,
+      "stable_affinity_escapes": 0,
+      "phase_summaries": [],
+      "private_stdout_log": ".local/r0c/affinity_diagnostics/verification_02_final.log",
+      "private_stdout_sha256": "8365c56e45051890d68b8f731b43da0ff840252b80b1e0e1a732788845b06cc5"
+    },
+    {
+      "case": "verification_02_resources",
+      "report": "verification_02_resources.json",
+      "status": "FAIL",
+      "violation": null,
+      "returncode": 1,
+      "seconds": 7.495749917812645,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "affinity_event_count": 0,
+      "stable_affinity_escapes": 0,
+      "phase_summaries": [],
+      "private_stdout_log": ".local/r0c/affinity_diagnostics/verification_02.log",
+      "private_stdout_sha256": "97e8fe746f62ebe12d1dca5b21d5d69b51d3e51b93057b4740a0bea484a7f3b0"
+    }
+  ],
+  "root_cause": {
+    "classification": "REAL_NATIVE_AFFINITY_ESCAPE",
+    "library": "DuckDB 1.4.3",
+    "trigger": "duckdb Python package imports create a default connection through SQL type initialization",
+    "native_caller": "duckdb::TaskScheduler::RelaunchThreadsInternal(int)",
+    "mechanism": "AUTO pinning uses host hardware_concurrency >64 and assigns workers CPU indices starting at zero, ignoring inherited mask",
+    "host_logical_cpus": 256,
+    "cgroup_cpu_max": "6400000 100000",
+    "observed_default_worker_threads": 63,
+    "observed_process_threads_after_import": 64,
+    "first_stable_escape": {
+      "pid": 1989264,
+      "tid": 1989267,
+      "expected_cpu_affinity": [
+        0,
+        1
+      ],
+      "observed_cpu_affinity": [
+        2
+      ],
+      "timestamp_utc": "2026-11-10T12:31:20.382979+00:00",
+      "monotonic_seconds": 3460292.640199681,
+      "snapshot_process_start": 346029185,
+      "identity_before": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "identity_after": {
+        "process_start": 346029185,
+        "thread_start": 346029203,
+        "process_comm": "python",
+        "thread_comm": "python"
+      },
+      "stable_identity": true,
+      "outside_expected": true,
+      "classification": "STABLE_OBSERVATION",
+      "executable": "/home/nafisnaufal1426/or-fireline/.local/r0c/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12",
+      "command_line": ".local/r0c/venv/bin/python scripts/r0c_affinity_probe.py duckdb pyarrow numpy pandas sklearn xgboost lightgbm shap optuna --native-calls"
+    },
+    "numpy_openblas_openmp_in_causal_duckdb_only_probe": "not loaded; see phase mappings/modules and native call trace",
+    "upstream_sources": [
+      "https://github.com/duckdb/duckdb/blob/v1.4.3/src/parallel/task_scheduler.cpp",
+      "https://github.com/duckdb/duckdb/blob/v1.4.3/src/main/config.cpp"
+    ],
+    "trace_private_path": ".local/r0c/affinity_diagnostics/native_affinity_calls.log",
+    "trace_sha256": "e6f63663b0ef6522064d5f7c5bbb371df0d6ab984cce82f49f407c7f4cbe3cea",
+    "trace_affinity_call_count": 63
+  },
+  "corrections": [
+    "Configure bounded _duckdb default connection before importing duckdb, threads2/memory1GB/pin_threads off; preserve inherited CPU mask and keep escape fatal",
+    "Validate process/thread start identities around affinity syscall; classify vanished/reused tasks separately",
+    "Re-snapshot descendants after child.poll() reaps child to avoid false surviving-descendant reports"
+  ],
+  "diagnostic_development_failures": [
+    "Short initial probes encountered stale pre-poll false orphan reports; preserved, fixed and regression tested",
+    "First complete native probe had a temporary DuckDB connection lifetime error in diagnostic code; fixed by retaining context-managed connection, not a dependency/scientific change",
+    "First verifier wrongly asserted all source feature dtypes float32; source2022-2025 actually has62float64+19float32. Verifier now requires exact source dtype; datasets unchanged; downcast-rejection regression test added"
+  ],
+  "tests": {
+    "watchdog_tests": 12,
+    "staging_comparison_tests": 7,
+    "status": "PASS",
+    "watchdog_log_sha256": "c9b916e4daf2965fcc20fa788f9c14c9efd3888cb4f0a259e442b5017b81c43b",
+    "comparison_log_sha256": "abb5a1c7a7e1d1938f259dfb932ced8f80ea2a2f81ca0a523996f1dc14d599d7"
+  },
+  "checks": {
+    "failed_attempt_reports_preserved_byte_for_byte": true,
+    "original_plan_and_lock_preserved": true,
+    "original_stored_model_hashes_verified": [
+      {
+        "source": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/models/fireline_optimized_v3_base.joblib",
+        "sha256": "c5ef2ba3cb8d3f04848d9263b1a94042b230ceaad502f654cfcdbdcf81ee6e1f"
+      },
+      {
+        "source": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/models/context_recalibrator_v4.joblib",
+        "sha256": "91053247eb8b860f73b0cd0c89d380b9a07500b51281ac0b6ab1ecf0a6caabd8"
+      }
+    ],
+    "all39_sources_hash_match": true,
+    "limits_weakened": false
+  },
+  "file_sha256": {
+    "scripts/r0c_resource_guard.py": "9ffb42c6a0efdb98e2900a96a7fb8c1daeaf0bd1e876b45d21c373be0fdffcf9",
+    "scripts/r0c_duckdb.py": "131ab510e4c94ac940fb9aa60b1386ec0db292946e8cca8bb284636919a376e1",
+    "scripts/r0c_prepare_inputs.py": "69b797c0ae555edbb8b52e2940f9171ad47532f3faca376b3414ecd208f0c1a8",
+    "scripts/r0c_affinity_probe.py": "e67e212e5a7d845023a1e4006fa2a9833d6c900ac5d38019fd518a0022c8118d",
+    "scripts/r0c_affinity_trace.c": "8863648dd073dda776cd4cafe296e65c67d6abbc8d142de57d673bbccfc527d3",
+    "scripts/r0c_verify_staging.py": "fde033dbf46d6db9a0195b6013627a34ccb215caffe7dff8e12fb8f0682cf5e3",
+    "configs/r0c/staging_attempt_02.json": "3594b864903f45211fea16191b3b01683cfc2dff2ef5300749d9d8526d72cbc0"
+  }
+}

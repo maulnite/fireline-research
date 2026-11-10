@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "violation": null,
+  "returncode": 0,
+  "command": [
+    ".local/r0c/venv/bin/python",
+    "scripts/r0c_affinity_probe.py",
+    "--bootstrap",
+    "duckdb",
+    "pyarrow",
+    "numpy",
+    "pandas",
+    "sklearn",
+    "xgboost",
+    "lightgbm",
+    "shap",
+    "optuna",
+    "--native-calls"
+  ],
+  "elapsed_seconds": 3.299705745652318,
+  "peak_aggregate_rss_bytes": 329252864,
+  "peak_scratch_bytes": 2941317120,
+  "initial_scratch_bytes": 2941218816,
+  "peak_process_count_including_monitor": 2,
+  "observed_cpu_seconds": 4.7299999999999995,
+  "cpu_affinity": [
+    0,
+    1
+  ],
+  "affinity_events": [],
+  "rss_limit_bytes": 8589934592,
+  "wall_limit_seconds": 60.0,
+  "scratch_limit_bytes": 42949672960,
+  "sample_seconds": 0.02,
+  "enforcement": "Inherited thread affinity; sampled aggregate RSS/scratch/wall; SIGKILL owned descendants; subreaper",
+  "sampling_limitation": "Not a kernel quota; transients between samples may be missed",
+  "child_maxrss_kib": 323032
+}

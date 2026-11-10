@@ -1,0 +1,80 @@
+{
+  "plan_id": "R0-C-20261110-01",
+  "plan_sha256": "88315d9a6094a7682195c0e55016aa613574300f84f9991b9d9daff04baa7d15",
+  "attempt_id": "R0-C-20261110-02-STAGING",
+  "status": "INPUT_PREFLIGHT_PASS",
+  "training_executed": false,
+  "training_dependencies_installed_by_this_script": false,
+  "checked_sha256_files": 39,
+  "feature_count": 81,
+  "years": [
+    {
+      "rows": 1712215,
+      "unique_keys": 1712215,
+      "grids": 4691,
+      "eligible_rows": 1712215,
+      "eligible_positives": 7833,
+      "invalid_rows": 0,
+      "year": 2021
+    },
+    {
+      "rows": 1712215,
+      "unique_keys": 1712215,
+      "grids": 4691,
+      "eligible_rows": 1712215,
+      "eligible_positives": 7498,
+      "invalid_rows": 0,
+      "year": 2022
+    },
+    {
+      "rows": 1712215,
+      "unique_keys": 1712215,
+      "grids": 4691,
+      "eligible_rows": 1688760,
+      "eligible_positives": 28717,
+      "invalid_rows": 0,
+      "year": 2023
+    },
+    {
+      "rows": 1716906,
+      "unique_keys": 1716906,
+      "grids": 4691,
+      "eligible_rows": 1707524,
+      "eligible_positives": 15393,
+      "invalid_rows": 0,
+      "year": 2024
+    },
+    {
+      "rows": 1712215,
+      "unique_keys": 1712215,
+      "grids": 4691,
+      "eligible_rows": 1712215,
+      "eligible_positives": 12492,
+      "invalid_rows": 0,
+      "year": 2025
+    }
+  ],
+  "released_baseline": [
+    {
+      "period": "validation",
+      "rows": 1707524,
+      "key_label_mismatches": 0,
+      "invalid_probabilities": 0,
+      "column": "probability"
+    },
+    {
+      "period": "test",
+      "rows": 1712215,
+      "key_label_mismatches": 0,
+      "invalid_probabilities": 0,
+      "column": "probability"
+    }
+  ],
+  "source_mutations": 0,
+  "staging_executed": true,
+  "duckdb": "1.4.3",
+  "cpu_affinity_count": 2,
+  "duckdb_memory_limit": "1GB",
+  "staging_manifest_sha256": "e6eb8477cbcef2b2f1d07170a4c1af68ec64d3355a6bbabdb95d79e93ffee253",
+  "elapsed_seconds": 67.15333315311
+}
