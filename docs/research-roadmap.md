@@ -1,6 +1,6 @@
-# Research roadmap — planned, not executed
+# Research roadmap
 
-Tanggal: 2026-11-10. Saat ini hanya Phase 0; setiap fase berikut perlu review.
+Tanggal: 2026-11-10. R0-C historical procedural reproduction diterima, dengan numerical discrepancies retained. B0 dan E01–E06 belum dieksekusi; setiap langkah memerlukan review/otorisasi sesuai scope.
 
 | ID | Rencana |
 |---|---|
@@ -24,3 +24,9 @@ R0-B has passed owner technical review; [PASS-gate hardening](../reports/r0b/pas
 R0-C execution was subsequently approved conditionally. The [actual attempt](../reports/r0c/execution_report.md) installed the isolated approved runtime and passed native smoke/guard unit tests, then stopped on CPU_AFFINITY_ESCAPE during staging. Status BLOCKED_PRETRAINING: no fit/trial, annual derivative, or training metric. PR #1/#2 merged as authorized; PR #3 remains separate. Resolve enforcement and all remaining readiness gates before any resumed execution; do not start B0/new experiments.
 
 Latest diagnostic-only assignment resolved the DuckDB startup-affinity blocker and verified19 read-only staged artifacts in **R0-C-20261110-02-STAGING**. See [RCA/staging report](../reports/r0c/affinity_diagnostics/README.md). Historical attempt01 remains blocked and unchanged; no training/HPO/fitting was performed. The current task stops for technical review and does not advance to B0 or new modeling.
+
+## Current handoff
+
+Training03 completed once under approved limits and owner accepted its procedural reproduction. [Final numerical investigation](../reports/r0c/forensics_04/README.md) is closed with producer-level discrepancies retained; no full numerical parity claim. Earlier progress paragraphs above describe prior task boundaries, not current execution state.
+
+[B0 Verified Baseline evaluation protocol](b0/evaluation_protocol.md), ID B0-PROTOCOL-20261110-01, is proposed only: temporal folds, as-of availability, train-only preprocessing, buffered province transfer, new-hotspot/unknown-coverage groups, fixed Top-K and forecast-vintage gates. Raw lineage, observation opportunity, forecast archive and independent-holdout registration are still prerequisites. No B0 or E01–E06 training, new search or automatic merge is authorized.

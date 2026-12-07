@@ -1,0 +1,61 @@
+{
+  "investigation_id": "R0-C-20261110-04-FORENSICS",
+  "parent_training_id": "R0-C-20261110-03-TRAIN",
+  "decision": "HISTORICAL_PROCEDURAL_REPRODUCTION_ACCEPTED_WITH_NUMERICAL_DISCREPANCIES_RETAINED",
+  "investigation_status": "CLOSED_UNRESOLVED_AT_PRODUCER_LEVEL",
+  "full_numerical_parity": false,
+  "confirmed": [
+    {
+      "finding": "Identical raw scores and knot float32 payloads; in-memory joblib round-trip reproduces current public predictions, not archival calibrated values.",
+      "evidence": "calibration.json"
+    },
+    {
+      "finding": "2025alert additions1205 =1085 unchanged-score boundary reclassifications +120 score-and-boundary changes; +81TP/+1124FP, zero removals.",
+      "evidence": "calibration.json"
+    },
+    {
+      "finding": "All24candidate AP values are exactly reproduced from immutable validation inputs/models. Only12ranker-containing candidates differ from archived AP; raw ranker1195517unique scores collapse to202calibrated scores.",
+      "evidence": "candidates.json"
+    },
+    {
+      "finding": "Official1.9.0 prediction/serialization method ASTs match local1.8.0 for four methods; direct version-blame unsupported.",
+      "evidence": "upstream_source_comparison.json"
+    }
+  ],
+  "supported_hypotheses": [
+    {
+      "hypothesis": "Finite-precision interpolation expression and tie splitting can affect archived calibrated values and candidate AP.",
+      "evidence": "Convex float32 endpoint formula yields plateau rounding and changes ranker AP discrepancy from0.00128445 to0.00036813, but leaves355809test score mismatches and106fixed-old-threshold mismatches; not a reconstruction or approved replacement."
+    }
+  ],
+  "unresolved": [
+    "Exact original producer NumPy/SciPy/runtime code and transient interpolation state",
+    "Archived ranker/component score vectors were not preserved in reviewed artifact set",
+    "Exact arithmetic/provenance explaining every archival calibrated value and12candidate AP differences"
+  ],
+  "ruled_out_or_unsupported": [
+    "Input/artifact hash corruption during this investigation:165hashes match before/after,166includingnewcache in addendum",
+    "Trial/hyperparameter/native booster drift as explanation: existing accepted reproduction matches these",
+    "Serialization round-trip in current runtime as a repair: unchanged predictions",
+    "A simple float64 input, slope/FMA/right-endpoint/NumPy interpolation or tested convex formula as complete explanation",
+    "Assuming OpenMP/sklearn/SciPy cause from version metadata alone"
+  ],
+  "no_fits_or_hpo": true,
+  "canonical_artifacts_modified": false,
+  "thresholds_or_comparison_tolerances_changed": false,
+  "resource_use": {
+    "guarded_wall_seconds_total": 88.94654358550906,
+    "cpu_limit_each": 2,
+    "rss_limit_each_bytes": 8589934592,
+    "max_peak_rss_bytes": 1973424128,
+    "scratch_limit_bytes": 42949672960,
+    "wall_budget_seconds": 1200,
+    "guard_statuses": [
+      "PASS",
+      "PASS"
+    ],
+    "gpu_count": 0,
+    "affinity_events": []
+  },
+  "stop": "Review forensic closure, proposed B0 protocol and README; no B0 execution or merge authorized"
+}

@@ -1,0 +1,720 @@
+{
+  "investigation_id": "R0-C-20261110-04-FORENSICS",
+  "parent_training_id": "R0-C-20261110-03-TRAIN",
+  "scope": "PREDICTION_ONLY_FORENSICS",
+  "owner_decision": "Historical procedural reproduction accepted; numerical parity not claimed. One bounded forensic follow-up and B0 protocol planning only.",
+  "training_authorized": false,
+  "b0_training_authorized": false,
+  "frozen_at_utc": "2026-11-10T15:07:48.106483+00:00",
+  "training_workspace": ".local/r0c/runs/R0-C-20261110-03-TRAIN",
+  "report_dir": "reports/r0c/forensics_04",
+  "private_dir": ".local/r0c/forensics_04",
+  "limits": {
+    "cpus": 2,
+    "rss_bytes": 8589934592,
+    "wall_seconds": 1200,
+    "scratch_bytes": 42949672960,
+    "gpu": 0
+  },
+  "historical_comparison_tolerance": {
+    "score_atol": 1e-06,
+    "score_rtol": 0,
+    "allowed_alert_mismatches": 0,
+    "allowed_daily_capture_mismatches": 0,
+    "params_trials_blend_drift": "report unresolved numerical discrepancy, never force archived selection"
+  },
+  "boundary_neighborhood_radii_float32_ulps": [
+    0,
+    1,
+    2,
+    8,
+    32
+  ],
+  "fixed_calibration_probes": [
+    "archived_public",
+    "reproduced_public",
+    "public_float64_input",
+    "scipy_float64_input",
+    "numpy_float64_interpolation",
+    "one_round_multiply_add",
+    "right_endpoint",
+    "in_memory_serialization_roundtrip"
+  ],
+  "candidate_probes": [
+    "public",
+    "numpy_float64"
+  ],
+  "candidate_scope": "Reconstruct existing24 validation2024 candidates only; no new winner/threshold/weight selection",
+  "batch_rows": 32768,
+  "tests": "3 numerical fixtures PASS; no estimator fitting",
+  "code_sha256": {
+    "scripts/r0c_forensics.py": "fa28e155adfe042fd60879323cc11429ea8ea3e40a0c579293a1b12dfc581800",
+    "scripts/r0c_compare_training.py": "8706a8a681c3ed954a37c2a926d9d4181043511559068b9101229fc41c9fa2a4",
+    "scripts/r0c_observe_entrypoint.py": "96ff0753446f6a51ae3552ebe1dce89661bf0d9a04dd8bd07fa99b84503b10e8",
+    "scripts/r0c_resource_guard.py": "9ffb42c6a0efdb98e2900a96a7fb8c1daeaf0bd1e876b45d21c373be0fdffcf9",
+    "tests/test_r0c_forensics.py": "7399a05ad4c1567881c2c0ae8e9f333ae23d5230978a8ae2b9d5e2f7c7d34e88"
+  },
+  "immutable_files": [
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/explainability/permutation_importance.csv",
+      "sha256": "67e04442d6a3519c9e45f104f8659b178fd33f8ec1afc695295f71d71b50c847"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/explainability/shap_global_importance.csv",
+      "sha256": "2ba52be535a1d9e1068d42ca9a51ae210fb5a9e9f938a619bcf37daa4562bc6f"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/models/fireline_optimized_challenger.joblib",
+      "sha256": "38bdfc7faf4c49fd5b0d6cfb1b40c43fe29875cf905d08d8e649f1167277d73f"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/models/xgb_tuned_challenger.ubj",
+      "sha256": "054b390beb161e2bc8fe3e99dfd59d6b8693490265a9f6e63a3a999ac46baa73"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/predictions/test_predictions.parquet",
+      "sha256": "c5021f80feb4ed5e2a0ff9a16a49040c091c73fdcdaef84ed29238ce334e05ca"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/predictions/validation_predictions.parquet",
+      "sha256": "4d717dfaf8535b3551d843bd25790fba515a12516d2f724c0fff034254e13a5e"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/ablation_test.csv",
+      "sha256": "ddbc5eaf183f952e3028df2fe871ae54b4a86c08d2eb5a68f4b4cf35cfa42d1d"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/best_params.json",
+      "sha256": "0f64b51a7deec1ca36f6ca2852e188f7f384bbf13b05a3dbb381b24b886f9c81"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/optuna_trials.csv",
+      "sha256": "06eb050c7c8799fefa0ed1650912ebfe23671bbe7cf659b19755a96bebebbb99"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/qa_report.json",
+      "sha256": "f634cb8ee36d199cea1c523c64a389c58524bf7cc04245090245154d739b4122"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/run_metadata.json",
+      "sha256": "a756e0e562d61079eb36dc931f55f4f3c9ae0fa83845c2fce41b9a4b096836aa"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/spatial_holdout_comparison.csv",
+      "sha256": "176495ac88fa9a9fe21a73b00d9ad3cd72ac81a0b8eb27e3fcc23e0dc4b17708"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/test_alert_budget.csv",
+      "sha256": "1f7804e1c7715a77580af7bac11b895c058a7ed50807664e7cb080e9d990dd79"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/test_metrics.csv",
+      "sha256": "1f7218a70bac2c444ee398ecf3d6e1049a9660992cbb116e40a98e053a0e5a09"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/test_metrics_by_province.csv",
+      "sha256": "13756506286adc963d3168efc6245ee348294f0f03c8a5a18da052b79e13e83a"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/validation_candidate_comparison.csv",
+      "sha256": "f85e430ab1e29f974ea911f2de25530ff90018b3aeae126a14ef6cee38ba3105"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/temporal/models/context_recalibrator_v4.joblib",
+      "sha256": "d929868bb36f6b90f49dbc86e716eaa380fb6abd63f64ef1ea12f9beba837d62"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/temporal/predictions/test_context_recalibrated_predictions.parquet",
+      "sha256": "c59659b499b182f0cdae98f4c60ba7a850d3c0aacd82651df68e52160c565363"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/temporal/reports/posthoc_context_recalibration_metadata.json",
+      "sha256": "d8af196ad7773bc9582d2c1c41991146f4492035a0bee1b3d1f5050a49738cb7"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/temporal/reports/posthoc_context_recalibration_test.csv",
+      "sha256": "fffd5e8cf550a207fb543bf2c47d462e32672036bd6c19283148d9497d5c51a0"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/temporal/reports/v3_v4_recall_by_subtype.csv",
+      "sha256": "a8fb3da94a9423a02c0d8b96a30d88e3f381bf71369c44c35f90f24d69fdb804"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/comparison_final_details/base_development_2025_daily_top_k.json",
+      "sha256": "3bd9d87150d6aa4ba19f0a3a1fd12a4765878790951991b5f90eef5486b5e2d3"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/comparison_final_details/temporal_development_2025_daily_top_k.json",
+      "sha256": "23de3a123df4d3d832b1b50119eef8f823b79d323cacdcad5baa570e80c730c7"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/logs/base_fits.jsonl",
+      "sha256": "646c6400bd45d4a66c051e70332626dac1d92701f3f748902fd7b7752c90117f"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/logs/base_observation.json",
+      "sha256": "1286b4362234de7d25fa645c69dbdbe68d84373f47b3993149996dff3134804c"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/logs/base_training.log",
+      "sha256": "e539b6bf1ee7bbc137c5f2110db009c3bd21bdac49ffd60a27379d7ed1d7dc8e"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/logs/calibration_diagnostic_samples.jsonl",
+      "sha256": "eda8fcc8a3a4c4d42eebc364494abdc411b2ff5339032dfe1b9d97e3ccb6ab34"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/logs/comparison_final_samples.jsonl",
+      "sha256": "eb10fce086f12e7f1be3bac6c89f3b5e4e45bcf46dd733875944c96668ea5945"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/logs/comparison_final_tests.log",
+      "sha256": "1056c9d1b811284b46f7e1f2348b99e5ec93a1bb81bc5ae4292ac292567a1613"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/logs/comparison_samples.jsonl",
+      "sha256": "37ebac77bc64d0b0e44a72b2501f976a09ea08fed2fc70e3cf4978c98c2039f8"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/logs/interpolation_precision_samples.jsonl",
+      "sha256": "ab6d55bc7d75d9cbac97469c4412e44818296523025e575251fea671a365ade9"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/logs/pipeline_guard.log",
+      "sha256": "a286df70f461f0c9c17257180da0d933050a8d626b191d6a62cf134a3bb22196"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/logs/post_run_integrity_samples.jsonl",
+      "sha256": "3bbebe56feb5467ab71097991965a5bb7488254e3477681f9048bc57943b58f5"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/logs/temporal_fits.jsonl",
+      "sha256": "5bc191382a14764e48b858cfe263369674a476723fe7a8fb9675c0560c032315"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/logs/temporal_observation.json",
+      "sha256": "b88bafe97b7a9eb649f0705259c880135606a1ac875ab47b70b638b946956453"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/logs/temporal_training.log",
+      "sha256": "561fccbdb445202921c60f12b7f6516952c59b498e46ffeb3b1bf3c47bdd35fb"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/logs/training_resource_samples.jsonl",
+      "sha256": "917c1de5a8c3ea242b9c931f1a8d7c6c686fe0844c360a4d27f90dab4b8208c5"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/TRAINING_STARTED.json",
+      "sha256": "db77c58c18f0cffbe9979b08301a29607c3f1f0c3a47034cb0e8f7a83e5c5875"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/pipeline_completed.json",
+      "sha256": "8daf8dade0097b82334330755d6a4a586ff8562f097cafdd0900a62bcb17d601"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/pipeline_stages.json",
+      "sha256": "ed62a1d5e36a731ceb896cd4461a3184578bbb1367e738d163db02e76d1a7a1e"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/new_base_to_temporal_lineage.json",
+      "sha256": "44f05b6119c8dd702411e272b4d9760bb57cd72b843ab7c10c088fce0855261b"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/scripts/train_optimized_challenger.py",
+      "sha256": "03fad240992dc81501566574780be22ecb2f57a22ba6a18289edebdd77ccd7a8"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/reports_challenger/feature_manifest.json",
+      "sha256": "f01dc9c5dfcd455b5cef6353673a335a2e239aa2b189712019cf380deab7e3e7"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/data/processed/predictions/validation_predictions.parquet",
+      "sha256": "548bba4619dc2b4b62d9945263c105ac8180415010721775e2b6f7d404c041bd"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/data/processed/predictions/test_predictions.parquet",
+      "sha256": "163122c120d44f3d83e10a7e3df1355be1968f7e1e4ed2bb1017932521786c1f"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/temporal/scripts/posthoc_context_recalibration.py",
+      "sha256": "9861439edfd581c95a6afe1d7d0117c89078fd87ae718e7fd9435160295da4d4"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/temporal/scripts/analyze_new_vs_recurrent.py",
+      "sha256": "8c4a47cf76e342374feab3ba748e469b4aad5dc736f2476b19ff6974d386ec74"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/temporal/data/context/target_2023.parquet",
+      "sha256": "de43f446e8c96a6c9956a1cffffe48efa32a341ffa5f88df4fcb30c7a52eb1b0"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/temporal/data/raw/master_grid/kalimantan_grid_0p1deg.csv",
+      "sha256": "5e2b159bfcfd13ef9366cec1bc0add3238af42d5014f117c289fd4ba4dd4f747"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/reference/base/best_params.json",
+      "sha256": "0f64b51a7deec1ca36f6ca2852e188f7f384bbf13b05a3dbb381b24b886f9c81"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/reference/base/optuna_trials.csv",
+      "sha256": "3e284bf852a1e65cc9a29fe75823830b5f98e0883bb1733a2933b3138777f862"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/reference/base/test_metrics.csv",
+      "sha256": "6e5132205a70ccf995039065739de0318cba79c0edb30c004f4a0fafff22d9c3"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/reference/base/validation_candidate_comparison.csv",
+      "sha256": "f1946af777e4ac8e6d8f73726ce6ea46f275359ecebf4d28ecca480932ed008f"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/reference/base/run_metadata.json",
+      "sha256": "1a7741a99be68fc99e9eaacf2e922ced86875566e7d5e4b32cdf8cdc07164e02"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/reference/temporal/posthoc_context_recalibration_test.csv",
+      "sha256": "b863269017776a27df776523a3473b6aa5db956cc6030f43a493b1e2ffd4883c"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/challenger_parquet/modeling_2021.parquet",
+      "sha256": "3efb9ce112e30866ab8f2a3c47ffb7ceb52426d13b07ce620e3a5042dd6ce697"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/challenger_parquet/modeling_2022.parquet",
+      "sha256": "5d178ea7082466842401013c3ce438597941a2ab3cea0b4a48f68de2b46a4c36"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/challenger_parquet/modeling_2023.parquet",
+      "sha256": "3f53b4c1a4669fbc48385522a8e682d6647ef7ce9dfd42d8f8158893756a5d6d"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/challenger_parquet/modeling_2024.parquet",
+      "sha256": "b8a6bffa4b40fd71f2d3b43d05ae6a740ed5bb598e4dc9e6d48daecba1201977"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/challenger_parquet/modeling_2025.parquet",
+      "sha256": "8c712b0dde9f7529a938024d1eccd87547f7514542d66508a7960f500f14502a"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2021/modeling_2021_kalimantan_barat_81features.parquet",
+      "sha256": "b49076ce972405ffb0b9c769edec23daf96c0250bb96541119d766a0b6ab5d3b"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2021/modeling_2021_kalimantan_selatan_81features.parquet",
+      "sha256": "ed973fd495f31be1808eb2ae078b02a4b75ac5bfe55ac5ae48a4d0d2ebd7030f"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2021/modeling_2021_kalimantan_tengah_81features.parquet",
+      "sha256": "5376790fb68d2d99e4d044e667a87eaec3447bac9d34cf58c69913861004111e"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2021/modeling_2021_kalimantan_timur_81features.parquet",
+      "sha256": "702349a92442e4add9c8f2dcab9bf2da524e5f0c5b63c214b37299847a2ad28b"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2021/modeling_2021_kalimantan_utara_81features.parquet",
+      "sha256": "c6a618b573bd61071b55683515a96572e0fe657f0d08c48bd342fe83ad0190f8"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2022/modeling_2022_kalimantan_barat_81features.parquet",
+      "sha256": "866945c5cb3e26dac49c60d7a4443fdea6f76887036152bd7bf6eda5a0c699f9"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2022/modeling_2022_kalimantan_selatan_81features.parquet",
+      "sha256": "c60229eff7c5fffb4f1b8ff7913d1e78972d2eb5d1c53ff5a743266b4dc11880"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2022/modeling_2022_kalimantan_tengah_81features.parquet",
+      "sha256": "de25ee87f2d0b1891896d4dc99f8696393ca18e18db6a0d5711916e64d4d9fe3"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2022/modeling_2022_kalimantan_timur_81features.parquet",
+      "sha256": "a8489eb1a39589cdc8fce61e77e537b2c26a8a6b184dd14c6f7af99956311dc8"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2022/modeling_2022_kalimantan_utara_81features.parquet",
+      "sha256": "92e08b27e8c573bb8dbc2874476d7548660bf55018ea29137d215cf04b4a1925"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2023/modeling_2023_kalimantan_barat_81features.parquet",
+      "sha256": "a3dbd6ba4e18c3899256b5e50bd5b10d36be3181b419ce121c29e351d8a9e159"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2023/modeling_2023_kalimantan_selatan_81features.parquet",
+      "sha256": "4748314693f6ac2c7c5d5fbc59845cc6702ea5e06fe37539731ed9e0edb10ca5"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2023/modeling_2023_kalimantan_tengah_81features.parquet",
+      "sha256": "1a35816104b8662d34d0e0c4e1122632895a872c9375e58abae5e957e75f41e4"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2023/modeling_2023_kalimantan_timur_81features.parquet",
+      "sha256": "51cfb824c2b918a21baec4ac0b80c61dbe619db5d7d514a898649f5a42a33c82"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2023/modeling_2023_kalimantan_utara_81features.parquet",
+      "sha256": "d4666bf63506a9263f0687315e934eeae92503f052201cfdccc588f7081bd25d"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2024/modeling_2024_kalimantan_barat_81features.parquet",
+      "sha256": "01c4924b4437f30bb9a3b64c698c5ab833f9c0d881b4a9709ac47ca9dabb0c41"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2024/modeling_2024_kalimantan_selatan_81features.parquet",
+      "sha256": "02ed9773fff47f5ecabc60e7e68bdc04f7e556f2d413d27098e864cb58c05392"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2024/modeling_2024_kalimantan_tengah_81features.parquet",
+      "sha256": "101d05e33fc210679d6caacb0212b057a11db57d8368f48c112738b2657dff25"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2024/modeling_2024_kalimantan_timur_81features.parquet",
+      "sha256": "e135cc0e231a7e81201e7f229741106d74ae2dfe5172a4bd35811de69cc345c0"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2024/modeling_2024_kalimantan_utara_81features.parquet",
+      "sha256": "d644712fd96a77de762b789a7c319f974e70135e3a3a6396f623fea9fcf1f22d"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2025/modeling_2025_kalimantan_barat_81features.parquet",
+      "sha256": "0a4cee9b1d0eba7381a0fa5a87c36d8d9771d941d082c5d795991d6aaf317280"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2025/modeling_2025_kalimantan_selatan_81features.parquet",
+      "sha256": "98b019d20196ebd508d43608da31808f14354d1156269b3f6fad0553be8e96f3"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2025/modeling_2025_kalimantan_tengah_81features.parquet",
+      "sha256": "ea87df9916530769cff17519a3f3c99e59e22544c8dadbd9fcef4f3a048f3233"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2025/modeling_2025_kalimantan_timur_81features.parquet",
+      "sha256": "863be91eb5bf63d09fe70e53cfcef426de916cb8625d63342a5ba22db2cc7be5"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2025/modeling_2025_kalimantan_utara_81features.parquet",
+      "sha256": "56ac12e7a0fbf1fd4bbca731b77a8b30ae8494ea30dbfe7f39f1e50649bb607a"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/scripts/train_optimized_challenger.py",
+      "sha256": "03fad240992dc81501566574780be22ecb2f57a22ba6a18289edebdd77ccd7a8"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/feature_manifest.json",
+      "sha256": "f01dc9c5dfcd455b5cef6353673a335a2e239aa2b189712019cf380deab7e3e7"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Model_v1/predictions/validation_predictions.parquet",
+      "sha256": "548bba4619dc2b4b62d9945263c105ac8180415010721775e2b6f7d404c041bd"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Model_v1/predictions/test_predictions.parquet",
+      "sha256": "163122c120d44f3d83e10a7e3df1355be1968f7e1e4ed2bb1017932521786c1f"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/scripts/posthoc_context_recalibration.py",
+      "sha256": "9861439edfd581c95a6afe1d7d0117c89078fd87ae718e7fd9435160295da4d4"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/scripts/analyze_new_vs_recurrent.py",
+      "sha256": "8c4a47cf76e342374feab3ba748e469b4aad5dc736f2476b19ff6974d386ec74"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Explainable_Modeling_250Grids_v1/data/processed/fireline_target_v1/grid_day_target/split=train/target_year=2023/part-000.parquet",
+      "sha256": "de43f446e8c96a6c9956a1cffffe48efa32a341ffa5f88df4fcb30c7a52eb1b0"
+    },
+    {
+      "path": ".local/phase0/raw_selected/kalimantan_grid_0p1deg.csv",
+      "sha256": "5e2b159bfcfd13ef9366cec1bc0add3238af42d5014f117c289fd4ba4dd4f747"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/best_params.json",
+      "sha256": "0f64b51a7deec1ca36f6ca2852e188f7f384bbf13b05a3dbb381b24b886f9c81"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/optuna_trials.csv",
+      "sha256": "3e284bf852a1e65cc9a29fe75823830b5f98e0883bb1733a2933b3138777f862"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/test_metrics.csv",
+      "sha256": "6e5132205a70ccf995039065739de0318cba79c0edb30c004f4a0fafff22d9c3"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/validation_candidate_comparison.csv",
+      "sha256": "f1946af777e4ac8e6d8f73726ce6ea46f275359ecebf4d28ecca480932ed008f"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/run_metadata.json",
+      "sha256": "1a7741a99be68fc99e9eaacf2e922ced86875566e7d5e4b32cdf8cdc07164e02"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/posthoc_context_recalibration_test.csv",
+      "sha256": "b863269017776a27df776523a3473b6aa5db956cc6030f43a493b1e2ffd4883c"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/scripts/train_optimized_challenger.py",
+      "sha256": "03fad240992dc81501566574780be22ecb2f57a22ba6a18289edebdd77ccd7a8"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/reports_challenger/feature_manifest.json",
+      "sha256": "f01dc9c5dfcd455b5cef6353673a335a2e239aa2b189712019cf380deab7e3e7"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/data/processed/predictions/validation_predictions.parquet",
+      "sha256": "548bba4619dc2b4b62d9945263c105ac8180415010721775e2b6f7d404c041bd"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/data/processed/predictions/test_predictions.parquet",
+      "sha256": "163122c120d44f3d83e10a7e3df1355be1968f7e1e4ed2bb1017932521786c1f"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/temporal/scripts/posthoc_context_recalibration.py",
+      "sha256": "9861439edfd581c95a6afe1d7d0117c89078fd87ae718e7fd9435160295da4d4"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/temporal/scripts/analyze_new_vs_recurrent.py",
+      "sha256": "8c4a47cf76e342374feab3ba748e469b4aad5dc736f2476b19ff6974d386ec74"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/temporal/data/context/target_2023.parquet",
+      "sha256": "de43f446e8c96a6c9956a1cffffe48efa32a341ffa5f88df4fcb30c7a52eb1b0"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/temporal/data/raw/master_grid/kalimantan_grid_0p1deg.csv",
+      "sha256": "5e2b159bfcfd13ef9366cec1bc0add3238af42d5014f117c289fd4ba4dd4f747"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/reference/base/best_params.json",
+      "sha256": "0f64b51a7deec1ca36f6ca2852e188f7f384bbf13b05a3dbb381b24b886f9c81"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/reference/base/optuna_trials.csv",
+      "sha256": "3e284bf852a1e65cc9a29fe75823830b5f98e0883bb1733a2933b3138777f862"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/reference/base/test_metrics.csv",
+      "sha256": "6e5132205a70ccf995039065739de0318cba79c0edb30c004f4a0fafff22d9c3"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/reference/base/validation_candidate_comparison.csv",
+      "sha256": "f1946af777e4ac8e6d8f73726ce6ea46f275359ecebf4d28ecca480932ed008f"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/reference/base/run_metadata.json",
+      "sha256": "1a7741a99be68fc99e9eaacf2e922ced86875566e7d5e4b32cdf8cdc07164e02"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/reference/temporal/posthoc_context_recalibration_test.csv",
+      "sha256": "b863269017776a27df776523a3473b6aa5db956cc6030f43a493b1e2ffd4883c"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/challenger_parquet/modeling_2021.parquet",
+      "sha256": "3efb9ce112e30866ab8f2a3c47ffb7ceb52426d13b07ce620e3a5042dd6ce697"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/challenger_parquet/modeling_2022.parquet",
+      "sha256": "5d178ea7082466842401013c3ce438597941a2ab3cea0b4a48f68de2b46a4c36"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/challenger_parquet/modeling_2023.parquet",
+      "sha256": "3f53b4c1a4669fbc48385522a8e682d6647ef7ce9dfd42d8f8158893756a5d6d"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/challenger_parquet/modeling_2024.parquet",
+      "sha256": "b8a6bffa4b40fd71f2d3b43d05ae6a740ed5bb598e4dc9e6d48daecba1201977"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/challenger_parquet/modeling_2025.parquet",
+      "sha256": "8c712b0dde9f7529a938024d1eccd87547f7514542d66508a7960f500f14502a"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/models/fireline_optimized_v3_base.joblib",
+      "sha256": "c5ef2ba3cb8d3f04848d9263b1a94042b230ceaad502f654cfcdbdcf81ee6e1f"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/models/context_recalibrator_v4.joblib",
+      "sha256": "91053247eb8b860f73b0cd0c89d380b9a07500b51281ac0b6ab1ecf0a6caabd8"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/predictions/test_context_recalibrated_predictions.parquet",
+      "sha256": "e1af909e2c1a247d9375257bc7429e00aa7bcf706f57951fc79e31ee4ba90192"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/scripts/fireline_v4_inference.py",
+      "sha256": "ba1b044639f5497d0ff538acd2c417e4effaad3b9b67ec4af3b07f9b17da7601"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/data/inference_input_2025-08-01.parquet",
+      "sha256": "d51b30c13bed221d1898e8a591a91d1bb73a2618b59bca5b04eff0dc761d6ecc"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/data/expected_output_2025-08-01.parquet",
+      "sha256": "ea60e1dedab2becc61ba2359585d2bae4aff0621971c181c50a1e282b9cec9dd"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_v4_Deployment_and_v7_Starter/FIRELINE_v4_Deployment_and_v7_Starter/data/reproduced_output_2025-08-01.parquet",
+      "sha256": "ecde674e14a1f0bd1f2d2cc063a53e6234a913abd9c548f0d3a875a86744343d"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/posthoc_context_recalibration_metadata.json",
+      "sha256": "c7cd67f6d9c71bccec418ae7a3b796cc94260eee99b4fcc8a1171aa9906f0abe"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/data/processed/predictions/validation_predictions.parquet",
+      "sha256": "6548ac364a2169e18714955af2942990da8c45f861cbc9dc6a25b59b5da097d6"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/data/processed/predictions/test_predictions.parquet",
+      "sha256": "ed130de1871eca9d9aa617d15197306e8f1e74b305c8c128def0d12a4cba5991"
+    },
+    {
+      "path": "reports/r0c/training_03/evaluation_history.json",
+      "sha256": "7f37d66748d123edc1afa4e84bd957750559e123902cca99b4ef0497bb76bf30"
+    },
+    {
+      "path": "reports/r0c/training_03/readiness_checks.json",
+      "sha256": "e9d060ab50848b879d5f477f48da40e3e746667521418a8def0a2342d3a29617"
+    },
+    {
+      "path": "reports/r0c/training_03/base_observation.json",
+      "sha256": "1286b4362234de7d25fa645c69dbdbe68d84373f47b3993149996dff3134804c"
+    },
+    {
+      "path": "reports/r0c/training_03/comparison_post_path_fix_tests.json",
+      "sha256": "b59e14536856cd1236e0e3b30aebe678149f6f5c72fcea63945402d620f391d7"
+    },
+    {
+      "path": "reports/r0c/training_03/comparison_implementation_checks.json",
+      "sha256": "05828faf7a4564bb1596cbe6626e8b5fd4c2d6b4c7892d5f98cfc7a9f7290bc8"
+    },
+    {
+      "path": "reports/r0c/training_03/temporal_observation.json",
+      "sha256": "b88bafe97b7a9eb649f0705259c880135606a1ac875ab47b70b638b946956453"
+    },
+    {
+      "path": "reports/r0c/training_03/calibration_diagnostic_resources.json",
+      "sha256": "01d2aada206305fe948b06fa4ec35c127d4b274601720513f67c5f9ee73a3097"
+    },
+    {
+      "path": "reports/r0c/training_03/calibration_diagnostic.json",
+      "sha256": "09d97aa26a7aa50b83b62e99c3b6f6b2c22a88c06f9e3871a3562fa3dbbb20a0"
+    },
+    {
+      "path": "reports/r0c/training_03/interpolation_precision_diagnostic.json",
+      "sha256": "0bd3d4ebc730fd185208dee0748506ddd078b85c59ca256d7d6c9b631e1a4223"
+    },
+    {
+      "path": "reports/r0c/training_03/pipeline_stages.json",
+      "sha256": "ed62a1d5e36a731ceb896cd4461a3184578bbb1367e738d163db02e76d1a7a1e"
+    },
+    {
+      "path": "reports/r0c/training_03/comparison_resources.json",
+      "sha256": "21c46606677e321ab4f922116bb4ae0a3ad97f1b41d51a4e9c12f849b054a2ac"
+    },
+    {
+      "path": "reports/r0c/training_03/training_started.json",
+      "sha256": "db77c58c18f0cffbe9979b08301a29607c3f1f0c3a47034cb0e8f7a83e5c5875"
+    },
+    {
+      "path": "reports/r0c/training_03/training_resources.json",
+      "sha256": "06b791379b1d23fe9c8567b4d1aed020b45bed52bf29e4ef065a8cd2f2d7cbb6"
+    },
+    {
+      "path": "reports/r0c/training_03/new_base_to_temporal_lineage.json",
+      "sha256": "44f05b6119c8dd702411e272b4d9760bb57cd72b843ab7c10c088fce0855261b"
+    },
+    {
+      "path": "reports/r0c/training_03/post_run_integrity_resources.json",
+      "sha256": "c7ac6ec8e776643a89b6012efb41bc5d8f6d006af3fa56e0600ba3c101817430"
+    },
+    {
+      "path": "reports/r0c/training_03/external_artifact_freeze.json",
+      "sha256": "956ded0d0d81d91b8812fd06b4e149f7c2d77ea723a5a786f518dbd301e8901c"
+    },
+    {
+      "path": "reports/r0c/training_03/independent_input_manifest.json",
+      "sha256": "2a61cf41ab58030945505dc148c29a69b1d0854f4c54608725f8b8bf37ebac95"
+    },
+    {
+      "path": "reports/r0c/training_03/github_integration.json",
+      "sha256": "a3625e312c01f720054c277102e12ee29b1f89d4bf669cfc3244a4c63c5d49cb"
+    },
+    {
+      "path": "reports/r0c/training_03/interpolation_precision_resources.json",
+      "sha256": "b535e18b5c44bb9a63c2bf759f8c1db79d240329831d85eef945fd8a5334dc8c"
+    },
+    {
+      "path": "reports/r0c/training_03/comparison_final_checks.json",
+      "sha256": "7cc17baaf25eb34eac50fcde09be817ea6050660dac14c1ee05d513e0c1bfb48"
+    },
+    {
+      "path": "reports/r0c/training_03/execution_manifest.json",
+      "sha256": "09752e1f6391c56153f00d7b80d7d52b0bf5abaf81e0876085936252d7a65c4c"
+    },
+    {
+      "path": "reports/r0c/training_03/native_8cpu_resources.json",
+      "sha256": "ac02b4711fbe24638bcacbdbae6527d47867adf5772b4f61d5a3daf07bab7cc2"
+    },
+    {
+      "path": "reports/r0c/training_03/post_run_integrity.json",
+      "sha256": "15edcf848c83895a9918e59ef45e6cffee3e6494010cf3649807fa5c261c6365"
+    },
+    {
+      "path": "reports/r0c/training_03/enforcement_8cpu_tests.json",
+      "sha256": "8d18911d3143a7f50963e3a280c120ae0d0a8c482ecb251c879983256843555a"
+    },
+    {
+      "path": "reports/r0c/training_03/comparison_final_resources.json",
+      "sha256": "2b8e78f41b5a08ad241c0daa3ab76557af9ac730268ec6686d498f745c9ac830"
+    },
+    {
+      "path": "reports/r0c/training_03/README.md",
+      "sha256": "f7730ecd7ca6113b6134e5e863ec78ed94058e50fca90b665cf9eaef5e595759"
+    },
+    {
+      "path": "reports/r0c/training_03/pipeline_completed.json",
+      "sha256": "8daf8dade0097b82334330755d6a4a586ff8562f097cafdd0900a62bcb17d601"
+    },
+    {
+      "path": "reports/r0c/training_03/comparison_final/output_manifest.json",
+      "sha256": "40ac7889790f7acfae6fcfae67fb8116b64002590929b2a96747ea7e35c0794e"
+    },
+    {
+      "path": "reports/r0c/training_03/comparison_final/artifact_table_comparison.json",
+      "sha256": "3bf368d41ac22d9fa54cb7165f27529bd9297f09dcb68eafe9a521add3d543e4"
+    },
+    {
+      "path": "reports/r0c/training_03/comparison_final/subgroup_metrics.json",
+      "sha256": "d79008973c0cd099178442b7df77ac8515ad2967eeb80bd9a1014f3957774ff2"
+    },
+    {
+      "path": "reports/r0c/training_03/comparison_final/summary.json",
+      "sha256": "9b5b075912a4d867c0fa0ee49b706ee30795e64c181d70e3a7827e3ba6101890"
+    },
+    {
+      "path": "reports/r0c/training_03/comparison_final/prediction_comparison.json",
+      "sha256": "035efb5050df9fc7017cc3174cf8e94b619276cbf6d3ae9db626bbfcaf93c1f3"
+    },
+    {
+      "path": "reports/r0c/training_03/comparison_final/model_comparison.json",
+      "sha256": "0eb63427d929547cc7c8d834afc4a5670edcd1d6d14e80ab3d13b8af0c135567"
+    },
+    {
+      "path": "configs/r0c/training_03_ready.json",
+      "sha256": "1769624d03e91e710f3245bee16aa6e6eb2197600efb491cfaf5fd4a2abd5ce9"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/scripts/finalize_optimization_release.py",
+      "sha256": "aadc0a5d0dc21fdb565c9947ee5276fad4151d24780d0d464d050abb8e6f950d"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/scripts/create_optimization_notebook.py",
+      "sha256": "ae194d0e1852f030613601d48fcc1b8ab966e804fbef0fa68795ce8a0eb0d130"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/notebooks/09_FIRELINE_Full_Domain_Optimization.executed.ipynb",
+      "sha256": "7241b741492d6e84625d46a735c58c9574e3f71695e16009cc22d98a053da0fe"
+    }
+  ],
+  "closure_rule": "Close as unresolved if existing evidence cannot establish original calibrated-output provenance; no alternate training or tolerance change."
+}

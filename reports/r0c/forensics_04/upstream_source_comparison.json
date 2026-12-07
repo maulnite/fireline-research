@@ -1,0 +1,16 @@
+{
+  "external_source": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/1.9.0/sklearn/isotonic.py",
+  "retrieved_via": "Firecrawl; full raw source cached locally, never imported/executed",
+  "cached_source_sha256": "63c11c7d79b11111837aaefa567def999dfea05f9db5b70e2dad7cfe83814191",
+  "methods_ast_equal_official_1_9_0_vs_local_1_8_0": {
+    "_build_f": true,
+    "_transform": true,
+    "__getstate__": true,
+    "__setstate__": true
+  },
+  "local_scipy_implementation": "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy/interpolate/_interpolate.py",
+  "local_scipy_implementation_sha256": "4c37f65e3a1651149c43cd28ac2102c25c6547c61add69e107fcf69861d799a0",
+  "scipy_1_17_source": "https://raw.githubusercontent.com/scipy/scipy/v1.17.0/scipy/interpolate/_interpolate.py",
+  "scipy_1_17_observation": "Retrieved _call_linear uses the same slope-times-offset-plus-left-height expression as local1.16.3. No causal attribution to either version is established.",
+  "limitation": "Official source tags and object version metadata do not certify the complete original installed producer code, NumPy/SciPy versions or transient prediction state. No dependencies installed or replaced."
+}

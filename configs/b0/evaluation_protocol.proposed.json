@@ -1,0 +1,209 @@
+{
+  "protocol_id": "B0-PROTOCOL-20261110-01",
+  "status": "PROPOSED_NOT_EXECUTED",
+  "training_authorized": false,
+  "owner_review_required": true,
+  "specification": "docs/b0/evaluation_protocol.md",
+  "unit": "canonical Kalimantan0.1degree grid x issue day",
+  "target": "eligible observed VIIRS NOAA-20 anomaly, not verified fire or ignition",
+  "issue_time_proposed": "00:00UTC on feature dateD",
+  "target_window_proposed": "UTC calendarD+1 [00:00,24:00), leads24-48h; target timezone verification pending",
+  "eligibility": "future observability never filters issue-time alert pool; unknown outcomes remain unknown",
+  "temporal_folds": [
+    {
+      "id": "T1",
+      "train": [
+        "2021-01-01",
+        "2021-09-30"
+      ],
+      "reserved_calibration_diagnostics": [
+        "2021-10-01",
+        "2021-11-30"
+      ],
+      "operating_point": [
+        "2021-12-01",
+        "2021-12-31"
+      ],
+      "evaluation": [
+        "2022-01-01",
+        "2022-12-31"
+      ]
+    },
+    {
+      "id": "T2",
+      "train": [
+        "2021-01-01",
+        "2022-09-30"
+      ],
+      "reserved_calibration_diagnostics": [
+        "2022-10-01",
+        "2022-11-30"
+      ],
+      "operating_point": [
+        "2022-12-01",
+        "2022-12-31"
+      ],
+      "evaluation": [
+        "2023-01-01",
+        "2023-12-31"
+      ]
+    },
+    {
+      "id": "T3",
+      "train": [
+        "2021-01-01",
+        "2023-09-30"
+      ],
+      "reserved_calibration_diagnostics": [
+        "2023-10-01",
+        "2023-11-30"
+      ],
+      "operating_point": [
+        "2023-12-01",
+        "2023-12-31"
+      ],
+      "evaluation": [
+        "2024-01-01",
+        "2024-12-31"
+      ]
+    }
+  ],
+  "split_key": "target_date",
+  "embargo": "Evidence-based target overlap/publication/maturity exclusion; finalize before execution",
+  "preprocessing_fit_partition": "Training only, separately per temporal/spatial fold",
+  "prohibited_preprocessing": [
+    "pooled future climatology",
+    "future rolling/neighbors",
+    "unknown observations as negative",
+    "realized weather substituted for missing forecast",
+    "use legacy81features without availability verification"
+  ],
+  "proposed_estimator": {
+    "family": "LogisticRegression",
+    "C": 1,
+    "penalty": "l2",
+    "solver": "lbfgs",
+    "max_iter": 1000,
+    "tol": 0.0001,
+    "class_weight": null,
+    "random_state": 42,
+    "hpo_trials": 0,
+    "implemented": false
+  },
+  "proposed_preprocessing": [
+    "training-only median imputation",
+    "missing indicators",
+    "training-only standardization",
+    "reviewed as-of feature allowlist"
+  ],
+  "calibration": "Primary probabilities uncalibrated; reserved segment diagnostics only, zero calibrator fits in proposal",
+  "secondary_threshold": "Reviewed criterion on operating-point segment only; not selected on evaluation or2025",
+  "spatial": {
+    "outer_folds": "5leave-one-province-out intersected with temporal windows",
+    "buffer_km_proposed": 50,
+    "exclude_held_out_all_dates_from_fitting": true,
+    "primary_history_policy": "strict transfer excludes held-out/buffer labels from local/neighbor context",
+    "secondary_history_policy": "operational transfer only with proven as-of publication",
+    "heldout_budget": "ceil(235*N_domain/4691), frozen before outcomes; distinct from full-domain policy"
+  },
+  "new_hotspot": {
+    "history_days": 7,
+    "neighborhood_km_proposed": 20,
+    "groups": [
+      "local recent detection",
+      "nearby-only recent detection",
+      "no known local or nearby detection with verified coverage",
+      "unknown coverage/availability"
+    ],
+    "not_confirmed_ignition": true,
+    "recall_policy": "capture from same globalTopK; subgroup-specific policy separate"
+  },
+  "ranking": {
+    "primary_k": 235,
+    "secondary_k": [
+      10,
+      25,
+      50,
+      100
+    ],
+    "tie_break": [
+      "score descending",
+      "grid_id ascending"
+    ],
+    "pool": "all issue-time scoreable grids",
+    "shortfall": "min(K,N), explicitly reported",
+    "unknown_outcome_alerts": "consume budget; report observed-label PPV, coverage and identified-positive yield separately",
+    "zero_positive_day_recall": null,
+    "micro_and_positive_day_macro_separate": true
+  },
+  "metrics": [
+    "dailyRecall@K",
+    "AP(PR-AUC definition)",
+    "ROC-AUC",
+    "precision",
+    "recall",
+    "Brier",
+    "reliability",
+    "coverage",
+    "alert counts",
+    "inference latency",
+    "new-hotspot capture"
+  ],
+  "uncertainty_proposed": {
+    "paired_moving_block_days": 7,
+    "bootstrap_replicates": 2000,
+    "seed": 42,
+    "refits": 0
+  },
+  "weather": {
+    "arms": [
+      "realized-weather retrospective reference",
+      "as-issued forecast-consistent"
+    ],
+    "required_lineage": [
+      "provider",
+      "model/version",
+      "initialization",
+      "publication/availability",
+      "ingestion",
+      "issue_time",
+      "valid_start/end",
+      "lead",
+      "units",
+      "grid/interpolation version",
+      "object_id",
+      "sha256"
+    ],
+    "historical_availability_verified": false,
+    "fallback": "none unless separately preregistered and approved"
+  },
+  "independent_holdout": {
+    "window_proposed": [
+      "2027-01-01",
+      "2027-12-31"
+    ],
+    "registered": false,
+    "data_available": false,
+    "conditions": [
+      "owner/advisor registration",
+      "forecast capture before issue",
+      "frozen model and source cutoff",
+      "outcome quarantine and maturity",
+      "no metric-driven adaptation"
+    ]
+  },
+  "year2025_role": "historical development comparison only; not untouched test or new selector",
+  "compute_budget": "Pending B0-specific execution plan and approval; R0-C budgets/authorization not inherited",
+  "blocking_prerequisites": [
+    "owner protocol and execution approval",
+    "target timezone and per-grid observation opportunity",
+    "label maturity/revision policy",
+    "as-of feature/raw lineage",
+    "as-issued forecast publication archives",
+    "spatial/temporal/feature manifests",
+    "independent holdout registration",
+    "environment/native/resource readiness",
+    "fixed fits/resources and adoption margins"
+  ],
+  "b0_or_new_model_fits_executed": 0
+}
