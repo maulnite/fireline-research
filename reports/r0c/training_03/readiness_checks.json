@@ -1,0 +1,501 @@
+{
+  "status": "PASS",
+  "fitting_executed": false,
+  "experiment_id": "R0-C-20261110-03-TRAIN",
+  "timestamp_utc": "2026-11-10T13:23:41.986814+00:00",
+  "warnings": [
+    "Trying to unpickle estimator LabelEncoder from version 1.9.0 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+    "Trying to unpickle estimator IsotonicRegression from version 1.9.0 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+    "Trying to unpickle estimator IsotonicRegression from version 1.9.0 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations"
+  ],
+  "native_libraries": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 8,
+      "prefix": "libscipy_openblas",
+      "filepath": "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 8,
+      "prefix": "libscipy_openblas",
+      "filepath": "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-b75cc656.so",
+      "version": "0.3.29.dev",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 8,
+      "prefix": "libgomp",
+      "filepath": "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0",
+      "version": null
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 8,
+      "prefix": "libgomp",
+      "filepath": "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+      "version": null
+    }
+  ],
+  "native_model_checks": {
+    "xgb_tuned_challenger": {
+      "rows": 128,
+      "finite": true
+    },
+    "lightgbm_challenger": {
+      "rows": 128,
+      "finite": true
+    },
+    "xgb_ranker_challenger": {
+      "rows": 128,
+      "finite": true
+    }
+  },
+  "feature_order": [
+    "temperature_2m_mean",
+    "temperature_2m_min",
+    "temperature_2m_max",
+    "dew_point_2m_mean",
+    "u_wind_10m_mean_ms",
+    "v_wind_10m_mean_ms",
+    "soil_moisture_0_to_7cm_mean",
+    "precipitation_sum",
+    "wind_speed_10m_mean",
+    "wind_direction_10m_dominant",
+    "precipitation_sum_3d",
+    "precipitation_sum_7d",
+    "precipitation_sum_14d",
+    "soil_moisture_mean_3d",
+    "soil_moisture_mean_7d",
+    "temperature_max_mean_3d",
+    "temperature_max_mean_7d",
+    "dry_days_3d",
+    "dry_days_7d",
+    "dry_days_14d",
+    "dew_point_depression",
+    "soil_moisture_missing",
+    "weather_available",
+    "wind_direction_sin",
+    "wind_direction_cos",
+    "day_of_year_sin",
+    "day_of_year_cos",
+    "month_sin",
+    "month_cos",
+    "land_fraction_approx",
+    "cell_area_km2",
+    "land_area_km2_approx",
+    "worldcover_coverage_available",
+    "worldcover_tree_cover_fraction",
+    "worldcover_shrubland_fraction",
+    "worldcover_grassland_fraction",
+    "worldcover_cropland_fraction",
+    "worldcover_built_up_fraction",
+    "worldcover_bare_sparse_vegetation_fraction",
+    "worldcover_permanent_water_fraction",
+    "worldcover_herbaceous_wetland_fraction",
+    "worldcover_mangroves_fraction",
+    "worldcover_moss_and_lichen_fraction",
+    "worldcover_wildland_fraction",
+    "worldcover_fuel_proxy_fraction",
+    "worldcover_human_modified_fraction",
+    "hotspot_count_primary_feature_day",
+    "hotspot_count_all_confidence_feature_day",
+    "high_confidence_count_feature_day",
+    "day_detection_count_primary_feature_day",
+    "night_detection_count_primary_feature_day",
+    "frp_sum_primary_feature_day",
+    "frp_median_primary_feature_day",
+    "frp_max_primary_feature_day",
+    "feature_day_observation_available",
+    "prior_observed_days_7d",
+    "hotspot_detected_feature_day",
+    "prior_hotspot_days_3d",
+    "prior_hotspot_days_7d",
+    "prior_hotspot_days_14d",
+    "prior_hotspot_count_3d",
+    "prior_hotspot_count_7d",
+    "prior_hotspot_count_14d",
+    "vpd_kpa",
+    "relative_humidity_pct",
+    "temperature_diurnal_range",
+    "hdw_proxy",
+    "fuel_dryness_proxy",
+    "precipitation_sum_30d",
+    "dry_days_30d",
+    "temperature_max_anomaly",
+    "dew_point_depression_anomaly",
+    "soil_moisture_anomaly",
+    "precipitation_7d_anomaly",
+    "neighbor_hotspot_current_r1_sum",
+    "neighbor_hotspot_count_3d_r1_sum",
+    "neighbor_hotspot_count_7d_r1_sum",
+    "neighbor_hotspot_count_14d_r1_sum",
+    "neighbor_active_cells_7d",
+    "nearest_recent_hotspot_cells_7d",
+    "upwind_neighbor_hotspot_count_7d"
+  ],
+  "temporal_feature_order": [
+    "raw_score_logit",
+    "month_sin",
+    "month_cos",
+    "log1p_prior_same_7d",
+    "log1p_prior_neighborhood_7d",
+    "log1p_prior_same_14d",
+    "log1p_prior_neighborhood_14d",
+    "log1p_prior_same_30d",
+    "log1p_prior_neighborhood_30d",
+    "same7",
+    "nearonly7",
+    "new7",
+    "logit_x_same7",
+    "logit_x_nearonly7",
+    "logit_x_new7",
+    "province_Kalimantan Selatan",
+    "logit_x_province_Kalimantan Selatan",
+    "province_Kalimantan Tengah",
+    "logit_x_province_Kalimantan Tengah",
+    "province_Kalimantan Timur",
+    "logit_x_province_Kalimantan Timur",
+    "province_Kalimantan Utara",
+    "logit_x_province_Kalimantan Utara"
+  ],
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "virtual_address_limit_bytes": 68719476736,
+  "native_checks": [
+    "8-thread BLAS",
+    "SciPy solve",
+    "8-thread DuckDB SQL",
+    "XGBoost DMatrix",
+    "LightGBM Dataset.construct (no training)",
+    "Arrow",
+    "stored learner predict",
+    "stored XGBoost SHAP",
+    "stored temporal schema-only predict"
+  ],
+  "python": "3.12.12 (main, Feb 12 2026, 00:42:14) [Clang 21.1.4 ]",
+  "platform": "Linux-6.8.0-106-generic-x86_64-with-glibc2.31",
+  "versions": {
+    "alembic": "1.20.1",
+    "attrs": "26.1.0",
+    "cloudpickle": "3.1.2",
+    "colorlog": "6.12.0",
+    "duckdb": "1.4.3",
+    "fastjsonschema": "2.22.3",
+    "joblib": "1.5.3",
+    "jsonschema": "4.26.0",
+    "jsonschema-specifications": "2025.9.1",
+    "jupyter-core": "5.9.1",
+    "lightgbm": "4.6.0",
+    "llvmlite": "0.50.0",
+    "mako": "1.4.3",
+    "markupsafe": "3.0.4",
+    "nbformat": "5.10.4",
+    "numba": "0.68.1",
+    "numpy": "2.3.5",
+    "nvidia-nccl-cu12": "2.32.3",
+    "optuna": "4.5.0",
+    "packaging": "26.3",
+    "pandas": "2.2.3",
+    "platformdirs": "4.14.5",
+    "pyarrow": "21.0.0",
+    "python-dateutil": "4.0.0",
+    "pytz": "2026.6",
+    "pyyaml": "6.0.3",
+    "referencing": "0.37.0",
+    "rpds-py": "2026.9.1",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.16.3",
+    "shap": "0.48.0",
+    "slicer": "0.0.8",
+    "sqlalchemy": "2.1.8",
+    "threadpoolctl": "3.6.0",
+    "tqdm": "4.70.1",
+    "traitlets": "5.16.1",
+    "typing-extensions": "4.16.0",
+    "tzdata": "2026.6",
+    "xgboost": "3.0.5"
+  },
+  "checked_hashes": [
+    {
+      "path": ".local/phase0/model_partitions/2021/modeling_2021_kalimantan_barat_81features.parquet",
+      "sha256": "b49076ce972405ffb0b9c769edec23daf96c0250bb96541119d766a0b6ab5d3b"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2021/modeling_2021_kalimantan_selatan_81features.parquet",
+      "sha256": "ed973fd495f31be1808eb2ae078b02a4b75ac5bfe55ac5ae48a4d0d2ebd7030f"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2021/modeling_2021_kalimantan_tengah_81features.parquet",
+      "sha256": "5376790fb68d2d99e4d044e667a87eaec3447bac9d34cf58c69913861004111e"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2021/modeling_2021_kalimantan_timur_81features.parquet",
+      "sha256": "702349a92442e4add9c8f2dcab9bf2da524e5f0c5b63c214b37299847a2ad28b"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2021/modeling_2021_kalimantan_utara_81features.parquet",
+      "sha256": "c6a618b573bd61071b55683515a96572e0fe657f0d08c48bd342fe83ad0190f8"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2022/modeling_2022_kalimantan_barat_81features.parquet",
+      "sha256": "866945c5cb3e26dac49c60d7a4443fdea6f76887036152bd7bf6eda5a0c699f9"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2022/modeling_2022_kalimantan_selatan_81features.parquet",
+      "sha256": "c60229eff7c5fffb4f1b8ff7913d1e78972d2eb5d1c53ff5a743266b4dc11880"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2022/modeling_2022_kalimantan_tengah_81features.parquet",
+      "sha256": "de25ee87f2d0b1891896d4dc99f8696393ca18e18db6a0d5711916e64d4d9fe3"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2022/modeling_2022_kalimantan_timur_81features.parquet",
+      "sha256": "a8489eb1a39589cdc8fce61e77e537b2c26a8a6b184dd14c6f7af99956311dc8"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2022/modeling_2022_kalimantan_utara_81features.parquet",
+      "sha256": "92e08b27e8c573bb8dbc2874476d7548660bf55018ea29137d215cf04b4a1925"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2023/modeling_2023_kalimantan_barat_81features.parquet",
+      "sha256": "a3dbd6ba4e18c3899256b5e50bd5b10d36be3181b419ce121c29e351d8a9e159"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2023/modeling_2023_kalimantan_selatan_81features.parquet",
+      "sha256": "4748314693f6ac2c7c5d5fbc59845cc6702ea5e06fe37539731ed9e0edb10ca5"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2023/modeling_2023_kalimantan_tengah_81features.parquet",
+      "sha256": "1a35816104b8662d34d0e0c4e1122632895a872c9375e58abae5e957e75f41e4"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2023/modeling_2023_kalimantan_timur_81features.parquet",
+      "sha256": "51cfb824c2b918a21baec4ac0b80c61dbe619db5d7d514a898649f5a42a33c82"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2023/modeling_2023_kalimantan_utara_81features.parquet",
+      "sha256": "d4666bf63506a9263f0687315e934eeae92503f052201cfdccc588f7081bd25d"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2024/modeling_2024_kalimantan_barat_81features.parquet",
+      "sha256": "01c4924b4437f30bb9a3b64c698c5ab833f9c0d881b4a9709ac47ca9dabb0c41"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2024/modeling_2024_kalimantan_selatan_81features.parquet",
+      "sha256": "02ed9773fff47f5ecabc60e7e68bdc04f7e556f2d413d27098e864cb58c05392"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2024/modeling_2024_kalimantan_tengah_81features.parquet",
+      "sha256": "101d05e33fc210679d6caacb0212b057a11db57d8368f48c112738b2657dff25"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2024/modeling_2024_kalimantan_timur_81features.parquet",
+      "sha256": "e135cc0e231a7e81201e7f229741106d74ae2dfe5172a4bd35811de69cc345c0"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2024/modeling_2024_kalimantan_utara_81features.parquet",
+      "sha256": "d644712fd96a77de762b789a7c319f974e70135e3a3a6396f623fea9fcf1f22d"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2025/modeling_2025_kalimantan_barat_81features.parquet",
+      "sha256": "0a4cee9b1d0eba7381a0fa5a87c36d8d9771d941d082c5d795991d6aaf317280"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2025/modeling_2025_kalimantan_selatan_81features.parquet",
+      "sha256": "98b019d20196ebd508d43608da31808f14354d1156269b3f6fad0553be8e96f3"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2025/modeling_2025_kalimantan_tengah_81features.parquet",
+      "sha256": "ea87df9916530769cff17519a3f3c99e59e22544c8dadbd9fcef4f3a048f3233"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2025/modeling_2025_kalimantan_timur_81features.parquet",
+      "sha256": "863be91eb5bf63d09fe70e53cfcef426de916cb8625d63342a5ba22db2cc7be5"
+    },
+    {
+      "path": ".local/phase0/model_partitions/2025/modeling_2025_kalimantan_utara_81features.parquet",
+      "sha256": "56ac12e7a0fbf1fd4bbca731b77a8b30ae8494ea30dbfe7f39f1e50649bb607a"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/scripts/train_optimized_challenger.py",
+      "sha256": "03fad240992dc81501566574780be22ecb2f57a22ba6a18289edebdd77ccd7a8"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/feature_manifest.json",
+      "sha256": "f01dc9c5dfcd455b5cef6353673a335a2e239aa2b189712019cf380deab7e3e7"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Model_v1/predictions/validation_predictions.parquet",
+      "sha256": "548bba4619dc2b4b62d9945263c105ac8180415010721775e2b6f7d404c041bd"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Model_v1/predictions/test_predictions.parquet",
+      "sha256": "163122c120d44f3d83e10a7e3df1355be1968f7e1e4ed2bb1017932521786c1f"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/scripts/posthoc_context_recalibration.py",
+      "sha256": "9861439edfd581c95a6afe1d7d0117c89078fd87ae718e7fd9435160295da4d4"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/scripts/analyze_new_vs_recurrent.py",
+      "sha256": "8c4a47cf76e342374feab3ba748e469b4aad5dc736f2476b19ff6974d386ec74"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Explainable_Modeling_250Grids_v1/data/processed/fireline_target_v1/grid_day_target/split=train/target_year=2023/part-000.parquet",
+      "sha256": "de43f446e8c96a6c9956a1cffffe48efa32a341ffa5f88df4fcb30c7a52eb1b0"
+    },
+    {
+      "path": ".local/phase0/raw_selected/kalimantan_grid_0p1deg.csv",
+      "sha256": "5e2b159bfcfd13ef9366cec1bc0add3238af42d5014f117c289fd4ba4dd4f747"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/best_params.json",
+      "sha256": "0f64b51a7deec1ca36f6ca2852e188f7f384bbf13b05a3dbb381b24b886f9c81"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/optuna_trials.csv",
+      "sha256": "3e284bf852a1e65cc9a29fe75823830b5f98e0883bb1733a2933b3138777f862"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/test_metrics.csv",
+      "sha256": "6e5132205a70ccf995039065739de0318cba79c0edb30c004f4a0fafff22d9c3"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/validation_candidate_comparison.csv",
+      "sha256": "f1946af777e4ac8e6d8f73726ce6ea46f275359ecebf4d28ecca480932ed008f"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_Full_Domain_4691_Optimized_v3/FIRELINE_Full_Domain_4691_Optimized_v3/reports/run_metadata.json",
+      "sha256": "1a7741a99be68fc99e9eaacf2e922ced86875566e7d5e4b32cdf8cdc07164e02"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/reports/posthoc_context_recalibration_test.csv",
+      "sha256": "b863269017776a27df776523a3473b6aa5db956cc6030f43a493b1e2ffd4883c"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/scripts/train_optimized_challenger.py",
+      "sha256": "03fad240992dc81501566574780be22ecb2f57a22ba6a18289edebdd77ccd7a8"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/reports_challenger/feature_manifest.json",
+      "sha256": "f01dc9c5dfcd455b5cef6353673a335a2e239aa2b189712019cf380deab7e3e7"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/data/processed/predictions/validation_predictions.parquet",
+      "sha256": "548bba4619dc2b4b62d9945263c105ac8180415010721775e2b6f7d404c041bd"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/data/processed/predictions/test_predictions.parquet",
+      "sha256": "163122c120d44f3d83e10a7e3df1355be1968f7e1e4ed2bb1017932521786c1f"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/temporal/scripts/posthoc_context_recalibration.py",
+      "sha256": "9861439edfd581c95a6afe1d7d0117c89078fd87ae718e7fd9435160295da4d4"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/temporal/scripts/analyze_new_vs_recurrent.py",
+      "sha256": "8c4a47cf76e342374feab3ba748e469b4aad5dc736f2476b19ff6974d386ec74"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/temporal/data/context/target_2023.parquet",
+      "sha256": "de43f446e8c96a6c9956a1cffffe48efa32a341ffa5f88df4fcb30c7a52eb1b0"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/temporal/data/raw/master_grid/kalimantan_grid_0p1deg.csv",
+      "sha256": "5e2b159bfcfd13ef9366cec1bc0add3238af42d5014f117c289fd4ba4dd4f747"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/reference/base/best_params.json",
+      "sha256": "0f64b51a7deec1ca36f6ca2852e188f7f384bbf13b05a3dbb381b24b886f9c81"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/reference/base/optuna_trials.csv",
+      "sha256": "3e284bf852a1e65cc9a29fe75823830b5f98e0883bb1733a2933b3138777f862"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/reference/base/test_metrics.csv",
+      "sha256": "6e5132205a70ccf995039065739de0318cba79c0edb30c004f4a0fafff22d9c3"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/reference/base/validation_candidate_comparison.csv",
+      "sha256": "f1946af777e4ac8e6d8f73726ce6ea46f275359ecebf4d28ecca480932ed008f"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/reference/base/run_metadata.json",
+      "sha256": "1a7741a99be68fc99e9eaacf2e922ced86875566e7d5e4b32cdf8cdc07164e02"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/reference/temporal/posthoc_context_recalibration_test.csv",
+      "sha256": "b863269017776a27df776523a3473b6aa5db956cc6030f43a493b1e2ffd4883c"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/challenger_parquet/modeling_2021.parquet",
+      "sha256": "3efb9ce112e30866ab8f2a3c47ffb7ceb52426d13b07ce620e3a5042dd6ce697"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/challenger_parquet/modeling_2022.parquet",
+      "sha256": "5d178ea7082466842401013c3ce438597941a2ab3cea0b4a48f68de2b46a4c36"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/challenger_parquet/modeling_2023.parquet",
+      "sha256": "3f53b4c1a4669fbc48385522a8e682d6647ef7ce9dfd42d8f8158893756a5d6d"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/challenger_parquet/modeling_2024.parquet",
+      "sha256": "b8a6bffa4b40fd71f2d3b43d05ae6a740ed5bb598e4dc9e6d48daecba1201977"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-02-STAGING/base/challenger_parquet/modeling_2025.parquet",
+      "sha256": "8c712b0dde9f7529a938024d1eccd87547f7514542d66508a7960f500f14502a"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/models/fireline_optimized_v3_base.joblib",
+      "sha256": "c5ef2ba3cb8d3f04848d9263b1a94042b230ceaad502f654cfcdbdcf81ee6e1f"
+    },
+    {
+      "path": ".local/phase0/sources/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/FIRELINE_ContextRecalibration_v4_SpatialVerified_Champion/models/context_recalibrator_v4.joblib",
+      "sha256": "91053247eb8b860f73b0cd0c89d380b9a07500b51281ac0b6ab1ecf0a6caabd8"
+    }
+  ],
+  "feature_order_verified": true,
+  "prior_exhaustive_data_equality_retained_by_hash": true,
+  "resource_snapshot": {
+    "mem_available_bytes": 1892148187136,
+    "disk_free_bytes": 4989708066816,
+    "load_average": [
+      107.67,
+      68.22,
+      65.14
+    ],
+    "selected_cpu_busy_fraction": {
+      "0": 0.40944881889763785,
+      "1": 0.33333333333333337,
+      "2": 0.6192893401015229,
+      "3": 0.02020202020202022,
+      "4": 0.07035175879396982,
+      "5": 0.04020100502512558,
+      "6": 0.04500000000000004,
+      "7": 0.06999999999999995
+    }
+  },
+  "mixed_sklearn_provenance": "Approved 1.8.0 runtime; original base embeds 1.9.0 sklearn objects; producer environment not certified",
+  "elapsed_seconds": 8.600895318202674
+}

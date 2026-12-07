@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "timestamp_utc": "2026-11-10T13:47:44.085514+00:00",
+  "fixture_tests": 6,
+  "tests_run": "tests/test_r0c_training_comparison.py",
+  "fitting_executed": false,
+  "observational_accounting_correction": "Raw profiler also records LabelBinarizer and LabelEncoder utility calls from original scoring/preprocessing. Preserve all events/counts; compare approved recipe counts separately and reject any unknown additional estimator. Frozen trainer/observer/manifest unchanged.",
+  "code_sha256": {
+    "scripts/r0c_compare_training.py": "8f863dd491f7334e70509fa5f9680eec285f51fda76a0c20c683d6b1c8dab9f2",
+    "tests/test_r0c_training_comparison.py": "c8b2f62228e732b5e5a780258a6494fc5c117fac4ddf47e80bc7ff4ec4e8ab3f"
+  }
+}

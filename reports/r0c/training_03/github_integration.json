@@ -1,0 +1,898 @@
+{
+  "pr5_retarget_verified": {
+    "baseRefName": "main",
+    "commits": [
+      {
+        "authoredDate": "2026-11-10T12:46:00Z",
+        "authors": [
+          {
+            "email": "189347611+maulnite@users.noreply.github.com",
+            "id": "U_kgDOC0k3Gw",
+            "login": "maulnite",
+            "name": "Orie"
+          }
+        ],
+        "committedDate": "2026-11-10T12:46:00Z",
+        "messageBody": "\u2026 races",
+        "messageHeadline": "fix: bound DuckDB startup affinity and distinguish watchdog lifecycle\u2026",
+        "oid": "df899b0418723d59e850df48da678e653eab63ff"
+      },
+      {
+        "authoredDate": "2026-11-10T12:51:04Z",
+        "authors": [
+          {
+            "email": "189347611+maulnite@users.noreply.github.com",
+            "id": "U_kgDOC0k3Gw",
+            "login": "maulnite",
+            "name": "Orie"
+          }
+        ],
+        "committedDate": "2026-11-10T12:51:04Z",
+        "messageBody": "\u2026erification",
+        "messageHeadline": "docs: record native affinity root cause and exhaustive R0-C staging v\u2026",
+        "oid": "77d9314e830ae1cda1d831f31509c3da1e2e3e15"
+      }
+    ],
+    "files": [
+      {
+        "path": "AGENTS.md",
+        "additions": 9,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "configs/r0c/staging_attempt_02.json",
+        "additions": 31,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "docs/data-lineage.md",
+        "additions": 4,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "docs/decisions.md",
+        "additions": 7,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "docs/project-overview.md",
+        "additions": 4,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "docs/research-roadmap.md",
+        "additions": 2,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "experiments/R0-historical-reproduction/R0-C-20261110-02-STAGING.md",
+        "additions": 9,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/README.md",
+        "additions": 2,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "reports/r0c/affinity_diagnostics/README.md",
+        "additions": 110,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/affinity_diagnostics/comparison_tests_final_resources.json",
+        "additions": 27,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/affinity_diagnostics/comparison_tests_resources.json",
+        "additions": 27,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/affinity_diagnostics/configured_lowlevel.json",
+        "additions": 28,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/affinity_diagnostics/corrected_full_native.json",
+        "additions": 38,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/affinity_diagnostics/corrected_full_native_v2.json",
+        "additions": 38,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/affinity_diagnostics/corrected_nonzero_cpus.json",
+        "additions": 38,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/affinity_diagnostics/diagnostic_summary.json",
+        "additions": 3119,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/affinity_diagnostics/duckdb_call_trace.json",
+        "additions": 1923,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/affinity_diagnostics/duckdb_only.json",
+        "additions": 59,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/affinity_diagnostics/final_validation.json",
+        "additions": 21,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/affinity_diagnostics/import_original_order.json",
+        "additions": 1929,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/affinity_diagnostics/lowlevel_only.json",
+        "additions": 28,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/affinity_diagnostics/numpy_only.json",
+        "additions": 59,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/affinity_diagnostics/numpy_then_duckdb.json",
+        "additions": 60,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/affinity_diagnostics/staged_file_manifest.json",
+        "additions": 138,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/affinity_diagnostics/staging_02_preflight.json",
+        "additions": 80,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/affinity_diagnostics/staging_02_resources.json",
+        "additions": 32,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/affinity_diagnostics/staging_02_verification.json",
+        "additions": 553,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/affinity_diagnostics/verification_02_final_resources.json",
+        "additions": 31,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/affinity_diagnostics/verification_02_resources.json",
+        "additions": 31,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "scripts/r0c_affinity_probe.py",
+        "additions": 71,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "scripts/r0c_affinity_trace.c",
+        "additions": 53,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "scripts/r0c_duckdb.py",
+        "additions": 23,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "scripts/r0c_prepare_inputs.py",
+        "additions": 13,
+        "deletions": 3,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "scripts/r0c_resource_guard.py",
+        "additions": 59,
+        "deletions": 8,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "scripts/r0c_verify_staging.py",
+        "additions": 158,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "tests/test_r0c_resource_guard.py",
+        "additions": 76,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "tests/test_r0c_staging_verification.py",
+        "additions": 53,
+        "deletions": 0,
+        "changeType": "ADDED"
+      }
+    ],
+    "headRefOid": "77d9314e830ae1cda1d831f31509c3da1e2e3e15",
+    "mergeStateStatus": "CLEAN",
+    "mergeable": "MERGEABLE",
+    "state": "OPEN"
+  },
+  "pr3_merged": {
+    "mergeCommit": {
+      "oid": "40476b18d3ebfd53134070b15d7c7d95bc346bd5"
+    },
+    "state": "MERGED"
+  },
+  "pr5_merged": {
+    "mergeCommit": {
+      "oid": "fe6d3e2fa1695e784e5ebce6b75ff0ff00b415c9"
+    },
+    "state": "MERGED"
+  },
+  "pr4_retarget_verified": {
+    "baseRefName": "main",
+    "commits": [
+      {
+        "authoredDate": "2026-11-10T11:16:13Z",
+        "authors": [
+          {
+            "email": "189347611+maulnite@users.noreply.github.com",
+            "id": "U_kgDOC0k3Gw",
+            "login": "maulnite",
+            "name": "Orie"
+          }
+        ],
+        "committedDate": "2026-11-10T11:16:13Z",
+        "messageBody": "",
+        "messageHeadline": "r0c: record isolated readiness checks and CPU-affinity staging blocker",
+        "oid": "43fbed26a3c25c0c55c11bb2917532c4de55d54e"
+      }
+    ],
+    "files": [
+      {
+        "path": "AGENTS.md",
+        "additions": 8,
+        "deletions": 2,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "docs/decisions.md",
+        "additions": 6,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "docs/project-overview.md",
+        "additions": 4,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "docs/research-roadmap.md",
+        "additions": 2,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "experiments/R0-historical-reproduction/R0-C-20261110-01.md",
+        "additions": 7,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/README.md",
+        "additions": 2,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "reports/r0c/execution/attempt_manifest.json",
+        "additions": 76,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/execution/environment_smoke.json",
+        "additions": 98,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/execution/github_integration.json",
+        "additions": 957,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/execution/resource_guard_validation.json",
+        "additions": 17,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/execution/result_validation.json",
+        "additions": 19,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/execution/staging_resources.json",
+        "additions": 29,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "reports/r0c/execution_report.md",
+        "additions": 54,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "scripts/r0c_resource_guard.py",
+        "additions": 197,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "tests/test_r0c_resource_guard.py",
+        "additions": 74,
+        "deletions": 0,
+        "changeType": "ADDED"
+      }
+    ],
+    "headRefOid": "43fbed26a3c25c0c55c11bb2917532c4de55d54e",
+    "mergeStateStatus": "CLEAN",
+    "mergeable": "MERGEABLE",
+    "state": "OPEN"
+  },
+  "integration_before": {
+    "3": {
+      "baseRefName": "main",
+      "commits": [
+        {
+          "authoredDate": "2026-11-10T10:42:37Z",
+          "authors": [
+            {
+              "email": "189347611+maulnite@users.noreply.github.com",
+              "id": "U_kgDOC0k3Gw",
+              "login": "maulnite",
+              "name": "Orie"
+            }
+          ],
+          "committedDate": "2026-11-10T10:42:37Z",
+          "messageBody": "\u2026n plan",
+          "messageHeadline": "docs: prepare sequential merges and R0-C historical training executio\u2026",
+          "oid": "d0824fd8c621fa3e6ed217566beda279fc3eb774"
+        }
+      ],
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "additions": 7,
+          "deletions": 1,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "configs/r0c/plan.json",
+          "additions": 432,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "configs/r0c/requirements.in",
+          "additions": 15,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "configs/r0c/requirements.proposed.lock",
+          "additions": 1026,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "docs/decisions.md",
+          "additions": 7,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "docs/project-overview.md",
+          "additions": 4,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "docs/research-roadmap.md",
+          "additions": 2,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "reports/r0c/README.md",
+          "additions": 11,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/execution_plan.md",
+          "additions": 165,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/planning_validation.json",
+          "additions": 35,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/preflight.json",
+          "additions": 78,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/review/sequential_merge.md",
+          "additions": 49,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/review/stack_readiness.json",
+          "additions": 137,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "scripts/r0c_prepare_inputs.py",
+          "additions": 164,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefOid": "d0824fd8c621fa3e6ed217566beda279fc3eb774",
+      "mergeStateStatus": "CLEAN",
+      "mergeable": "MERGEABLE",
+      "number": 3,
+      "state": "OPEN",
+      "reviewed_diff_sha256": "5b143f48c389dd9ce3fce6f7e7e7e21b6f56e27a294913ce683e1007242d5a1b"
+    },
+    "4": {
+      "baseRefName": "r0/historical-training-reproduction-plan",
+      "commits": [
+        {
+          "authoredDate": "2026-11-10T11:16:13Z",
+          "authors": [
+            {
+              "email": "189347611+maulnite@users.noreply.github.com",
+              "id": "U_kgDOC0k3Gw",
+              "login": "maulnite",
+              "name": "Orie"
+            }
+          ],
+          "committedDate": "2026-11-10T11:16:13Z",
+          "messageBody": "",
+          "messageHeadline": "r0c: record isolated readiness checks and CPU-affinity staging blocker",
+          "oid": "43fbed26a3c25c0c55c11bb2917532c4de55d54e"
+        }
+      ],
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "additions": 8,
+          "deletions": 2,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "docs/decisions.md",
+          "additions": 6,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "docs/project-overview.md",
+          "additions": 4,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "docs/research-roadmap.md",
+          "additions": 2,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "experiments/R0-historical-reproduction/R0-C-20261110-01.md",
+          "additions": 7,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/README.md",
+          "additions": 2,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "reports/r0c/execution/attempt_manifest.json",
+          "additions": 76,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/execution/environment_smoke.json",
+          "additions": 98,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/execution/github_integration.json",
+          "additions": 957,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/execution/resource_guard_validation.json",
+          "additions": 17,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/execution/result_validation.json",
+          "additions": 19,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/execution/staging_resources.json",
+          "additions": 29,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/execution_report.md",
+          "additions": 54,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "scripts/r0c_resource_guard.py",
+          "additions": 197,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "tests/test_r0c_resource_guard.py",
+          "additions": 74,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefOid": "43fbed26a3c25c0c55c11bb2917532c4de55d54e",
+      "mergeStateStatus": "CLEAN",
+      "mergeable": "MERGEABLE",
+      "number": 4,
+      "state": "OPEN",
+      "reviewed_diff_sha256": "a9a0f3e865f715012e392c65ee2020e3faf74d689adc96bd8a1c8ee8184c1633"
+    },
+    "5": {
+      "baseRefName": "r0/historical-training-reproduction-execution",
+      "commits": [
+        {
+          "authoredDate": "2026-11-10T12:46:00Z",
+          "authors": [
+            {
+              "email": "189347611+maulnite@users.noreply.github.com",
+              "id": "U_kgDOC0k3Gw",
+              "login": "maulnite",
+              "name": "Orie"
+            }
+          ],
+          "committedDate": "2026-11-10T12:46:00Z",
+          "messageBody": "\u2026 races",
+          "messageHeadline": "fix: bound DuckDB startup affinity and distinguish watchdog lifecycle\u2026",
+          "oid": "df899b0418723d59e850df48da678e653eab63ff"
+        },
+        {
+          "authoredDate": "2026-11-10T12:51:04Z",
+          "authors": [
+            {
+              "email": "189347611+maulnite@users.noreply.github.com",
+              "id": "U_kgDOC0k3Gw",
+              "login": "maulnite",
+              "name": "Orie"
+            }
+          ],
+          "committedDate": "2026-11-10T12:51:04Z",
+          "messageBody": "\u2026erification",
+          "messageHeadline": "docs: record native affinity root cause and exhaustive R0-C staging v\u2026",
+          "oid": "77d9314e830ae1cda1d831f31509c3da1e2e3e15"
+        }
+      ],
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "additions": 9,
+          "deletions": 1,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "configs/r0c/staging_attempt_02.json",
+          "additions": 31,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "docs/data-lineage.md",
+          "additions": 4,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "docs/decisions.md",
+          "additions": 7,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "docs/project-overview.md",
+          "additions": 4,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "docs/research-roadmap.md",
+          "additions": 2,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "experiments/R0-historical-reproduction/R0-C-20261110-02-STAGING.md",
+          "additions": 9,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/README.md",
+          "additions": 2,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "reports/r0c/affinity_diagnostics/README.md",
+          "additions": 110,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/affinity_diagnostics/comparison_tests_final_resources.json",
+          "additions": 27,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/affinity_diagnostics/comparison_tests_resources.json",
+          "additions": 27,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/affinity_diagnostics/configured_lowlevel.json",
+          "additions": 28,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/affinity_diagnostics/corrected_full_native.json",
+          "additions": 38,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/affinity_diagnostics/corrected_full_native_v2.json",
+          "additions": 38,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/affinity_diagnostics/corrected_nonzero_cpus.json",
+          "additions": 38,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/affinity_diagnostics/diagnostic_summary.json",
+          "additions": 3119,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/affinity_diagnostics/duckdb_call_trace.json",
+          "additions": 1923,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/affinity_diagnostics/duckdb_only.json",
+          "additions": 59,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/affinity_diagnostics/final_validation.json",
+          "additions": 21,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/affinity_diagnostics/import_original_order.json",
+          "additions": 1929,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/affinity_diagnostics/lowlevel_only.json",
+          "additions": 28,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/affinity_diagnostics/numpy_only.json",
+          "additions": 59,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/affinity_diagnostics/numpy_then_duckdb.json",
+          "additions": 60,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/affinity_diagnostics/staged_file_manifest.json",
+          "additions": 138,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/affinity_diagnostics/staging_02_preflight.json",
+          "additions": 80,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/affinity_diagnostics/staging_02_resources.json",
+          "additions": 32,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/affinity_diagnostics/staging_02_verification.json",
+          "additions": 553,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/affinity_diagnostics/verification_02_final_resources.json",
+          "additions": 31,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "reports/r0c/affinity_diagnostics/verification_02_resources.json",
+          "additions": 31,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "scripts/r0c_affinity_probe.py",
+          "additions": 71,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "scripts/r0c_affinity_trace.c",
+          "additions": 53,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "scripts/r0c_duckdb.py",
+          "additions": 23,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "scripts/r0c_prepare_inputs.py",
+          "additions": 13,
+          "deletions": 3,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "scripts/r0c_resource_guard.py",
+          "additions": 59,
+          "deletions": 8,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "scripts/r0c_verify_staging.py",
+          "additions": 158,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "tests/test_r0c_resource_guard.py",
+          "additions": 76,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "tests/test_r0c_staging_verification.py",
+          "additions": 53,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefOid": "77d9314e830ae1cda1d831f31509c3da1e2e3e15",
+      "mergeStateStatus": "CLEAN",
+      "mergeable": "MERGEABLE",
+      "number": 5,
+      "state": "OPEN",
+      "reviewed_diff_sha256": "bc2219b5545c7ed060765ea63984f6c654f2195903c7794cce4929eb9b4c5ae3"
+    },
+    "initial_main": "9a9c766b2ca953153fa4b1a5a04d2dc911e6f6c9"
+  },
+  "pr4_merged": {
+    "mergeCommit": {
+      "oid": "2faf45c1600d3ea0a50ed842a12fb8c938c1a829"
+    },
+    "state": "MERGED"
+  },
+  "status": "PR3_PR4_PR5_MERGED_SEQUENTIALLY_HISTORY_PRESERVED"
+}

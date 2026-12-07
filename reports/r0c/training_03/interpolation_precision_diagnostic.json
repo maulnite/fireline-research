@@ -1,0 +1,268 @@
+{
+  "experiment_id": "R0-C-20261110-03-TRAIN",
+  "fitting_executed": false,
+  "previous_public_predict_probe": "calibration_diagnostic.json; incomplete attribution, not a fit-time knot difference",
+  "archived_interpolator": {
+    "x_dtype": "float32",
+    "y_dtype": "float32",
+    "interpolator": "interp1d",
+    "call": "_call_linear",
+    "interpolator_x_dtype": "float32",
+    "interpolator_y_dtype": "float32"
+  },
+  "reproduced_interpolator": {
+    "x_dtype": "float32",
+    "y_dtype": "float32",
+    "interpolator": "interp1d",
+    "call": "_call_linear",
+    "interpolator_x_dtype": "float32",
+    "interpolator_y_dtype": "float32"
+  },
+  "probes": {
+    "validation": {
+      "public_predict_float32": {
+        "output_dtype": "float32",
+        "versus_archived": {
+          "rows": 1707524,
+          "max_abs": 5.960464477539063e-08,
+          "mean_abs": 1.230983296256048e-10,
+          "p99_abs": 1.862645149230957e-09,
+          "atol": 1e-06,
+          "rtol": 0,
+          "tolerance_violations": 0,
+          "float32_bit_value_mismatches": 497146
+        },
+        "versus_reproduced": {
+          "rows": 1707524,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "p99_abs": 0.0,
+          "atol": 1e-06,
+          "rtol": 0,
+          "tolerance_violations": 0,
+          "float32_bit_value_mismatches": 0
+        }
+      },
+      "public_predict_float64": {
+        "output_dtype": "float32",
+        "versus_archived": {
+          "rows": 1707524,
+          "max_abs": 5.960464477539063e-08,
+          "mean_abs": 1.230983296256048e-10,
+          "p99_abs": 1.862645149230957e-09,
+          "atol": 1e-06,
+          "rtol": 0,
+          "tolerance_violations": 0,
+          "float32_bit_value_mismatches": 497146
+        },
+        "versus_reproduced": {
+          "rows": 1707524,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "p99_abs": 0.0,
+          "atol": 1e-06,
+          "rtol": 0,
+          "tolerance_violations": 0,
+          "float32_bit_value_mismatches": 0
+        }
+      },
+      "fixed_interp_float32": {
+        "output_dtype": "float32",
+        "versus_archived": {
+          "rows": 1707524,
+          "max_abs": 5.960464477539063e-08,
+          "mean_abs": 1.230983296256048e-10,
+          "p99_abs": 1.862645149230957e-09,
+          "atol": 1e-06,
+          "rtol": 0,
+          "tolerance_violations": 0,
+          "float32_bit_value_mismatches": 497146
+        },
+        "versus_reproduced": {
+          "rows": 1707524,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "p99_abs": 0.0,
+          "atol": 1e-06,
+          "rtol": 0,
+          "tolerance_violations": 0,
+          "float32_bit_value_mismatches": 0
+        }
+      },
+      "fixed_interp_float64": {
+        "output_dtype": "float64",
+        "versus_archived": {
+          "rows": 1707524,
+          "max_abs": 5.960464477539063e-08,
+          "mean_abs": 1.2310193750076012e-10,
+          "p99_abs": 1.862645149230957e-09,
+          "atol": 1e-06,
+          "rtol": 0,
+          "tolerance_violations": 0,
+          "float32_bit_value_mismatches": 497287
+        },
+        "versus_reproduced": {
+          "rows": 1707524,
+          "max_abs": 3.725290298461914e-09,
+          "mean_abs": 1.772583421557882e-14,
+          "p99_abs": 0.0,
+          "atol": 1e-06,
+          "rtol": 0,
+          "tolerance_violations": 0,
+          "float32_bit_value_mismatches": 1032
+        }
+      },
+      "numpy_interp_float64": {
+        "output_dtype": "float64",
+        "versus_archived": {
+          "rows": 1707524,
+          "max_abs": 5.960464477539063e-08,
+          "mean_abs": 1.2310173403247733e-10,
+          "p99_abs": 1.862645149230957e-09,
+          "atol": 1e-06,
+          "rtol": 0,
+          "tolerance_violations": 0,
+          "float32_bit_value_mismatches": 497146
+        },
+        "versus_reproduced": {
+          "rows": 1707524,
+          "max_abs": 3.725290298461914e-09,
+          "mean_abs": 1.7492305091942156e-14,
+          "p99_abs": 0.0,
+          "atol": 1e-06,
+          "rtol": 0,
+          "tolerance_violations": 0,
+          "float32_bit_value_mismatches": 947
+        }
+      }
+    },
+    "test": {
+      "public_predict_float32": {
+        "output_dtype": "float32",
+        "versus_archived": {
+          "rows": 1712215,
+          "max_abs": 5.960464477539063e-08,
+          "mean_abs": 9.824754847126088e-11,
+          "p99_abs": 1.862645149230957e-09,
+          "atol": 1e-06,
+          "rtol": 0,
+          "tolerance_violations": 0,
+          "float32_bit_value_mismatches": 509709
+        },
+        "versus_reproduced": {
+          "rows": 1712215,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "p99_abs": 0.0,
+          "atol": 1e-06,
+          "rtol": 0,
+          "tolerance_violations": 0,
+          "float32_bit_value_mismatches": 0
+        },
+        "archived_threshold_alert_mismatches": 135
+      },
+      "public_predict_float64": {
+        "output_dtype": "float32",
+        "versus_archived": {
+          "rows": 1712215,
+          "max_abs": 5.960464477539063e-08,
+          "mean_abs": 9.824754847126088e-11,
+          "p99_abs": 1.862645149230957e-09,
+          "atol": 1e-06,
+          "rtol": 0,
+          "tolerance_violations": 0,
+          "float32_bit_value_mismatches": 509709
+        },
+        "versus_reproduced": {
+          "rows": 1712215,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "p99_abs": 0.0,
+          "atol": 1e-06,
+          "rtol": 0,
+          "tolerance_violations": 0,
+          "float32_bit_value_mismatches": 0
+        },
+        "archived_threshold_alert_mismatches": 135
+      },
+      "fixed_interp_float32": {
+        "output_dtype": "float32",
+        "versus_archived": {
+          "rows": 1712215,
+          "max_abs": 5.960464477539063e-08,
+          "mean_abs": 9.824754847126088e-11,
+          "p99_abs": 1.862645149230957e-09,
+          "atol": 1e-06,
+          "rtol": 0,
+          "tolerance_violations": 0,
+          "float32_bit_value_mismatches": 509709
+        },
+        "versus_reproduced": {
+          "rows": 1712215,
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "p99_abs": 0.0,
+          "atol": 1e-06,
+          "rtol": 0,
+          "tolerance_violations": 0,
+          "float32_bit_value_mismatches": 0
+        },
+        "archived_threshold_alert_mismatches": 135
+      },
+      "fixed_interp_float64": {
+        "output_dtype": "float64",
+        "versus_archived": {
+          "rows": 1712215,
+          "max_abs": 5.960464477539063e-08,
+          "mean_abs": 9.825026783998201e-11,
+          "p99_abs": 1.862645149230957e-09,
+          "atol": 1e-06,
+          "rtol": 0,
+          "tolerance_violations": 0,
+          "float32_bit_value_mismatches": 509753
+        },
+        "versus_reproduced": {
+          "rows": 1712215,
+          "max_abs": 9.313225746154785e-10,
+          "mean_abs": 1.4854279928122882e-14,
+          "p99_abs": 0.0,
+          "atol": 1e-06,
+          "rtol": 0,
+          "tolerance_violations": 0,
+          "float32_bit_value_mismatches": 1039
+        },
+        "archived_threshold_alert_mismatches": 135
+      },
+      "numpy_interp_float64": {
+        "output_dtype": "float64",
+        "versus_archived": {
+          "rows": 1712215,
+          "max_abs": 5.960464477539063e-08,
+          "mean_abs": 9.824979422643846e-11,
+          "p99_abs": 1.862645149230957e-09,
+          "atol": 1e-06,
+          "rtol": 0,
+          "tolerance_violations": 0,
+          "float32_bit_value_mismatches": 509676
+        },
+        "versus_reproduced": {
+          "rows": 1712215,
+          "max_abs": 9.313225746154785e-10,
+          "mean_abs": 1.5412683110689785e-14,
+          "p99_abs": 0.0,
+          "atol": 1e-06,
+          "rtol": 0,
+          "tolerance_violations": 0,
+          "float32_bit_value_mismatches": 976
+        },
+        "archived_threshold_alert_mismatches": 135
+      }
+    }
+  },
+  "interpretation": "These are fixed-state numerical probes only. No stored object, training output, threshold, tolerance or methodology is changed. A matching probe does not certify the archived producer dependency versions.",
+  "warnings": [
+    "Trying to unpickle estimator LabelEncoder from version 1.9.0 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+    "Trying to unpickle estimator IsotonicRegression from version 1.9.0 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+    "Trying to unpickle estimator IsotonicRegression from version 1.9.0 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations"
+  ]
+}

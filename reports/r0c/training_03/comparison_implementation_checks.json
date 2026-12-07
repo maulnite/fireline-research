@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "timestamp_utc": "2026-11-10T13:43:27.503065+00:00",
+  "fixture_tests": 5,
+  "fixture_tests_command": "taskset -c 0,1 env OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 MKL_NUM_THREADS=2 .local/r0c/venv/bin/python -m unittest discover -s tests -p test_r0c_training_comparison.py -v",
+  "stored_model_self_comparison": {
+    "base": "PASS; all 3 native booster serializations identical when compared to the same source",
+    "temporal": "PASS; feature ordering, coefficient summaries and metadata readable"
+  },
+  "fitting_executed": false,
+  "code_sha256": {
+    "scripts/r0c_compare_training.py": "e220c0d1270b34daa549ea0d936235ca542f0cce0a06f4f579226ae9a9a17b3b",
+    "tests/test_r0c_training_comparison.py": "88322065ada0f3212871af4ac93fb14f4e8b1be3be3f69c976f934c9a4338701"
+  }
+}

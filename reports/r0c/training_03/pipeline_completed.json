@@ -1,0 +1,43 @@
+{
+  "status": "PIPELINE_COMPLETED",
+  "experiment_id": "R0-C-20261110-03-TRAIN",
+  "elapsed_seconds": 1788.352433658205,
+  "stages": [
+    {
+      "name": "base",
+      "command": [
+        "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/bin/python",
+        "/home/nafisnaufal1426/or-fireline/scripts/r0c_observe_entrypoint.py",
+        "--script",
+        "/home/nafisnaufal1426/or-fireline/.local/r0c/runs/R0-C-20261110-03-TRAIN/base/scripts/train_optimized_challenger.py",
+        "--sha256",
+        "03fad240992dc81501566574780be22ecb2f57a22ba6a18289edebdd77ccd7a8",
+        "--events",
+        "/home/nafisnaufal1426/or-fireline/.local/r0c/runs/R0-C-20261110-03-TRAIN/logs/base_fits.jsonl",
+        "--summary",
+        "/home/nafisnaufal1426/or-fireline/.local/r0c/runs/R0-C-20261110-03-TRAIN/logs/base_observation.json"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 1770.2678589723073
+    },
+    {
+      "name": "temporal",
+      "command": [
+        "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/bin/python",
+        "/home/nafisnaufal1426/or-fireline/scripts/r0c_observe_entrypoint.py",
+        "--script",
+        "/home/nafisnaufal1426/or-fireline/.local/r0c/runs/R0-C-20261110-03-TRAIN/temporal/scripts/posthoc_context_recalibration.py",
+        "--sha256",
+        "9861439edfd581c95a6afe1d7d0117c89078fd87ae718e7fd9435160295da4d4",
+        "--events",
+        "/home/nafisnaufal1426/or-fireline/.local/r0c/runs/R0-C-20261110-03-TRAIN/logs/temporal_fits.jsonl",
+        "--summary",
+        "/home/nafisnaufal1426/or-fireline/.local/r0c/runs/R0-C-20261110-03-TRAIN/logs/temporal_observation.json"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 18.01500588003546
+    }
+  ],
+  "manifest_sha256": "1769624d03e91e710f3245bee16aa6e6eb2197600efb491cfaf5fd4a2abd5ce9",
+  "historical_recipe_modified": false
+}

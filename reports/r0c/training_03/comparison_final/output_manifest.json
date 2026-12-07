@@ -1,0 +1,120 @@
+{
+  "experiment_id": "R0-C-20261110-03-TRAIN",
+  "artifacts": [
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/explainability/permutation_importance.csv",
+      "bytes": 5404,
+      "sha256": "67e04442d6a3519c9e45f104f8659b178fd33f8ec1afc695295f71d71b50c847"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/explainability/shap_global_importance.csv",
+      "bytes": 2942,
+      "sha256": "2ba52be535a1d9e1068d42ca9a51ae210fb5a9e9f938a619bcf37daa4562bc6f"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/models/fireline_optimized_challenger.joblib",
+      "bytes": 2301611,
+      "sha256": "38bdfc7faf4c49fd5b0d6cfb1b40c43fe29875cf905d08d8e649f1167277d73f"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/models/xgb_tuned_challenger.ubj",
+      "bytes": 2540123,
+      "sha256": "054b390beb161e2bc8fe3e99dfd59d6b8693490265a9f6e63a3a999ac46baa73"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/predictions/test_predictions.parquet",
+      "bytes": 9184940,
+      "sha256": "c5021f80feb4ed5e2a0ff9a16a49040c091c73fdcdaef84ed29238ce334e05ca"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/predictions/validation_predictions.parquet",
+      "bytes": 9171609,
+      "sha256": "4d717dfaf8535b3551d843bd25790fba515a12516d2f724c0fff034254e13a5e"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/ablation_test.csv",
+      "bytes": 723,
+      "sha256": "ddbc5eaf183f952e3028df2fe871ae54b4a86c08d2eb5a68f4b4cf35cfa42d1d"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/best_params.json",
+      "bytes": 352,
+      "sha256": "0f64b51a7deec1ca36f6ca2852e188f7f384bbf13b05a3dbb381b24b886f9c81"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/optuna_trials.csv",
+      "bytes": 2945,
+      "sha256": "06eb050c7c8799fefa0ed1650912ebfe23671bbe7cf659b19755a96bebebbb99"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/qa_report.json",
+      "bytes": 1258,
+      "sha256": "f634cb8ee36d199cea1c523c64a389c58524bf7cc04245090245154d739b4122"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/run_metadata.json",
+      "bytes": 2418,
+      "sha256": "a756e0e562d61079eb36dc931f55f4f3c9ae0fa83845c2fce41b9a4b096836aa"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/spatial_holdout_comparison.csv",
+      "bytes": 413,
+      "sha256": "176495ac88fa9a9fe21a73b00d9ad3cd72ac81a0b8eb27e3fcc23e0dc4b17708"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/test_alert_budget.csv",
+      "bytes": 374,
+      "sha256": "1f7804e1c7715a77580af7bac11b895c058a7ed50807664e7cb080e9d990dd79"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/test_metrics.csv",
+      "bytes": 487,
+      "sha256": "1f7218a70bac2c444ee398ecf3d6e1049a9660992cbb116e40a98e053a0e5a09"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/test_metrics_by_province.csv",
+      "bytes": 1496,
+      "sha256": "13756506286adc963d3168efc6245ee348294f0f03c8a5a18da052b79e13e83a"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/base/optimization_outputs/reports/validation_candidate_comparison.csv",
+      "bytes": 4500,
+      "sha256": "f85e430ab1e29f974ea911f2de25530ff90018b3aeae126a14ef6cee38ba3105"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/temporal/models/context_recalibrator_v4.joblib",
+      "bytes": 1743,
+      "sha256": "d929868bb36f6b90f49dbc86e716eaa380fb6abd63f64ef1ea12f9beba837d62"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/temporal/predictions/test_context_recalibrated_predictions.parquet",
+      "bytes": 15417784,
+      "sha256": "c59659b499b182f0cdae98f4c60ba7a850d3c0aacd82651df68e52160c565363"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/temporal/reports/posthoc_context_recalibration_metadata.json",
+      "bytes": 1039,
+      "sha256": "d8af196ad7773bc9582d2c1c41991146f4492035a0bee1b3d1f5050a49738cb7"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/temporal/reports/posthoc_context_recalibration_test.csv",
+      "bytes": 586,
+      "sha256": "fffd5e8cf550a207fb543bf2c47d462e32672036bd6c19283148d9497d5c51a0"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/temporal/reports/v3_v4_recall_by_subtype.csv",
+      "bytes": 629,
+      "sha256": "a8fb3da94a9423a02c0d8b96a30d88e3f381bf71369c44c35f90f24d69fdb804"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/comparison_final_details/base_development_2025_daily_top_k.json",
+      "bytes": 784593,
+      "sha256": "3bd9d87150d6aa4ba19f0a3a1fd12a4765878790951991b5f90eef5486b5e2d3"
+    },
+    {
+      "path": ".local/r0c/runs/R0-C-20261110-03-TRAIN/comparison_final_details/temporal_development_2025_daily_top_k.json",
+      "bytes": 784447,
+      "sha256": "23de3a123df4d3d832b1b50119eef8f823b79d323cacdcad5baa570e80c730c7"
+    }
+  ]
+}

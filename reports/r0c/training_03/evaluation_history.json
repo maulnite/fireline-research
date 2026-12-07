@@ -1,0 +1,26 @@
+{
+  "training_runs": 1,
+  "extra_model_fits": 0,
+  "evaluation_attempts": [
+    {
+      "id": "comparison-01",
+      "status": "HARNESS_PATH_ERROR",
+      "resource_report": "comparison_resources.json",
+      "code_commit": "beceacb",
+      "cause": "Incorrect literal archived prediction path; verified artifacts exist under data/processed/predictions in R0-B manifest. No metric output or model change. Empty report/detail directories retained."
+    },
+    {
+      "id": "comparison-02",
+      "status": "COMPLETED_WITH_DISCREPANCIES",
+      "resource_report": "comparison_final_resources.json",
+      "reports": "comparison_final",
+      "correction": "Resolve original base prediction paths and hashes using accepted R0-B staging manifest; tolerance and scientific artifacts unchanged."
+    }
+  ],
+  "diagnostic_notes": [
+    "The initial public-predict probe could not reconstruct archived calibrated scores despite identical knot values. Its generic caveat about fit-time knot differences is superseded by the explicit equal-knot finding and fixed-interpolation probes. Metadata wording corrected in the executable; original report retained.",
+    "Five fixed interpolation precision probes did not reconstruct archived calibrated outputs. No estimator state was changed or refitted.",
+    "Profiler records 36 LabelBinarizer and 24 LabelEncoder utility fits inside original scoring/preprocessing. All counts retained; approved recipe counts checked separately, unknown additional estimators rejected."
+  ],
+  "postprocessing_code_commit": "19c04f8885af62c81f91d3c48797fc52a2506e29"
+}

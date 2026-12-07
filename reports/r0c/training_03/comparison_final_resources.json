@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "violation": null,
+  "returncode": 0,
+  "command": [
+    ".local/r0c/venv/bin/python",
+    "scripts/r0c_compare_training.py",
+    "--report-dir",
+    "reports/r0c/training_03/comparison_final"
+  ],
+  "elapsed_seconds": 33.58218083810061,
+  "peak_aggregate_rss_bytes": 1355816960,
+  "peak_scratch_bytes": 4854038528,
+  "initial_scratch_bytes": 4852457472,
+  "peak_process_count_including_monitor": 2,
+  "observed_cpu_seconds": 49.260000000000005,
+  "cpu_affinity": [
+    0,
+    1
+  ],
+  "affinity_events": [],
+  "rss_limit_bytes": 8589934592,
+  "wall_limit_seconds": 1800.0,
+  "scratch_limit_bytes": 42949672960,
+  "sample_seconds": 0.5,
+  "enforcement": "Inherited thread affinity; sampled aggregate RSS/scratch/wall; SIGKILL owned descendants; subreaper",
+  "sampling_limitation": "Not a kernel quota; transients between samples may be missed",
+  "child_maxrss_kib": 1438780
+}

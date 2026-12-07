@@ -1,0 +1,135 @@
+{
+  "base": {
+    "reproduced_sha256": "38bdfc7faf4c49fd5b0d6cfb1b40c43fe29875cf905d08d8e649f1167277d73f",
+    "archived_sha256": "c5ef2ba3cb8d3f04848d9263b1a94042b230ceaad502f654cfcdbdcf81ee6e1f",
+    "warnings": [
+      "Trying to unpickle estimator LabelEncoder from version 1.9.0 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+      "Trying to unpickle estimator IsotonicRegression from version 1.9.0 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+      "Trying to unpickle estimator IsotonicRegression from version 1.9.0 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations"
+    ],
+    "feature_order_matches": true,
+    "selected_reproduced": "blend_xgb_tuned_challenger_0.50_lightgbm_challenger",
+    "selected_archived": "blend_xgb_tuned_challenger_0.50_lightgbm_challenger",
+    "ensemble_reproduced": {
+      "xgb_tuned_challenger": 0.5,
+      "lightgbm_challenger": 0.5
+    },
+    "ensemble_archived": {
+      "xgb_tuned_challenger": 0.5,
+      "lightgbm_challenger": 0.5
+    },
+    "threshold_reproduced": 0.07392776757478714,
+    "threshold_archived": 0.07392777502536774,
+    "learners": {
+      "xgb_tuned_challenger": {
+        "parameter_differences": {},
+        "rounds_reproduced": 261,
+        "rounds_archived": 261,
+        "best_iteration_reproduced": 220,
+        "best_iteration_archived": 220,
+        "native_booster_sha256_reproduced": "054b390beb161e2bc8fe3e99dfd59d6b8693490265a9f6e63a3a999ac46baa73",
+        "native_booster_sha256_archived": "054b390beb161e2bc8fe3e99dfd59d6b8693490265a9f6e63a3a999ac46baa73",
+        "native_booster_serialization_matches": true
+      },
+      "lightgbm_challenger": {
+        "parameter_differences": {},
+        "best_iteration_reproduced": 237,
+        "best_iteration_archived": 237,
+        "native_booster_sha256_reproduced": "8688e7fdbac19deba9fe514ddc948d4e55a27a53b9b495978438f967fe58cb15",
+        "native_booster_sha256_archived": "8688e7fdbac19deba9fe514ddc948d4e55a27a53b9b495978438f967fe58cb15",
+        "native_booster_serialization_matches": true
+      },
+      "xgb_ranker_challenger": {
+        "parameter_differences": {},
+        "rounds_reproduced": 120,
+        "rounds_archived": 120,
+        "best_iteration_reproduced": 84,
+        "best_iteration_archived": 84,
+        "native_booster_sha256_reproduced": "82ebe6236714a1283a0b72fc363070f1ba628c76ccc28b764c8853a2fd460c4c",
+        "native_booster_sha256_archived": "82ebe6236714a1283a0b72fc363070f1ba628c76ccc28b764c8853a2fd460c4c",
+        "native_booster_serialization_matches": true
+      }
+    },
+    "ranker_calibrator": {
+      "X_thresholds_": {
+        "reproduced_shape": [
+          244
+        ],
+        "archived_shape": [
+          244
+        ],
+        "max_abs": 0.0,
+        "exact_equal": true
+      },
+      "y_thresholds_": {
+        "reproduced_shape": [
+          244
+        ],
+        "archived_shape": [
+          244
+        ],
+        "max_abs": 0.0,
+        "exact_equal": true
+      }
+    },
+    "final_calibrator": {
+      "X_thresholds_": {
+        "reproduced_shape": [
+          256
+        ],
+        "archived_shape": [
+          256
+        ],
+        "max_abs": 0.0,
+        "exact_equal": true
+      },
+      "y_thresholds_": {
+        "reproduced_shape": [
+          256
+        ],
+        "archived_shape": [
+          256
+        ],
+        "max_abs": 0.0,
+        "exact_equal": true
+      }
+    }
+  },
+  "temporal": {
+    "reproduced_sha256": "d929868bb36f6b90f49dbc86e716eaa380fb6abd63f64ef1ea12f9beba837d62",
+    "archived_sha256": "91053247eb8b860f73b0cd0c89d380b9a07500b51281ac0b6ab1ecf0a6caabd8",
+    "warnings": [],
+    "feature_order_matches": true,
+    "province_levels_match": true,
+    "threshold_reproduced": 0.07767309950324286,
+    "threshold_archived": 0.07767309950323058,
+    "coefficient_difference": {
+      "reproduced_shape": [
+        1,
+        23
+      ],
+      "archived_shape": [
+        1,
+        23
+      ],
+      "max_abs": 2.4347190930029683e-13,
+      "exact_equal": false
+    },
+    "intercept_difference": {
+      "reproduced_shape": [
+        1
+      ],
+      "archived_shape": [
+        1
+      ],
+      "max_abs": 2.7700064464397656e-13,
+      "exact_equal": false
+    },
+    "iterations_reproduced": [
+      23
+    ],
+    "iterations_archived": [
+      23
+    ]
+  }
+}

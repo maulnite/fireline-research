@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "violation": null,
+  "returncode": 0,
+  "command": [
+    ".local/r0c/venv/bin/python",
+    "scripts/r0c_verify_training_integrity.py"
+  ],
+  "elapsed_seconds": 7.22242404287681,
+  "peak_aggregate_rss_bytes": 33554432,
+  "peak_scratch_bytes": 4853252096,
+  "initial_scratch_bytes": 4853248000,
+  "peak_process_count_including_monitor": 2,
+  "observed_cpu_seconds": 6.79,
+  "cpu_affinity": [
+    0,
+    1
+  ],
+  "affinity_events": [],
+  "rss_limit_bytes": 1073741824,
+  "wall_limit_seconds": 300.0,
+  "scratch_limit_bytes": 42949672960,
+  "sample_seconds": 0.5,
+  "enforcement": "Inherited thread affinity; sampled aggregate RSS/scratch/wall; SIGKILL owned descendants; subreaper",
+  "sampling_limitation": "Not a kernel quota; transients between samples may be missed",
+  "child_maxrss_kib": 18432
+}

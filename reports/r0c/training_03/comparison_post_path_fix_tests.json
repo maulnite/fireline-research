@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "tests": 6,
+  "command": [
+    "/home/nafisnaufal1426/or-fireline/.local/r0c/venv/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_r0c_training_comparison.py",
+    "-v"
+  ],
+  "timestamp_utc": "2026-11-10T14:07:29.519208+00:00",
+  "raw_log": ".local/r0c/runs/R0-C-20261110-03-TRAIN/logs/comparison_final_tests.log",
+  "raw_log_sha256": "1056c9d1b811284b46f7e1f2348b99e5ec93a1bb81bc5ae4292ac292567a1613",
+  "script_sha256": "8706a8a681c3ed954a37c2a926d9d4181043511559068b9101229fc41c9fa2a4",
+  "full_real_artifact_comparison": "comparison_final_resources.json PASS; archived paths resolved from hash-verified R0-B manifest",
+  "fitting_executed": false
+}
