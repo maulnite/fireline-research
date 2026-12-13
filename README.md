@@ -4,7 +4,7 @@
 
 Riset ML untuk **ranking risiko anomali termal hari berikutnya di Kalimantan**, dengan data lineage, reproduksi historis, dan evaluasi operasional yang dapat ditinjau.
 
-**Owner:** Orie · **Repository:** private · **Domain historis:** 4.691 grid, resolusi 0,1°
+**Owner:** Orie · **Domain historis:** 4.691 grid, resolusi 0,1°
 
 > **Status saat ini** — R0-C historical procedural reproduction **diterima**. Numerical discrepancies tetap dicatat; **full numerical parity tidak diklaim**. Protokol B0 diajukan untuk review, **belum dieksekusi**.
 >
@@ -89,4 +89,4 @@ taskset -c 0,1 env OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 \
 - **Preserve legacy:** historical models, source predictions dan canonical datasets tetap immutable; angka yang belum terjelaskan tidak diperbaiki dengan mengganti threshold/tolerance.
 - **Separate channels:** observed hotspots mendukung active-response; future risk scores mendukung predictive/preventive monitoring. Prediksi bukan instruksi dispatch otomatis.
 - **Review before execution:** tidak ada B0/new-model training, extra HPO atau default-branch merge tanpa otorisasi yang sesuai.
-- **Keep private artifacts private:** Git menyimpan kode, authored reports dan checksum metadata; data, weights, exports dan raw logs tetap di luar Git. Repository private sampai hak redistribusi/IP dan sensitivitas selesai ditinjau; belum ada open-source license yang ditetapkan.
+- **Keep private artifacts private:** Git menyimpan kode, authored reports dan checksum metadata; data, weights, exports dan raw logs tetap di luar Git. Belum ada open-source license yang ditetapkan.
